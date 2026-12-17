@@ -38,7 +38,7 @@ Choose from 100 purpose-built layouts, let ReadmeForge inspect the context avail
 - Local starter rendering with preview and overwrite protection.
 - No AI API key, account, or provider integration required.
 
-> **Version 0.1.0:** the first public product release target. The CLI and website are being prepared for distribution. Check the npm package page for publication status.
+> **Version 0.1.0:** includes all 100 templates, the interactive CLI, AI handoff, local starter mode, and the searchable GitHub Pages catalogue.
 
 ## Website
 
