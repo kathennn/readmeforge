@@ -1,13 +1,24 @@
 {
   "name": "readmeforge-cli",
   "version": "0.1.0",
-  "description": "An AI-assisted, template-driven README generator for repositories and GitHub profiles.",
+  "description": "100 proprietary README templates for GitHub repositories and developer profiles, with an AI-ready CLI handoff.",
   "type": "module",
   "bin": {"readmeforge": "dist/cli.js"},
-  "files": ["dist", "templates", "docs", "README.md", "LICENSE"],
-  "scripts": {"build": "tsc -p tsconfig.json", "dev": "npm run build && node dist/cli.js", "start": "node dist/cli.js", "test": "node --test", "check": "tsc --noEmit -p tsconfig.json"},
-  "keywords": ["readme", "github", "cli", "templates", "ai", "markdown"],
-  "license": "MIT",
+  "files": ["dist", "templates", "README.md", "LICENSE"],
+  "homepage": "https://kathennn.github.io/readmeforge/",
+  "repository": {"type": "git", "url": "https://github.com/kathennn/readmeforge.git"},
+  "bugs": {"url": "https://github.com/kathennn/readmeforge/issues"},
+  "author": "kathennn",
+  "scripts": {
+    "catalog:generate": "node scripts/generate-catalog.mjs",
+    "build": "npm run catalog:generate && tsc -p tsconfig.json",
+    "dev": "npm run build && node dist/cli.js",
+    "start": "node dist/cli.js",
+    "test": "node --test",
+    "check": "tsc --noEmit -p tsconfig.json"
+  },
+  "keywords": ["readme", "github", "cli", "templates", "ai", "markdown", "profile-readme"],
+  "license": "UNLICENSED",
   "engines": {"node": ">=20.0.0"},
   "devDependencies": {"@types/node": "20.17.10", "typescript": "5.7.3"}
 }

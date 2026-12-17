@@ -1,5 +1,5 @@
 export type Target = "repository" | "profile";
-export interface TemplateDefinition { id: string; name: string; description: string; target: Target; file: string; }
+export interface TemplateDefinition { id: string; name: string; description: string; target: Target; category: string; file: string; }
 export interface RepositoryContext {
   kind: "repository"; projectName: string; description: string | null; packageManager: string | null;
   version: string | null; license: string | null; repositoryUrl: string | null; defaultBranch: string | null;
