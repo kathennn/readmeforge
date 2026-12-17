@@ -2,35 +2,52 @@
 
 > {{tagline}}
 
-<!-- ReadmeForge template: profile-21-c-c-developer | A tailored GitHub profile layout for c/c++ developers. -->
+<!-- ReadmeForge template: profile-21-c-c-developer -->
 
-## About
+> **Profile angle:** systems programming, memory discipline, portability, profiling, embedded and native work.
 
-{{about}}
+Keep this profile evidence-led. Prefer links, shipped work, measurable outcomes, and specific interests over unsupported skill lists.
 
-## What I build
+## Native systems profile
 
-{{strengths}}
+<!-- Writing brief: Present native systems profile for a c/c++ developer with your specific role, evidence, links, and outcomes. Avoid generic skill claims. -->
+{{native_systems_profile}}
 
-## Technical toolkit
+## Languages and toolchains
 
-{{technologies}}
+<!-- Writing brief: Present languages and toolchains for a c/c++ developer with your specific role, evidence, links, and outcomes. Avoid generic skill claims. -->
+{{languages_and_toolchains}}
 
-## Selected projects
+## Memory and resource discipline
 
-{{featured_work}}
+<!-- Writing brief: Present memory and resource discipline for a c/c++ developer with your specific role, evidence, links, and outcomes. Avoid generic skill claims. -->
+{{memory_and_resource_discipline}}
 
-## Current focus
+## Embedded and native projects
 
-{{approach}}
+<!-- Writing brief: Present embedded and native projects for a c/c++ developer with your specific role, evidence, links, and outcomes. Avoid generic skill claims. -->
+{{embedded_and_native_projects}}
 
-## Learning
+## Performance investigations
 
-{{current_focus}}
+<!-- Writing brief: Present performance investigations for a c/c++ developer with your specific role, evidence, links, and outcomes. Avoid generic skill claims. -->
+{{performance_investigations}}
 
-## Let's connect
+## Portability and testing
 
-{{learning}}
+<!-- Writing brief: Present portability and testing for a c/c++ developer with your specific role, evidence, links, and outcomes. Avoid generic skill claims. -->
+{{portability_and_testing}}
+
+## Current systems focus
+
+<!-- Writing brief: Present current systems focus for a c/c++ developer with your specific role, evidence, links, and outcomes. Avoid generic skill claims. -->
+{{current_systems_focus}}
+
+## Proof of work
+
+- Link to one representative artifact.
+- Explain your personal contribution and the decisions you owned.
+- State the outcome or what you learned, with evidence where possible.
 
 ---
-<sub>C/C++ Developer edition · profile-21-c-c-developer · Verify every detail before publishing.</sub>
+<sub>C/C++ Developer blueprint · profile-21-c-c-developer · Verify all claims before publishing.</sub>

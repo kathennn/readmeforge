@@ -2,35 +2,52 @@
 
 > {{tagline}}
 
-<!-- ReadmeForge template: profile-15-react-developer | A tailored GitHub profile layout for react developers. -->
+<!-- ReadmeForge template: profile-15-react-developer -->
 
-## What I make
+> **Profile angle:** component architecture, hooks, state, rendering performance, testing, and accessibility.
 
-{{about}}
+Keep this profile evidence-led. Prefer links, shipped work, measurable outcomes, and specific interests over unsupported skill lists.
 
-## Products and experiments
+## React engineering profile
 
-{{strengths}}
+<!-- Writing brief: Present react engineering profile for a react developer with your specific role, evidence, links, and outcomes. Avoid generic skill claims. -->
+{{react_engineering_profile}}
 
-## My toolkit
+## Component and hook patterns
 
-{{technologies}}
+<!-- Writing brief: Present component and hook patterns for a react developer with your specific role, evidence, links, and outcomes. Avoid generic skill claims. -->
+{{component_and_hook_patterns}}
 
-## Selected work
+## State and data strategy
 
-{{featured_work}}
+<!-- Writing brief: Present state and data strategy for a react developer with your specific role, evidence, links, and outcomes. Avoid generic skill claims. -->
+{{state_and_data_strategy}}
 
-## Build notes
+## Rendering performance
 
-{{approach}}
+<!-- Writing brief: Present rendering performance for a react developer with your specific role, evidence, links, and outcomes. Avoid generic skill claims. -->
+{{rendering_performance}}
 
-## Now
+## Reusable interface projects
 
-{{current_focus}}
+<!-- Writing brief: Present reusable interface projects for a react developer with your specific role, evidence, links, and outcomes. Avoid generic skill claims. -->
+{{reusable_interface_projects}}
 
-## Links
+## Testing and accessibility
 
-{{learning}}
+<!-- Writing brief: Present testing and accessibility for a react developer with your specific role, evidence, links, and outcomes. Avoid generic skill claims. -->
+{{testing_and_accessibility}}
+
+## Current React focus
+
+<!-- Writing brief: Present current react focus for a react developer with your specific role, evidence, links, and outcomes. Avoid generic skill claims. -->
+{{current_react_focus}}
+
+## Proof of work
+
+- Link to one representative artifact.
+- Explain your personal contribution and the decisions you owned.
+- State the outcome or what you learned, with evidence where possible.
 
 ---
-<sub>React Developer edition · profile-15-react-developer · Verify every detail before publishing.</sub>
+<sub>React Developer blueprint · profile-15-react-developer · Verify all claims before publishing.</sub>

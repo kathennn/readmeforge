@@ -2,35 +2,52 @@
 
 > {{tagline}}
 
-<!-- ReadmeForge template: profile-36-sre | A tailored GitHub profile layout for sres. -->
+<!-- ReadmeForge template: profile-36-sre -->
 
-## Open source work
+> **Profile angle:** SLOs, incident learning, automation, observability, capacity, toil reduction, and reliability.
 
-{{about}}
+Keep this profile evidence-led. Prefer links, shipped work, measurable outcomes, and specific interests over unsupported skill lists.
 
-## Projects I maintain
+## Reliability engineering profile
 
-{{strengths}}
+<!-- Writing brief: Present reliability engineering profile for a sre with your specific role, evidence, links, and outcomes. Avoid generic skill claims. -->
+{{reliability_engineering_profile}}
 
-## Contributions
+## SLO and error-budget practice
 
-{{technologies}}
+<!-- Writing brief: Present slo and error-budget practice for a sre with your specific role, evidence, links, and outcomes. Avoid generic skill claims. -->
+{{slo_and_error_budget_practice}}
 
-## Community
+## Incident response and learning
 
-{{featured_work}}
+<!-- Writing brief: Present incident response and learning for a sre with your specific role, evidence, links, and outcomes. Avoid generic skill claims. -->
+{{incident_response_and_learning}}
 
-## Ways to collaborate
+## Observability stack
 
-{{approach}}
+<!-- Writing brief: Present observability stack for a sre with your specific role, evidence, links, and outcomes. Avoid generic skill claims. -->
+{{observability_stack}}
 
-## Current focus
+## Automation and toil reduction
 
-{{current_focus}}
+<!-- Writing brief: Present automation and toil reduction for a sre with your specific role, evidence, links, and outcomes. Avoid generic skill claims. -->
+{{automation_and_toil_reduction}}
 
-## Contact
+## Resilience projects
 
-{{learning}}
+<!-- Writing brief: Present resilience projects for a sre with your specific role, evidence, links, and outcomes. Avoid generic skill claims. -->
+{{resilience_projects}}
+
+## Current reliability goals
+
+<!-- Writing brief: Present current reliability goals for a sre with your specific role, evidence, links, and outcomes. Avoid generic skill claims. -->
+{{current_reliability_goals}}
+
+## Proof of work
+
+- Link to one representative artifact.
+- Explain your personal contribution and the decisions you owned.
+- State the outcome or what you learned, with evidence where possible.
 
 ---
-<sub>SRE edition · profile-36-sre · Verify every detail before publishing.</sub>
+<sub>SRE blueprint · profile-36-sre · Verify all claims before publishing.</sub>

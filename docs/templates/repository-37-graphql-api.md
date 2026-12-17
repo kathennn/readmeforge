@@ -2,51 +2,57 @@
 
 > {{description}}
 
-<!-- ReadmeForge template: repository-37-graphql-api | A purpose-built README layout for graphql api projects. -->
+<!-- ReadmeForge template: repository-37-graphql-api -->
 
-## Product tour
+> **Documentation focus:** schema entry points, queries/mutations, auth directives, pagination, errors, complexity limits, and introspection.
 
-{{overview}}
+Replace each writing brief with verified project details; remove anything that does not apply.
 
-## Use cases
+## Schema overview
 
-{{features}}
+<!-- Writing brief: Document schema overview for this graphql api with concrete configuration, decisions, examples, compatibility constraints, and operational detail. -->
+{{schema_overview}}
 
-## Screenshots
+## Query and mutation design
 
-{{architecture}}
+<!-- Writing brief: Document query and mutation design for this graphql api with concrete configuration, decisions, examples, compatibility constraints, and operational detail. -->
+{{query_and_mutation_design}}
 
-## Requirements
+## Authentication and authorization
 
-{{installation}}
+<!-- Writing brief: Document authentication and authorization for this graphql api with concrete configuration, decisions, examples, compatibility constraints, and operational detail. -->
+{{authentication_and_authorization}}
 
-## Setup
+## Connections and pagination
 
-{{usage_example}}
+<!-- Writing brief: Document connections and pagination for this graphql api with concrete configuration, decisions, examples, compatibility constraints, and operational detail. -->
+{{connections_and_pagination}}
 
-## User guide
+## Errors and partial data
 
-{{configuration}}
+<!-- Writing brief: Document errors and partial data for this graphql api with concrete configuration, decisions, examples, compatibility constraints, and operational detail. -->
+{{errors_and_partial_data}}
 
-## Settings
+## Complexity and rate controls
 
-{{development}}
+<!-- Writing brief: Document complexity and rate controls for this graphql api with concrete configuration, decisions, examples, compatibility constraints, and operational detail. -->
+{{complexity_and_rate_controls}}
 
-## Accessibility
+## Client operations
 
-{{tests}}
+<!-- Writing brief: Document client operations for this graphql api with concrete configuration, decisions, examples, compatibility constraints, and operational detail. -->
+{{client_operations}}
 
-## Build and release
+## Schema evolution
 
-{{support}}
+<!-- Writing brief: Document schema evolution for this graphql api with concrete configuration, decisions, examples, compatibility constraints, and operational detail. -->
+{{schema_evolution}}
 
-## Privacy
+## Maintainer checklist
 
-{{license}}
-
-## FAQ
-
-{{overview}}
+- What category-specific constraint would surprise a first-time adopter?
+- Which example proves the primary workflow actually works?
+- What should an operator, integrator, or contributor know before relying on this project?
 
 ---
-<sub>GraphQL API edition · repository-37-graphql-api · Verify every detail before publishing.</sub>
+<sub>GraphQL API blueprint · repository-37-graphql-api · Verify all claims before publishing.</sub>

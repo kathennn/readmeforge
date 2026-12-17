@@ -2,47 +2,57 @@
 
 > {{description}}
 
-<!-- ReadmeForge template: repository-10-microservice | A purpose-built README layout for microservice projects. -->
+<!-- ReadmeForge template: repository-10-microservice -->
 
-## Repository map
+> **Documentation focus:** ownership boundaries, service contracts, event/API dependencies, data ownership, probes, topology, and failure isolation.
 
-{{overview}}
+Replace each writing brief with verified project details; remove anything that does not apply.
 
-## Workspace setup
+## Service ownership
 
-{{features}}
+<!-- Writing brief: Document service ownership for this microservice with concrete configuration, decisions, examples, compatibility constraints, and operational detail. -->
+{{service_ownership}}
 
-## Available commands
+## Contract and dependencies
 
-{{architecture}}
+<!-- Writing brief: Document contract and dependencies for this microservice with concrete configuration, decisions, examples, compatibility constraints, and operational detail. -->
+{{contract_and_dependencies}}
 
-## Package boundaries
+## Data ownership
 
-{{installation}}
+<!-- Writing brief: Document data ownership for this microservice with concrete configuration, decisions, examples, compatibility constraints, and operational detail. -->
+{{data_ownership}}
 
-## Testing strategy
+## Synchronous interfaces
 
-{{usage_example}}
+<!-- Writing brief: Document synchronous interfaces for this microservice with concrete configuration, decisions, examples, compatibility constraints, and operational detail. -->
+{{synchronous_interfaces}}
 
-## Build artifacts
+## Published events
 
-{{configuration}}
+<!-- Writing brief: Document published events for this microservice with concrete configuration, decisions, examples, compatibility constraints, and operational detail. -->
+{{published_events}}
 
-## Release workflow
+## Health and readiness
 
-{{development}}
+<!-- Writing brief: Document health and readiness for this microservice with concrete configuration, decisions, examples, compatibility constraints, and operational detail. -->
+{{health_and_readiness}}
 
-## Contribution guide
+## Resilience and isolation
 
-{{tests}}
+<!-- Writing brief: Document resilience and isolation for this microservice with concrete configuration, decisions, examples, compatibility constraints, and operational detail. -->
+{{resilience_and_isolation}}
 
-## Governance
+## Deploy and rollback
 
-{{support}}
+<!-- Writing brief: Document deploy and rollback for this microservice with concrete configuration, decisions, examples, compatibility constraints, and operational detail. -->
+{{deploy_and_rollback}}
 
-## License
+## Maintainer checklist
 
-{{license}}
+- What category-specific constraint would surprise a first-time adopter?
+- Which example proves the primary workflow actually works?
+- What should an operator, integrator, or contributor know before relying on this project?
 
 ---
-<sub>Microservice edition · repository-10-microservice · Verify every detail before publishing.</sub>
+<sub>Microservice blueprint · repository-10-microservice · Verify all claims before publishing.</sub>

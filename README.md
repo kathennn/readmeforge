@@ -1,15 +1,22 @@
 # ReadmeForge
 
 <p align="center">
+  <img src="assets/readmeforge-github-banner.png" alt="ReadmeForge — README, reforged." width="100%">
+</p>
+
+<p align="center">
+  <img src="assets/readmeforge-logo.png" alt="ReadmeForge logo" width="132">
+</p>
+
+<p align="center">
   <strong>README RE:FORGED.</strong><br>
-  <em>100 curated layouts. Two destinations. One clear story.</em>
+  <em>Curated README blueprints. Two destinations. One clear story.</em>
 </p>
 
 <p align="center">
   <a href="https://github.com/kathennn/readmeforge/actions/workflows/ci.yml"><img src="https://github.com/kathennn/readmeforge/actions/workflows/ci.yml/badge.svg" alt="CI"></a>
   <a href="https://www.npmjs.com/package/readmeforge-cli"><img src="https://img.shields.io/npm/v/readmeforge-cli" alt="npm version"></a>
   <a href="https://www.npmjs.com/package/readmeforge-cli"><img src="https://img.shields.io/npm/dm/readmeforge-cli" alt="npm downloads"></a>
-  <img src="https://img.shields.io/badge/templates-100-white" alt="100 templates">
   <img src="https://img.shields.io/badge/license-proprietary-black" alt="Proprietary license">
 </p>
 
@@ -25,12 +32,11 @@
 
 ReadmeForge is a local-first command-line toolkit for creating polished, accurate Markdown READMEs for **GitHub repositories** and **developer profiles**.
 
-Choose from 100 purpose-built layouts, let ReadmeForge inspect the context available on your machine, and export a complete prompt for the AI assistant or coding agent you already use. Or skip AI entirely and render a local starter draft.
+Choose a purpose-built layout, let ReadmeForge inspect the context available on your machine, and export a complete prompt for the AI assistant or coding agent you already use. Or skip AI entirely and render a local starter draft.
 
 **ReadmeForge prepares the structure and the handoff. You stay in control of the facts and the final publication.**
 
-- 50 repository README templates.
-- 50 GitHub profile README templates.
+- A growing catalogue of repository README and GitHub profile blueprints.
 - Searchable, browsable template gallery on GitHub Pages.
 - Interactive English CLI with category-based navigation.
 - Repository context scanning for package metadata, Git information, scripts, files, and license presence.
@@ -38,11 +44,11 @@ Choose from 100 purpose-built layouts, let ReadmeForge inspect the context avail
 - Local starter rendering with preview and overwrite protection.
 - No AI API key, account, or provider integration required.
 
-> **Version 0.1.0:** includes all 100 templates, the interactive CLI, AI handoff, local starter mode, and the searchable GitHub Pages catalogue.
+> **Version 0.1.0:** introduces the interactive CLI, curated template catalogue, AI handoff, local starter mode, and searchable GitHub Pages gallery.
 
 ## Website
 
-Explore all 100 layouts, filter by destination, search by use case, and preview the original Markdown:
+Explore the catalogue, filter by destination, search by use case, and preview the original Markdown:
 
 **[Open the ReadmeForge template gallery](https://kathennn.github.io/readmeforge/)**
 
@@ -99,7 +105,7 @@ readmeforge --directory ./path/to/project
 | `readmeforge` | Launch the interactive menu |
 | `readmeforge --help` | Display usage and available options |
 | `readmeforge --version` | Print the CLI version |
-| `readmeforge --list-templates` | List all 100 templates |
+| `readmeforge --list-templates` | List all available templates |
 | `readmeforge --directory ./project` | Scan a specific repository |
 
 ## The interactive experience
@@ -112,7 +118,7 @@ The CLI is designed as a short guided workflow.
 ╔══════════════════════════════════════════════════════════╗
 ║  READMEFORGE                                             ║
 ║  Forge a README that tells the right story.              ║
-║  100 curated layouts · Repository + GitHub profile      ║
+║  Curated README blueprints · Repository + Profile      ║
 ╚══════════════════════════════════════════════════════════╝
 
 01 / Choose your README
@@ -146,7 +152,7 @@ Exports the selected template, detected context, missing information, and detail
 
 Renders a Markdown draft with explicit placeholders. ReadmeForge previews the content and asks before writing or replacing `README.md`.
 
-## The 100-template library
+## The template library
 
 The catalogue is split evenly between two targets.
 
@@ -323,7 +329,7 @@ npm run check
 npm test
 ```
 
-Regenerate the 100 Markdown templates and website catalogue:
+Regenerate the template index and website catalogue:
 
 ```bash
 npm run catalog:generate
@@ -335,19 +341,19 @@ The template catalogue, original Markdown templates, prompt instructions, and do
 
 ## Continuous integration and releases
 
-GitHub Actions is configured for:
+GitHub Actions is used for quality checks and the public documentation site only:
 
 - **CI:** install dependencies, type-check, build, test, and verify the npm package on pushes and pull requests.
-- **GitHub Pages:** deploy the documentation and searchable template gallery from the `docs/` directory on updates to `main`.
-- **Releases:** publish an official npm release when a version tag such as `v0.1.0` is pushed, provided the repository has an `NPM_TOKEN` secret configured.
+- **GitHub Pages:** deploy the documentation and searchable template gallery from `docs/`.
 
-Release checklist:
-1. Update the package version.
-2. Run `npm run check && npm run build && npm test`.
-3. Add an npm granular access token with package write access as the repository Actions secret `NPM_TOKEN` (Settings → Secrets and variables → Actions).
-4. Commit the release.
-5. Create and push a matching version tag.
-6. Confirm the GitHub Actions release job and npm package page.
+**npm publishing is deliberately manual.** Official versions are prepared and published from Termux, inside the Debian Proot environment, after the Owner has reviewed and approved the release. GitHub Actions does not publish npm packages.
+
+Manual release checklist (run inside the project directory in Debian):
+1. Choose and set the intended version in `package.json` (for example, `npm version 0.2.0 --no-git-tag-version`).
+2. Run `npm run check && npm run build && npm test && npm pack --dry-run`.
+3. Review the generated package and the changes with `git diff`.
+4. Publish explicitly with `npm publish --access public`.
+5. Commit and push the approved version and release notes to GitHub.
 
 ## Frequently asked questions
 
@@ -361,7 +367,7 @@ No. The handoff is provider-neutral and uses files you can copy or provide to yo
 
 ### Can it create a GitHub profile README?
 
-Yes. Select **GitHub Profile README**, enter your username or profile URL, and choose one of the 50 profile layouts. The tool will clearly mark personal information that it cannot verify.
+Yes. Select **GitHub Profile README**, enter your username or profile URL, and choose one of the available profile layouts. The tool will clearly mark personal information that it cannot verify.
 
 ### Can I use it without AI?
 
@@ -386,11 +392,11 @@ Yes. Your generated README output may be edited and published. The restrictions 
 ## Roadmap
 
 - [x] Repository and profile targets.
-- [x] 100-template catalogue.
+- [x] Curated repository and profile template catalogue.
 - [x] AI prompt and coding-agent handoff.
 - [x] Local starter with overwrite protection.
 - [x] Searchable GitHub Pages gallery.
-- [x] CI, Pages, and tag-based release workflows.
+- [x] CI and GitHub Pages workflows; npm publishing remains manual from Debian/Termux.
 - [ ] Add richer live terminal previews and template metadata.
 - [ ] Add optional remote repository context retrieval.
 - [ ] Add opt-in direct integrations with supported coding agents.

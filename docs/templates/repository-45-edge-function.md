@@ -2,47 +2,57 @@
 
 > {{description}}
 
-<!-- ReadmeForge template: repository-45-edge-function | A purpose-built README layout for edge function projects. -->
+<!-- ReadmeForge template: repository-45-edge-function -->
 
-## What it does
+> **Documentation focus:** runtime limits, request/response contract, regions, bindings, caching, secrets, cold starts, and local simulation.
 
-{{overview}}
+Replace each writing brief with verified project details; remove anything that does not apply.
 
-## Command reference
+## Edge runtime contract
 
-{{features}}
+<!-- Writing brief: Document edge runtime contract for this edge function with concrete configuration, decisions, examples, compatibility constraints, and operational detail. -->
+{{edge_runtime_contract}}
 
-## Install
+## Request and response shape
 
-{{architecture}}
+<!-- Writing brief: Document request and response shape for this edge function with concrete configuration, decisions, examples, compatibility constraints, and operational detail. -->
+{{request_and_response_shape}}
 
-## Interactive walkthrough
+## Region and routing behavior
 
-{{installation}}
+<!-- Writing brief: Document region and routing behavior for this edge function with concrete configuration, decisions, examples, compatibility constraints, and operational detail. -->
+{{region_and_routing_behavior}}
 
-## Options and flags
+## Bindings and secrets
 
-{{usage_example}}
+<!-- Writing brief: Document bindings and secrets for this edge function with concrete configuration, decisions, examples, compatibility constraints, and operational detail. -->
+{{bindings_and_secrets}}
 
-## Recipes
+## Caching and invalidation
 
-{{configuration}}
+<!-- Writing brief: Document caching and invalidation for this edge function with concrete configuration, decisions, examples, compatibility constraints, and operational detail. -->
+{{caching_and_invalidation}}
 
-## Shell integration
+## Runtime limits and cold starts
 
-{{development}}
+<!-- Writing brief: Document runtime limits and cold starts for this edge function with concrete configuration, decisions, examples, compatibility constraints, and operational detail. -->
+{{runtime_limits_and_cold_starts}}
 
-## Exit codes
+## Local simulation
 
-{{tests}}
+<!-- Writing brief: Document local simulation for this edge function with concrete configuration, decisions, examples, compatibility constraints, and operational detail. -->
+{{local_simulation}}
 
-## Troubleshooting
+## Rollout and fallback
 
-{{support}}
+<!-- Writing brief: Document rollout and fallback for this edge function with concrete configuration, decisions, examples, compatibility constraints, and operational detail. -->
+{{rollout_and_fallback}}
 
-## Development
+## Maintainer checklist
 
-{{license}}
+- What category-specific constraint would surprise a first-time adopter?
+- Which example proves the primary workflow actually works?
+- What should an operator, integrator, or contributor know before relying on this project?
 
 ---
-<sub>Edge Function edition · repository-45-edge-function · Verify every detail before publishing.</sub>
+<sub>Edge Function blueprint · repository-45-edge-function · Verify all claims before publishing.</sub>

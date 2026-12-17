@@ -2,35 +2,52 @@
 
 > {{tagline}}
 
-<!-- ReadmeForge template: profile-33-founder | A tailored GitHub profile layout for founders. -->
+<!-- ReadmeForge template: profile-33-founder -->
 
-## My journey
+> **Profile angle:** problem space, products, technical/product leadership, shipping lessons, and direction.
 
-{{about}}
+Keep this profile evidence-led. Prefer links, shipped work, measurable outcomes, and specific interests over unsupported skill lists.
 
-## Specialties
+## Founder story
 
-{{strengths}}
+<!-- Writing brief: Present founder story for a founder with your specific role, evidence, links, and outcomes. Avoid generic skill claims. -->
+{{founder_story}}
 
-## Projects and experiments
+## Problem spaces explored
 
-{{technologies}}
+<!-- Writing brief: Present problem spaces explored for a founder with your specific role, evidence, links, and outcomes. Avoid generic skill claims. -->
+{{problem_spaces_explored}}
 
-## How I work
+## Products and ventures
 
-{{featured_work}}
+<!-- Writing brief: Present products and ventures for a founder with your specific role, evidence, links, and outcomes. Avoid generic skill claims. -->
+{{products_and_ventures}}
 
-## Current goals
+## Technical leadership
 
-{{approach}}
+<!-- Writing brief: Present technical leadership for a founder with your specific role, evidence, links, and outcomes. Avoid generic skill claims. -->
+{{technical_leadership}}
 
-## Writing and talks
+## Lessons from shipping
 
-{{current_focus}}
+<!-- Writing brief: Present lessons from shipping for a founder with your specific role, evidence, links, and outcomes. Avoid generic skill claims. -->
+{{lessons_from_shipping}}
 
-## Find me
+## Current company focus
 
-{{learning}}
+<!-- Writing brief: Present current company focus for a founder with your specific role, evidence, links, and outcomes. Avoid generic skill claims. -->
+{{current_company_focus}}
+
+## Connect and collaborate
+
+<!-- Writing brief: Present connect and collaborate for a founder with your specific role, evidence, links, and outcomes. Avoid generic skill claims. -->
+{{connect_and_collaborate}}
+
+## Proof of work
+
+- Link to one representative artifact.
+- Explain your personal contribution and the decisions you owned.
+- State the outcome or what you learned, with evidence where possible.
 
 ---
-<sub>Founder edition · profile-33-founder · Verify every detail before publishing.</sub>
+<sub>Founder blueprint · profile-33-founder · Verify all claims before publishing.</sub>

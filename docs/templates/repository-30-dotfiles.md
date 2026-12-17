@@ -2,47 +2,57 @@
 
 > {{description}}
 
-<!-- ReadmeForge template: repository-30-dotfiles | A purpose-built README layout for dotfiles projects. -->
+<!-- ReadmeForge template: repository-30-dotfiles -->
 
-## Repository map
+> **Documentation focus:** supported shells/OSes, symlinks, bootstrap, machine overrides, secret exclusions, backup, and uninstall.
 
-{{overview}}
+Replace each writing brief with verified project details; remove anything that does not apply.
 
-## Workspace setup
+## Supported environments
 
-{{features}}
+<!-- Writing brief: Document supported environments for this dotfiles with concrete configuration, decisions, examples, compatibility constraints, and operational detail. -->
+{{supported_environments}}
 
-## Available commands
+## Bootstrap sequence
 
-{{architecture}}
+<!-- Writing brief: Document bootstrap sequence for this dotfiles with concrete configuration, decisions, examples, compatibility constraints, and operational detail. -->
+{{bootstrap_sequence}}
 
-## Package boundaries
+## Shell and editor setup
 
-{{installation}}
+<!-- Writing brief: Document shell and editor setup for this dotfiles with concrete configuration, decisions, examples, compatibility constraints, and operational detail. -->
+{{shell_and_editor_setup}}
 
-## Testing strategy
+## Symlink strategy
 
-{{usage_example}}
+<!-- Writing brief: Document symlink strategy for this dotfiles with concrete configuration, decisions, examples, compatibility constraints, and operational detail. -->
+{{symlink_strategy}}
 
-## Build artifacts
+## Host-specific overrides
 
-{{configuration}}
+<!-- Writing brief: Document host-specific overrides for this dotfiles with concrete configuration, decisions, examples, compatibility constraints, and operational detail. -->
+{{host_specific_overrides}}
 
-## Release workflow
+## Secrets and private files
 
-{{development}}
+<!-- Writing brief: Document secrets and private files for this dotfiles with concrete configuration, decisions, examples, compatibility constraints, and operational detail. -->
+{{secrets_and_private_files}}
 
-## Contribution guide
+## Backup and rollback
 
-{{tests}}
+<!-- Writing brief: Document backup and rollback for this dotfiles with concrete configuration, decisions, examples, compatibility constraints, and operational detail. -->
+{{backup_and_rollback}}
 
-## Governance
+## Uninstall cleanly
 
-{{support}}
+<!-- Writing brief: Document uninstall cleanly for this dotfiles with concrete configuration, decisions, examples, compatibility constraints, and operational detail. -->
+{{uninstall_cleanly}}
 
-## License
+## Maintainer checklist
 
-{{license}}
+- What category-specific constraint would surprise a first-time adopter?
+- Which example proves the primary workflow actually works?
+- What should an operator, integrator, or contributor know before relying on this project?
 
 ---
-<sub>Dotfiles edition · repository-30-dotfiles · Verify every detail before publishing.</sub>
+<sub>Dotfiles blueprint · repository-30-dotfiles · Verify all claims before publishing.</sub>

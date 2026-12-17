@@ -2,35 +2,52 @@
 
 > {{tagline}}
 
-<!-- ReadmeForge template: profile-44-api-designer | A tailored GitHub profile layout for api designers. -->
+<!-- ReadmeForge template: profile-44-api-designer -->
 
-## Professional summary
+> **Profile angle:** resource/schema design, consistency, ergonomics, versioning, errors, and documentation.
 
-{{about}}
+Keep this profile evidence-led. Prefer links, shipped work, measurable outcomes, and specific interests over unsupported skill lists.
 
-## Experience highlights
+## API design philosophy
 
-{{strengths}}
+<!-- Writing brief: Present api design philosophy for a api designer with your specific role, evidence, links, and outcomes. Avoid generic skill claims. -->
+{{api_design_philosophy}}
 
-## Technical strengths
+## Resource and schema modeling
 
-{{technologies}}
+<!-- Writing brief: Present resource and schema modeling for a api designer with your specific role, evidence, links, and outcomes. Avoid generic skill claims. -->
+{{resource_and_schema_modeling}}
 
-## Portfolio
+## Consistency and ergonomics
 
-{{featured_work}}
+<!-- Writing brief: Present consistency and ergonomics for a api designer with your specific role, evidence, links, and outcomes. Avoid generic skill claims. -->
+{{consistency_and_ergonomics}}
 
-## Principles
+## Versioning and compatibility
 
-{{approach}}
+<!-- Writing brief: Present versioning and compatibility for a api designer with your specific role, evidence, links, and outcomes. Avoid generic skill claims. -->
+{{versioning_and_compatibility}}
 
-## Learning and development
+## Developer documentation
 
-{{current_focus}}
+<!-- Writing brief: Present developer documentation for a api designer with your specific role, evidence, links, and outcomes. Avoid generic skill claims. -->
+{{developer_documentation}}
 
-## Contact
+## API case studies
 
-{{learning}}
+<!-- Writing brief: Present api case studies for a api designer with your specific role, evidence, links, and outcomes. Avoid generic skill claims. -->
+{{api_case_studies}}
+
+## Current design interests
+
+<!-- Writing brief: Present current design interests for a api designer with your specific role, evidence, links, and outcomes. Avoid generic skill claims. -->
+{{current_design_interests}}
+
+## Proof of work
+
+- Link to one representative artifact.
+- Explain your personal contribution and the decisions you owned.
+- State the outcome or what you learned, with evidence where possible.
 
 ---
-<sub>API Designer edition · profile-44-api-designer · Verify every detail before publishing.</sub>
+<sub>API Designer blueprint · profile-44-api-designer · Verify all claims before publishing.</sub>

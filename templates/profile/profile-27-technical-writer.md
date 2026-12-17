@@ -2,35 +2,52 @@
 
 > {{tagline}}
 
-<!-- ReadmeForge template: profile-27-technical-writer | A tailored GitHub profile layout for technical writers. -->
+<!-- ReadmeForge template: profile-27-technical-writer -->
 
-## Research interests
+> **Profile angle:** audience-aware docs, API references, tutorials, information architecture, and documentation impact.
 
-{{about}}
+Keep this profile evidence-led. Prefer links, shipped work, measurable outcomes, and specific interests over unsupported skill lists.
 
-## Methods and tools
+## Documentation profile
 
-{{strengths}}
+<!-- Writing brief: Present documentation profile for a technical writer with your specific role, evidence, links, and outcomes. Avoid generic skill claims. -->
+{{documentation_profile}}
 
-## Selected work
+## Audiences and domains
 
-{{technologies}}
+<!-- Writing brief: Present audiences and domains for a technical writer with your specific role, evidence, links, and outcomes. Avoid generic skill claims. -->
+{{audiences_and_domains}}
 
-## Publications and writing
+## Docs toolchain
 
-{{featured_work}}
+<!-- Writing brief: Present docs toolchain for a technical writer with your specific role, evidence, links, and outcomes. Avoid generic skill claims. -->
+{{docs_toolchain}}
 
-## Open datasets
+## API and developer content
 
-{{approach}}
+<!-- Writing brief: Present api and developer content for a technical writer with your specific role, evidence, links, and outcomes. Avoid generic skill claims. -->
+{{api_and_developer_content}}
 
-## Collaborations
+## Writing samples
 
-{{current_focus}}
+<!-- Writing brief: Present writing samples for a technical writer with your specific role, evidence, links, and outcomes. Avoid generic skill claims. -->
+{{writing_samples}}
 
-## Contact
+## Information architecture
 
-{{learning}}
+<!-- Writing brief: Present information architecture for a technical writer with your specific role, evidence, links, and outcomes. Avoid generic skill claims. -->
+{{information_architecture}}
+
+## Current documentation work
+
+<!-- Writing brief: Present current documentation work for a technical writer with your specific role, evidence, links, and outcomes. Avoid generic skill claims. -->
+{{current_documentation_work}}
+
+## Proof of work
+
+- Link to one representative artifact.
+- Explain your personal contribution and the decisions you owned.
+- State the outcome or what you learned, with evidence where possible.
 
 ---
-<sub>Technical Writer edition · profile-27-technical-writer · Verify every detail before publishing.</sub>
+<sub>Technical Writer blueprint · profile-27-technical-writer · Verify all claims before publishing.</sub>

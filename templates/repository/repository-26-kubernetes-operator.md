@@ -2,51 +2,57 @@
 
 > {{description}}
 
-<!-- ReadmeForge template: repository-26-kubernetes-operator | A purpose-built README layout for kubernetes operator projects. -->
+<!-- ReadmeForge template: repository-26-kubernetes-operator -->
 
-## Package overview
+> **Documentation focus:** custom resources, CRD versions, reconciliation, status conditions, RBAC, installation, upgrades, backups, and uninstall.
 
-{{overview}}
+Replace each writing brief with verified project details; remove anything that does not apply.
 
-## Compatibility
+## Operator responsibilities
 
-{{features}}
+<!-- Writing brief: Document operator responsibilities for this kubernetes operator with concrete configuration, decisions, examples, compatibility constraints, and operational detail. -->
+{{operator_responsibilities}}
 
-## Installation
+## CRD and API versions
 
-{{architecture}}
+<!-- Writing brief: Document crd and api versions for this kubernetes operator with concrete configuration, decisions, examples, compatibility constraints, and operational detail. -->
+{{crd_and_api_versions}}
 
-## Quick example
+## Reconciliation lifecycle
 
-{{installation}}
+<!-- Writing brief: Document reconciliation lifecycle for this kubernetes operator with concrete configuration, decisions, examples, compatibility constraints, and operational detail. -->
+{{reconciliation_lifecycle}}
 
-## Core concepts
+## Status and conditions
 
-{{usage_example}}
+<!-- Writing brief: Document status and conditions for this kubernetes operator with concrete configuration, decisions, examples, compatibility constraints, and operational detail. -->
+{{status_and_conditions}}
 
-## API surface
+## RBAC and service accounts
 
-{{configuration}}
+<!-- Writing brief: Document rbac and service accounts for this kubernetes operator with concrete configuration, decisions, examples, compatibility constraints, and operational detail. -->
+{{rbac_and_service_accounts}}
 
-## Examples
+## Install and upgrade
 
-{{development}}
+<!-- Writing brief: Document install and upgrade for this kubernetes operator with concrete configuration, decisions, examples, compatibility constraints, and operational detail. -->
+{{install_and_upgrade}}
 
-## Error handling
+## Backup and uninstall
 
-{{tests}}
+<!-- Writing brief: Document backup and uninstall for this kubernetes operator with concrete configuration, decisions, examples, compatibility constraints, and operational detail. -->
+{{backup_and_uninstall}}
 
-## Performance
+## Troubleshooting reconciliation
 
-{{support}}
+<!-- Writing brief: Document troubleshooting reconciliation for this kubernetes operator with concrete configuration, decisions, examples, compatibility constraints, and operational detail. -->
+{{troubleshooting_reconciliation}}
 
-## Versioning
+## Maintainer checklist
 
-{{license}}
-
-## Contributing
-
-{{overview}}
+- What category-specific constraint would surprise a first-time adopter?
+- Which example proves the primary workflow actually works?
+- What should an operator, integrator, or contributor know before relying on this project?
 
 ---
-<sub>Kubernetes Operator edition · repository-26-kubernetes-operator · Verify every detail before publishing.</sub>
+<sub>Kubernetes Operator blueprint · repository-26-kubernetes-operator · Verify all claims before publishing.</sub>

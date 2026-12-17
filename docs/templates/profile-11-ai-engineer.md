@@ -2,35 +2,52 @@
 
 > {{tagline}}
 
-<!-- ReadmeForge template: profile-11-ai-engineer | A tailored GitHub profile layout for ai engineers. -->
+<!-- ReadmeForge template: profile-11-ai-engineer -->
 
-## About
+> **Profile angle:** production AI, model/tool integration, retrieval, evaluation, safety, latency/cost, and human oversight.
 
-{{about}}
+Keep this profile evidence-led. Prefer links, shipped work, measurable outcomes, and specific interests over unsupported skill lists.
 
-## What I build
+## Applied AI profile
 
-{{strengths}}
+<!-- Writing brief: Present applied ai profile for a ai engineer with your specific role, evidence, links, and outcomes. Avoid generic skill claims. -->
+{{applied_ai_profile}}
 
-## Technical toolkit
+## Models and orchestration stack
 
-{{technologies}}
+<!-- Writing brief: Present models and orchestration stack for a ai engineer with your specific role, evidence, links, and outcomes. Avoid generic skill claims. -->
+{{models_and_orchestration_stack}}
 
-## Selected projects
+## Retrieval and tool systems
 
-{{featured_work}}
+<!-- Writing brief: Present retrieval and tool systems for a ai engineer with your specific role, evidence, links, and outcomes. Avoid generic skill claims. -->
+{{retrieval_and_tool_systems}}
 
-## Current focus
+## Evaluation and safety
 
-{{approach}}
+<!-- Writing brief: Present evaluation and safety for a ai engineer with your specific role, evidence, links, and outcomes. Avoid generic skill claims. -->
+{{evaluation_and_safety}}
 
-## Learning
+## Production AI projects
 
-{{current_focus}}
+<!-- Writing brief: Present production ai projects for a ai engineer with your specific role, evidence, links, and outcomes. Avoid generic skill claims. -->
+{{production_ai_projects}}
 
-## Let's connect
+## Cost and latency engineering
 
-{{learning}}
+<!-- Writing brief: Present cost and latency engineering for a ai engineer with your specific role, evidence, links, and outcomes. Avoid generic skill claims. -->
+{{cost_and_latency_engineering}}
+
+## Current experiments
+
+<!-- Writing brief: Present current experiments for a ai engineer with your specific role, evidence, links, and outcomes. Avoid generic skill claims. -->
+{{current_experiments}}
+
+## Proof of work
+
+- Link to one representative artifact.
+- Explain your personal contribution and the decisions you owned.
+- State the outcome or what you learned, with evidence where possible.
 
 ---
-<sub>AI Engineer edition · profile-11-ai-engineer · Verify every detail before publishing.</sub>
+<sub>AI Engineer blueprint · profile-11-ai-engineer · Verify all claims before publishing.</sub>

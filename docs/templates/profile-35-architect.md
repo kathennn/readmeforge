@@ -2,35 +2,52 @@
 
 > {{tagline}}
 
-<!-- ReadmeForge template: profile-35-architect | A tailored GitHub profile layout for architects. -->
+<!-- ReadmeForge template: profile-35-architect -->
 
-## What I make
+> **Profile angle:** constraints, trade-offs, integration patterns, resilience, security, and decision records.
 
-{{about}}
+Keep this profile evidence-led. Prefer links, shipped work, measurable outcomes, and specific interests over unsupported skill lists.
 
-## Products and experiments
+## Architecture philosophy
 
-{{strengths}}
+<!-- Writing brief: Present architecture philosophy for a architect with your specific role, evidence, links, and outcomes. Avoid generic skill claims. -->
+{{architecture_philosophy}}
 
-## My toolkit
+## Systems and domains
 
-{{technologies}}
+<!-- Writing brief: Present systems and domains for a architect with your specific role, evidence, links, and outcomes. Avoid generic skill claims. -->
+{{systems_and_domains}}
 
-## Selected work
+## Decision records
 
-{{featured_work}}
+<!-- Writing brief: Present decision records for a architect with your specific role, evidence, links, and outcomes. Avoid generic skill claims. -->
+{{decision_records}}
 
-## Build notes
+## Integration and platform patterns
 
-{{approach}}
+<!-- Writing brief: Present integration and platform patterns for a architect with your specific role, evidence, links, and outcomes. Avoid generic skill claims. -->
+{{integration_and_platform_patterns}}
 
-## Now
+## Resilience and security
 
-{{current_focus}}
+<!-- Writing brief: Present resilience and security for a architect with your specific role, evidence, links, and outcomes. Avoid generic skill claims. -->
+{{resilience_and_security}}
 
-## Links
+## Selected architecture work
 
-{{learning}}
+<!-- Writing brief: Present selected architecture work for a architect with your specific role, evidence, links, and outcomes. Avoid generic skill claims. -->
+{{selected_architecture_work}}
+
+## Current design questions
+
+<!-- Writing brief: Present current design questions for a architect with your specific role, evidence, links, and outcomes. Avoid generic skill claims. -->
+{{current_design_questions}}
+
+## Proof of work
+
+- Link to one representative artifact.
+- Explain your personal contribution and the decisions you owned.
+- State the outcome or what you learned, with evidence where possible.
 
 ---
-<sub>Architect edition · profile-35-architect · Verify every detail before publishing.</sub>
+<sub>Architect blueprint · profile-35-architect · Verify all claims before publishing.</sub>

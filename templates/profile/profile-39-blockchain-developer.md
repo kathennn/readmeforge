@@ -2,35 +2,52 @@
 
 > {{tagline}}
 
-<!-- ReadmeForge template: profile-39-blockchain-developer | A tailored GitHub profile layout for blockchain developers. -->
+<!-- ReadmeForge template: profile-39-blockchain-developer -->
 
-## Cloud and infrastructure
+> **Profile angle:** protocols, smart contracts, security review, test strategy, tooling, and limitations.
 
-{{about}}
+Keep this profile evidence-led. Prefer links, shipped work, measurable outcomes, and specific interests over unsupported skill lists.
 
-## Platforms and tools
+## Protocol and chain focus
 
-{{strengths}}
+<!-- Writing brief: Present protocol and chain focus for a blockchain developer with your specific role, evidence, links, and outcomes. Avoid generic skill claims. -->
+{{protocol_and_chain_focus}}
 
-## Systems I have built
+## Smart contract stack
 
-{{technologies}}
+<!-- Writing brief: Present smart contract stack for a blockchain developer with your specific role, evidence, links, and outcomes. Avoid generic skill claims. -->
+{{smart_contract_stack}}
 
-## Reliability principles
+## On-chain projects
 
-{{featured_work}}
+<!-- Writing brief: Present on-chain projects for a blockchain developer with your specific role, evidence, links, and outcomes. Avoid generic skill claims. -->
+{{on_chain_projects}}
 
-## Current learning
+## Security and audit practice
 
-{{approach}}
+<!-- Writing brief: Present security and audit practice for a blockchain developer with your specific role, evidence, links, and outcomes. Avoid generic skill claims. -->
+{{security_and_audit_practice}}
 
-## Selected work
+## Testing and deployment
 
-{{current_focus}}
+<!-- Writing brief: Present testing and deployment for a blockchain developer with your specific role, evidence, links, and outcomes. Avoid generic skill claims. -->
+{{testing_and_deployment}}
 
-## Contact
+## Known trade-offs
 
-{{learning}}
+<!-- Writing brief: Present known trade-offs for a blockchain developer with your specific role, evidence, links, and outcomes. Avoid generic skill claims. -->
+{{known_trade_offs}}
+
+## Current protocol interests
+
+<!-- Writing brief: Present current protocol interests for a blockchain developer with your specific role, evidence, links, and outcomes. Avoid generic skill claims. -->
+{{current_protocol_interests}}
+
+## Proof of work
+
+- Link to one representative artifact.
+- Explain your personal contribution and the decisions you owned.
+- State the outcome or what you learned, with evidence where possible.
 
 ---
-<sub>Blockchain Developer edition · profile-39-blockchain-developer · Verify every detail before publishing.</sub>
+<sub>Blockchain Developer blueprint · profile-39-blockchain-developer · Verify all claims before publishing.</sub>

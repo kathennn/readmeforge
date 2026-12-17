@@ -2,35 +2,52 @@
 
 > {{tagline}}
 
-<!-- ReadmeForge template: profile-14-android-developer | A tailored GitHub profile layout for android developers. -->
+<!-- ReadmeForge template: profile-14-android-developer -->
 
-## Professional summary
+> **Profile angle:** Kotlin, Jetpack, architecture, lifecycle, performance, accessibility, and Play Store delivery.
 
-{{about}}
+Keep this profile evidence-led. Prefer links, shipped work, measurable outcomes, and specific interests over unsupported skill lists.
 
-## Experience highlights
+## Android platform profile
 
-{{strengths}}
+<!-- Writing brief: Present android platform profile for a android developer with your specific role, evidence, links, and outcomes. Avoid generic skill claims. -->
+{{android_platform_profile}}
 
-## Technical strengths
+## Kotlin and Jetpack stack
 
-{{technologies}}
+<!-- Writing brief: Present kotlin and jetpack stack for a android developer with your specific role, evidence, links, and outcomes. Avoid generic skill claims. -->
+{{kotlin_and_jetpack_stack}}
 
-## Portfolio
+## Lifecycle and architecture
 
-{{featured_work}}
+<!-- Writing brief: Present lifecycle and architecture for a android developer with your specific role, evidence, links, and outcomes. Avoid generic skill claims. -->
+{{lifecycle_and_architecture}}
 
-## Principles
+## Device and platform APIs
 
-{{approach}}
+<!-- Writing brief: Present device and platform apis for a android developer with your specific role, evidence, links, and outcomes. Avoid generic skill claims. -->
+{{device_and_platform_apis}}
 
-## Learning and development
+## Play Store projects
 
-{{current_focus}}
+<!-- Writing brief: Present play store projects for a android developer with your specific role, evidence, links, and outcomes. Avoid generic skill claims. -->
+{{play_store_projects}}
 
-## Contact
+## Performance and testing
 
-{{learning}}
+<!-- Writing brief: Present performance and testing for a android developer with your specific role, evidence, links, and outcomes. Avoid generic skill claims. -->
+{{performance_and_testing}}
+
+## Current Android focus
+
+<!-- Writing brief: Present current android focus for a android developer with your specific role, evidence, links, and outcomes. Avoid generic skill claims. -->
+{{current_android_focus}}
+
+## Proof of work
+
+- Link to one representative artifact.
+- Explain your personal contribution and the decisions you owned.
+- State the outcome or what you learned, with evidence where possible.
 
 ---
-<sub>Android Developer edition · profile-14-android-developer · Verify every detail before publishing.</sub>
+<sub>Android Developer blueprint · profile-14-android-developer · Verify all claims before publishing.</sub>

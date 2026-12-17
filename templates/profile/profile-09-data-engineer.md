@@ -2,35 +2,52 @@
 
 > {{tagline}}
 
-<!-- ReadmeForge template: profile-09-data-engineer | A tailored GitHub profile layout for data engineers. -->
+<!-- ReadmeForge template: profile-09-data-engineer -->
 
-## Cloud and infrastructure
+> **Profile angle:** ingestion, data modeling, orchestration, quality, lineage, and stakeholder-facing datasets.
 
-{{about}}
+Keep this profile evidence-led. Prefer links, shipped work, measurable outcomes, and specific interests over unsupported skill lists.
 
-## Platforms and tools
+## Data platform profile
 
-{{strengths}}
+<!-- Writing brief: Present data platform profile for a data engineer with your specific role, evidence, links, and outcomes. Avoid generic skill claims. -->
+{{data_platform_profile}}
 
-## Systems I have built
+## Ingestion and orchestration
 
-{{technologies}}
+<!-- Writing brief: Present ingestion and orchestration for a data engineer with your specific role, evidence, links, and outcomes. Avoid generic skill claims. -->
+{{ingestion_and_orchestration}}
 
-## Reliability principles
+## Modeling and warehouse stack
 
-{{featured_work}}
+<!-- Writing brief: Present modeling and warehouse stack for a data engineer with your specific role, evidence, links, and outcomes. Avoid generic skill claims. -->
+{{modeling_and_warehouse_stack}}
 
-## Current learning
+## Quality and lineage
 
-{{approach}}
+<!-- Writing brief: Present quality and lineage for a data engineer with your specific role, evidence, links, and outcomes. Avoid generic skill claims. -->
+{{quality_and_lineage}}
 
-## Selected work
+## Pipelines in production
 
-{{current_focus}}
+<!-- Writing brief: Present pipelines in production for a data engineer with your specific role, evidence, links, and outcomes. Avoid generic skill claims. -->
+{{pipelines_in_production}}
 
-## Contact
+## Data products delivered
 
-{{learning}}
+<!-- Writing brief: Present data products delivered for a data engineer with your specific role, evidence, links, and outcomes. Avoid generic skill claims. -->
+{{data_products_delivered}}
+
+## Current data challenges
+
+<!-- Writing brief: Present current data challenges for a data engineer with your specific role, evidence, links, and outcomes. Avoid generic skill claims. -->
+{{current_data_challenges}}
+
+## Proof of work
+
+- Link to one representative artifact.
+- Explain your personal contribution and the decisions you owned.
+- State the outcome or what you learned, with evidence where possible.
 
 ---
-<sub>Data Engineer edition · profile-09-data-engineer · Verify every detail before publishing.</sub>
+<sub>Data Engineer blueprint · profile-09-data-engineer · Verify all claims before publishing.</sub>

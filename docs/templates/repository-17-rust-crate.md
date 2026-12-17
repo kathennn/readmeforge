@@ -2,51 +2,57 @@
 
 > {{description}}
 
-<!-- ReadmeForge template: repository-17-rust-crate | A purpose-built README layout for rust crate projects. -->
+<!-- ReadmeForge template: repository-17-rust-crate -->
 
-## Product tour
+> **Documentation focus:** crate features, MSRV, feature flags, ownership/lifetimes, error types, examples, cargo commands, and docs.rs.
 
-{{overview}}
+Replace each writing brief with verified project details; remove anything that does not apply.
 
-## Use cases
+## Crate purpose
 
-{{features}}
+<!-- Writing brief: Document crate purpose for this rust crate with concrete configuration, decisions, examples, compatibility constraints, and operational detail. -->
+{{crate_purpose}}
 
-## Screenshots
+## MSRV and target support
 
-{{architecture}}
+<!-- Writing brief: Document msrv and target support for this rust crate with concrete configuration, decisions, examples, compatibility constraints, and operational detail. -->
+{{msrv_and_target_support}}
 
-## Requirements
+## Feature flags
 
-{{installation}}
+<!-- Writing brief: Document feature flags for this rust crate with concrete configuration, decisions, examples, compatibility constraints, and operational detail. -->
+{{feature_flags}}
 
-## Setup
+## Core types and ownership
 
-{{usage_example}}
+<!-- Writing brief: Document core types and ownership for this rust crate with concrete configuration, decisions, examples, compatibility constraints, and operational detail. -->
+{{core_types_and_ownership}}
 
-## User guide
+## Error handling
 
-{{configuration}}
+<!-- Writing brief: Document error handling for this rust crate with concrete configuration, decisions, examples, compatibility constraints, and operational detail. -->
+{{error_handling}}
 
-## Settings
+## Examples and benchmarks
 
-{{development}}
+<!-- Writing brief: Document examples and benchmarks for this rust crate with concrete configuration, decisions, examples, compatibility constraints, and operational detail. -->
+{{examples_and_benchmarks}}
 
-## Accessibility
+## Cargo integration
 
-{{tests}}
+<!-- Writing brief: Document cargo integration for this rust crate with concrete configuration, decisions, examples, compatibility constraints, and operational detail. -->
+{{cargo_integration}}
 
-## Build and release
+## Semver policy
 
-{{support}}
+<!-- Writing brief: Document semver policy for this rust crate with concrete configuration, decisions, examples, compatibility constraints, and operational detail. -->
+{{semver_policy}}
 
-## Privacy
+## Maintainer checklist
 
-{{license}}
-
-## FAQ
-
-{{overview}}
+- What category-specific constraint would surprise a first-time adopter?
+- Which example proves the primary workflow actually works?
+- What should an operator, integrator, or contributor know before relying on this project?
 
 ---
-<sub>Rust Crate edition · repository-17-rust-crate · Verify every detail before publishing.</sub>
+<sub>Rust Crate blueprint · repository-17-rust-crate · Verify all claims before publishing.</sub>

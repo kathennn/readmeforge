@@ -2,51 +2,57 @@
 
 > {{description}}
 
-<!-- ReadmeForge template: repository-44-event-driven-system | A purpose-built README layout for event-driven system projects. -->
+<!-- ReadmeForge template: repository-44-event-driven-system -->
 
-## Problem statement
+> **Documentation focus:** producers, topics/queues, schemas, ordering, delivery guarantees, consumer groups, retries, dead letters, and replay.
 
-{{overview}}
+Replace each writing brief with verified project details; remove anything that does not apply.
 
-## Approach
+## Event catalog
 
-{{features}}
+<!-- Writing brief: Document event catalog for this event-driven system with concrete configuration, decisions, examples, compatibility constraints, and operational detail. -->
+{{event_catalog}}
 
-## Data sources
+## Producer responsibilities
 
-{{architecture}}
+<!-- Writing brief: Document producer responsibilities for this event-driven system with concrete configuration, decisions, examples, compatibility constraints, and operational detail. -->
+{{producer_responsibilities}}
 
-## Reproducibility
+## Topics and routing
 
-{{installation}}
+<!-- Writing brief: Document topics and routing for this event-driven system with concrete configuration, decisions, examples, compatibility constraints, and operational detail. -->
+{{topics_and_routing}}
 
-## Environment setup
+## Schema evolution
 
-{{usage_example}}
+<!-- Writing brief: Document schema evolution for this event-driven system with concrete configuration, decisions, examples, compatibility constraints, and operational detail. -->
+{{schema_evolution}}
 
-## Run the workflow
+## Ordering and delivery
 
-{{configuration}}
+<!-- Writing brief: Document ordering and delivery for this event-driven system with concrete configuration, decisions, examples, compatibility constraints, and operational detail. -->
+{{ordering_and_delivery}}
 
-## Evaluation
+## Consumer lifecycle
 
-{{development}}
+<!-- Writing brief: Document consumer lifecycle for this event-driven system with concrete configuration, decisions, examples, compatibility constraints, and operational detail. -->
+{{consumer_lifecycle}}
 
-## Results
+## Retry and dead-letter policy
 
-{{tests}}
+<!-- Writing brief: Document retry and dead-letter policy for this event-driven system with concrete configuration, decisions, examples, compatibility constraints, and operational detail. -->
+{{retry_and_dead_letter_policy}}
 
-## Limitations
+## Replay and observability
 
-{{support}}
+<!-- Writing brief: Document replay and observability for this event-driven system with concrete configuration, decisions, examples, compatibility constraints, and operational detail. -->
+{{replay_and_observability}}
 
-## Citation
+## Maintainer checklist
 
-{{license}}
-
-## Further work
-
-{{overview}}
+- What category-specific constraint would surprise a first-time adopter?
+- Which example proves the primary workflow actually works?
+- What should an operator, integrator, or contributor know before relying on this project?
 
 ---
-<sub>Event-Driven System edition · repository-44-event-driven-system · Verify every detail before publishing.</sub>
+<sub>Event-Driven System blueprint · repository-44-event-driven-system · Verify all claims before publishing.</sub>

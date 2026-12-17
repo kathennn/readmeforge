@@ -2,47 +2,57 @@
 
 > {{description}}
 
-<!-- ReadmeForge template: repository-35-monorepo | A purpose-built README layout for monorepo projects. -->
+<!-- ReadmeForge template: repository-35-monorepo -->
 
-## What it does
+> **Documentation focus:** workspaces, package ownership, dependency boundaries, orchestration, caching, shared tooling, selective tests, and releases.
 
-{{overview}}
+Replace each writing brief with verified project details; remove anything that does not apply.
 
-## Command reference
+## Workspace map
 
-{{features}}
+<!-- Writing brief: Document workspace map for this monorepo with concrete configuration, decisions, examples, compatibility constraints, and operational detail. -->
+{{workspace_map}}
 
-## Install
+## Package ownership
 
-{{architecture}}
+<!-- Writing brief: Document package ownership for this monorepo with concrete configuration, decisions, examples, compatibility constraints, and operational detail. -->
+{{package_ownership}}
 
-## Interactive walkthrough
+## Dependency graph
 
-{{installation}}
+<!-- Writing brief: Document dependency graph for this monorepo with concrete configuration, decisions, examples, compatibility constraints, and operational detail. -->
+{{dependency_graph}}
 
-## Options and flags
+## Task orchestration
 
-{{usage_example}}
+<!-- Writing brief: Document task orchestration for this monorepo with concrete configuration, decisions, examples, compatibility constraints, and operational detail. -->
+{{task_orchestration}}
 
-## Recipes
+## Caching strategy
 
-{{configuration}}
+<!-- Writing brief: Document caching strategy for this monorepo with concrete configuration, decisions, examples, compatibility constraints, and operational detail. -->
+{{caching_strategy}}
 
-## Shell integration
+## Selective test and build
 
-{{development}}
+<!-- Writing brief: Document selective test and build for this monorepo with concrete configuration, decisions, examples, compatibility constraints, and operational detail. -->
+{{selective_test_and_build}}
 
-## Exit codes
+## Shared tooling
 
-{{tests}}
+<!-- Writing brief: Document shared tooling for this monorepo with concrete configuration, decisions, examples, compatibility constraints, and operational detail. -->
+{{shared_tooling}}
 
-## Troubleshooting
+## Coordinated releases
 
-{{support}}
+<!-- Writing brief: Document coordinated releases for this monorepo with concrete configuration, decisions, examples, compatibility constraints, and operational detail. -->
+{{coordinated_releases}}
 
-## Development
+## Maintainer checklist
 
-{{license}}
+- What category-specific constraint would surprise a first-time adopter?
+- Which example proves the primary workflow actually works?
+- What should an operator, integrator, or contributor know before relying on this project?
 
 ---
-<sub>Monorepo edition · repository-35-monorepo · Verify every detail before publishing.</sub>
+<sub>Monorepo blueprint · repository-35-monorepo · Verify all claims before publishing.</sub>

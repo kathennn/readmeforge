@@ -2,55 +2,57 @@
 
 > {{description}}
 
-<!-- ReadmeForge template: repository-03-cli-utility | A purpose-built README layout for cli utility projects. -->
+<!-- ReadmeForge template: repository-03-cli-utility -->
 
-## Service overview
+> **Documentation focus:** command grammar, flags, stdin/stdout, exit codes, shell completion, non-interactive use, and automation.
 
-{{overview}}
+Replace each writing brief with verified project details; remove anything that does not apply.
 
-## System design
+## What the command solves
 
-{{features}}
+<!-- Writing brief: Document what the command solves for this cli utility with concrete configuration, decisions, examples, compatibility constraints, and operational detail. -->
+{{what_the_command_solves}}
 
-## Dependencies
+## Install and PATH setup
 
-{{architecture}}
+<!-- Writing brief: Document install and path setup for this cli utility with concrete configuration, decisions, examples, compatibility constraints, and operational detail. -->
+{{install_and_path_setup}}
 
-## Local setup
+## Command grammar
 
-{{installation}}
+<!-- Writing brief: Document command grammar for this cli utility with concrete configuration, decisions, examples, compatibility constraints, and operational detail. -->
+{{command_grammar}}
 
-## Configuration
+## Flags and environment
 
-{{usage_example}}
+<!-- Writing brief: Document flags and environment for this cli utility with concrete configuration, decisions, examples, compatibility constraints, and operational detail. -->
+{{flags_and_environment}}
 
-## Run the service
+## Pipes and scripting
 
-{{configuration}}
+<!-- Writing brief: Document pipes and scripting for this cli utility with concrete configuration, decisions, examples, compatibility constraints, and operational detail. -->
+{{pipes_and_scripting}}
 
-## Endpoints and workflows
+## Exit status contract
 
-{{development}}
+<!-- Writing brief: Document exit status contract for this cli utility with concrete configuration, decisions, examples, compatibility constraints, and operational detail. -->
+{{exit_status_contract}}
 
-## Observability
+## Shell completion
 
-{{tests}}
+<!-- Writing brief: Document shell completion for this cli utility with concrete configuration, decisions, examples, compatibility constraints, and operational detail. -->
+{{shell_completion}}
 
-## Operations runbook
+## Safe automation
 
-{{support}}
+<!-- Writing brief: Document safe automation for this cli utility with concrete configuration, decisions, examples, compatibility constraints, and operational detail. -->
+{{safe_automation}}
 
-## Failure recovery
+## Maintainer checklist
 
-{{license}}
-
-## Security
-
-{{overview}}
-
-## Maintenance
-
-{{features}}
+- What category-specific constraint would surprise a first-time adopter?
+- Which example proves the primary workflow actually works?
+- What should an operator, integrator, or contributor know before relying on this project?
 
 ---
-<sub>CLI Utility edition · repository-03-cli-utility · Verify every detail before publishing.</sub>
+<sub>CLI Utility blueprint · repository-03-cli-utility · Verify all claims before publishing.</sub>

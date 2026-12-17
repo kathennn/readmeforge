@@ -2,35 +2,52 @@
 
 > {{tagline}}
 
-<!-- ReadmeForge template: profile-19-go-developer | A tailored GitHub profile layout for go developers. -->
+<!-- ReadmeForge template: profile-19-go-developer -->
 
-## Cloud and infrastructure
+> **Profile angle:** service design, concurrency, APIs, observability, and production reliability.
 
-{{about}}
+Keep this profile evidence-led. Prefer links, shipped work, measurable outcomes, and specific interests over unsupported skill lists.
 
-## Platforms and tools
+## Go engineering profile
 
-{{strengths}}
+<!-- Writing brief: Present go engineering profile for a go developer with your specific role, evidence, links, and outcomes. Avoid generic skill claims. -->
+{{go_engineering_profile}}
 
-## Systems I have built
+## Service and concurrency patterns
 
-{{technologies}}
+<!-- Writing brief: Present service and concurrency patterns for a go developer with your specific role, evidence, links, and outcomes. Avoid generic skill claims. -->
+{{service_and_concurrency_patterns}}
 
-## Reliability principles
+## Cloud-native tooling
 
-{{featured_work}}
+<!-- Writing brief: Present cloud-native tooling for a go developer with your specific role, evidence, links, and outcomes. Avoid generic skill claims. -->
+{{cloud_native_tooling}}
 
-## Current learning
+## Observability and operations
 
-{{approach}}
+<!-- Writing brief: Present observability and operations for a go developer with your specific role, evidence, links, and outcomes. Avoid generic skill claims. -->
+{{observability_and_operations}}
 
-## Selected work
+## Selected Go services
 
-{{current_focus}}
+<!-- Writing brief: Present selected go services for a go developer with your specific role, evidence, links, and outcomes. Avoid generic skill claims. -->
+{{selected_go_services}}
 
-## Contact
+## Performance notes
 
-{{learning}}
+<!-- Writing brief: Present performance notes for a go developer with your specific role, evidence, links, and outcomes. Avoid generic skill claims. -->
+{{performance_notes}}
+
+## Current Go focus
+
+<!-- Writing brief: Present current go focus for a go developer with your specific role, evidence, links, and outcomes. Avoid generic skill claims. -->
+{{current_go_focus}}
+
+## Proof of work
+
+- Link to one representative artifact.
+- Explain your personal contribution and the decisions you owned.
+- State the outcome or what you learned, with evidence where possible.
 
 ---
-<sub>Go Developer edition · profile-19-go-developer · Verify every detail before publishing.</sub>
+<sub>Go Developer blueprint · profile-19-go-developer · Verify all claims before publishing.</sub>

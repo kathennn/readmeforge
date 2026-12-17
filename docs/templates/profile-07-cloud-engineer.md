@@ -2,35 +2,52 @@
 
 > {{tagline}}
 
-<!-- ReadmeForge template: profile-07-cloud-engineer | A tailored GitHub profile layout for cloud engineers. -->
+<!-- ReadmeForge template: profile-07-cloud-engineer -->
 
-## Research interests
+> **Profile angle:** cloud architecture, infrastructure automation, identity, cost controls, resilience, and operations.
 
-{{about}}
+Keep this profile evidence-led. Prefer links, shipped work, measurable outcomes, and specific interests over unsupported skill lists.
 
-## Methods and tools
+## Cloud platform focus
 
-{{strengths}}
+<!-- Writing brief: Present cloud platform focus for a cloud engineer with your specific role, evidence, links, and outcomes. Avoid generic skill claims. -->
+{{cloud_platform_focus}}
 
-## Selected work
+## Landing zones and networking
 
-{{technologies}}
+<!-- Writing brief: Present landing zones and networking for a cloud engineer with your specific role, evidence, links, and outcomes. Avoid generic skill claims. -->
+{{landing_zones_and_networking}}
 
-## Publications and writing
+## Identity and security
 
-{{featured_work}}
+<!-- Writing brief: Present identity and security for a cloud engineer with your specific role, evidence, links, and outcomes. Avoid generic skill claims. -->
+{{identity_and_security}}
 
-## Open datasets
+## Infrastructure as code
 
-{{approach}}
+<!-- Writing brief: Present infrastructure as code for a cloud engineer with your specific role, evidence, links, and outcomes. Avoid generic skill claims. -->
+{{infrastructure_as_code}}
 
-## Collaborations
+## Resilience and cost work
 
-{{current_focus}}
+<!-- Writing brief: Present resilience and cost work for a cloud engineer with your specific role, evidence, links, and outcomes. Avoid generic skill claims. -->
+{{resilience_and_cost_work}}
 
-## Contact
+## Architecture case studies
 
-{{learning}}
+<!-- Writing brief: Present architecture case studies for a cloud engineer with your specific role, evidence, links, and outcomes. Avoid generic skill claims. -->
+{{architecture_case_studies}}
+
+## Cloud learning agenda
+
+<!-- Writing brief: Present cloud learning agenda for a cloud engineer with your specific role, evidence, links, and outcomes. Avoid generic skill claims. -->
+{{cloud_learning_agenda}}
+
+## Proof of work
+
+- Link to one representative artifact.
+- Explain your personal contribution and the decisions you owned.
+- State the outcome or what you learned, with evidence where possible.
 
 ---
-<sub>Cloud Engineer edition · profile-07-cloud-engineer · Verify every detail before publishing.</sub>
+<sub>Cloud Engineer blueprint · profile-07-cloud-engineer · Verify all claims before publishing.</sub>

@@ -2,59 +2,57 @@
 
 > {{description}}
 
-<!-- ReadmeForge template: repository-22-design-system | A purpose-built README layout for design system projects. -->
+<!-- ReadmeForge template: repository-22-design-system -->
 
-## Project goals
+> **Documentation focus:** design tokens, foundations, component tiers, theming, accessibility, contribution workflow, releases, and adoption.
 
-{{overview}}
+Replace each writing brief with verified project details; remove anything that does not apply.
 
-## Features
+## Design principles
 
-{{features}}
+<!-- Writing brief: Document design principles for this design system with concrete configuration, decisions, examples, compatibility constraints, and operational detail. -->
+{{design_principles}}
 
-## Supported platforms
+## Token architecture
 
-{{architecture}}
+<!-- Writing brief: Document token architecture for this design system with concrete configuration, decisions, examples, compatibility constraints, and operational detail. -->
+{{token_architecture}}
 
-## Prerequisites
+## Component maturity levels
 
-{{installation}}
+<!-- Writing brief: Document component maturity levels for this design system with concrete configuration, decisions, examples, compatibility constraints, and operational detail. -->
+{{component_maturity_levels}}
 
-## Install
+## Theming and modes
 
-{{usage_example}}
+<!-- Writing brief: Document theming and modes for this design system with concrete configuration, decisions, examples, compatibility constraints, and operational detail. -->
+{{theming_and_modes}}
 
-## First run
+## Accessibility criteria
 
-{{configuration}}
+<!-- Writing brief: Document accessibility criteria for this design system with concrete configuration, decisions, examples, compatibility constraints, and operational detail. -->
+{{accessibility_criteria}}
 
-## Usage examples
+## Contribution lifecycle
 
-{{development}}
+<!-- Writing brief: Document contribution lifecycle for this design system with concrete configuration, decisions, examples, compatibility constraints, and operational detail. -->
+{{contribution_lifecycle}}
 
-## API reference
+## Release and deprecation
 
-{{tests}}
+<!-- Writing brief: Document release and deprecation for this design system with concrete configuration, decisions, examples, compatibility constraints, and operational detail. -->
+{{release_and_deprecation}}
 
-## Environment variables
+## Adoption playbook
 
-{{support}}
+<!-- Writing brief: Document adoption playbook for this design system with concrete configuration, decisions, examples, compatibility constraints, and operational detail. -->
+{{adoption_playbook}}
 
-## Build
+## Maintainer checklist
 
-{{license}}
-
-## Release process
-
-{{overview}}
-
-## Known limitations
-
-{{features}}
-
-## Support
-
-{{architecture}}
+- What category-specific constraint would surprise a first-time adopter?
+- Which example proves the primary workflow actually works?
+- What should an operator, integrator, or contributor know before relying on this project?
 
 ---
-<sub>Design System edition · repository-22-design-system · Verify every detail before publishing.</sub>
+<sub>Design System blueprint · repository-22-design-system · Verify all claims before publishing.</sub>

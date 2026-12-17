@@ -2,35 +2,52 @@
 
 > {{tagline}}
 
-<!-- ReadmeForge template: profile-01-software-engineer | A tailored GitHub profile layout for software engineers. -->
+<!-- ReadmeForge template: profile-01-software-engineer -->
 
-## About
+> **Profile angle:** shipped systems, technical decisions, measurable outcomes, and next problem space.
 
-{{about}}
+Keep this profile evidence-led. Prefer links, shipped work, measurable outcomes, and specific interests over unsupported skill lists.
 
-## What I build
+## Engineering profile
 
-{{strengths}}
+<!-- Writing brief: Present engineering profile for a software engineer with your specific role, evidence, links, and outcomes. Avoid generic skill claims. -->
+{{engineering_profile}}
 
-## Technical toolkit
+## Systems I have shipped
 
-{{technologies}}
+<!-- Writing brief: Present systems i have shipped for a software engineer with your specific role, evidence, links, and outcomes. Avoid generic skill claims. -->
+{{systems_i_have_shipped}}
 
-## Selected projects
+## Technical strengths
 
-{{featured_work}}
+<!-- Writing brief: Present technical strengths for a software engineer with your specific role, evidence, links, and outcomes. Avoid generic skill claims. -->
+{{technical_strengths}}
 
-## Current focus
+## Architecture decisions
 
-{{approach}}
+<!-- Writing brief: Present architecture decisions for a software engineer with your specific role, evidence, links, and outcomes. Avoid generic skill claims. -->
+{{architecture_decisions}}
 
-## Learning
+## Selected repositories
 
-{{current_focus}}
+<!-- Writing brief: Present selected repositories for a software engineer with your specific role, evidence, links, and outcomes. Avoid generic skill claims. -->
+{{selected_repositories}}
 
-## Let's connect
+## How I collaborate
 
-{{learning}}
+<!-- Writing brief: Present how i collaborate for a software engineer with your specific role, evidence, links, and outcomes. Avoid generic skill claims. -->
+{{how_i_collaborate}}
+
+## Current engineering questions
+
+<!-- Writing brief: Present current engineering questions for a software engineer with your specific role, evidence, links, and outcomes. Avoid generic skill claims. -->
+{{current_engineering_questions}}
+
+## Proof of work
+
+- Link to one representative artifact.
+- Explain your personal contribution and the decisions you owned.
+- State the outcome or what you learned, with evidence where possible.
 
 ---
-<sub>Software Engineer edition · profile-01-software-engineer · Verify every detail before publishing.</sub>
+<sub>Software Engineer blueprint · profile-01-software-engineer · Verify all claims before publishing.</sub>

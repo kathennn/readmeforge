@@ -2,35 +2,52 @@
 
 > {{tagline}}
 
-<!-- ReadmeForge template: profile-42-creative-coder | A tailored GitHub profile layout for creative coders. -->
+<!-- ReadmeForge template: profile-42-creative-coder -->
 
-## Introduction
+> **Profile angle:** generative systems, interactive experiments, visual outcomes, and creative tooling.
 
-{{about}}
+Keep this profile evidence-led. Prefer links, shipped work, measurable outcomes, and specific interests over unsupported skill lists.
 
-## Core skills
+## Creative coding statement
 
-{{strengths}}
+<!-- Writing brief: Present creative coding statement for a creative coder with your specific role, evidence, links, and outcomes. Avoid generic skill claims. -->
+{{creative_coding_statement}}
 
-## Tools and technologies
+## Generative tools and languages
 
-{{technologies}}
+<!-- Writing brief: Present generative tools and languages for a creative coder with your specific role, evidence, links, and outcomes. Avoid generic skill claims. -->
+{{generative_tools_and_languages}}
 
-## Featured repositories
+## Interactive experiments
 
-{{featured_work}}
+<!-- Writing brief: Present interactive experiments for a creative coder with your specific role, evidence, links, and outcomes. Avoid generic skill claims. -->
+{{interactive_experiments}}
 
-## Engineering interests
+## Selected visual work
 
-{{approach}}
+<!-- Writing brief: Present selected visual work for a creative coder with your specific role, evidence, links, and outcomes. Avoid generic skill claims. -->
+{{selected_visual_work}}
 
-## Community
+## Process and inspirations
 
-{{current_focus}}
+<!-- Writing brief: Present process and inspirations for a creative coder with your specific role, evidence, links, and outcomes. Avoid generic skill claims. -->
+{{process_and_inspirations}}
 
-## Contact
+## Live sketches
 
-{{learning}}
+<!-- Writing brief: Present live sketches for a creative coder with your specific role, evidence, links, and outcomes. Avoid generic skill claims. -->
+{{live_sketches}}
+
+## Current explorations
+
+<!-- Writing brief: Present current explorations for a creative coder with your specific role, evidence, links, and outcomes. Avoid generic skill claims. -->
+{{current_explorations}}
+
+## Proof of work
+
+- Link to one representative artifact.
+- Explain your personal contribution and the decisions you owned.
+- State the outcome or what you learned, with evidence where possible.
 
 ---
-<sub>Creative Coder edition · profile-42-creative-coder · Verify every detail before publishing.</sub>
+<sub>Creative Coder blueprint · profile-42-creative-coder · Verify all claims before publishing.</sub>

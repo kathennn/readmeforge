@@ -2,47 +2,57 @@
 
 > {{description}}
 
-<!-- ReadmeForge template: repository-39-scientific-research | A purpose-built README layout for scientific research projects. -->
+<!-- ReadmeForge template: repository-39-scientific-research -->
 
-## Purpose and scope
+> **Documentation focus:** research question, hypothesis, methods, dataset provenance, environment, statistical analysis, limitations, and reproducibility.
 
-{{overview}}
+Replace each writing brief with verified project details; remove anything that does not apply.
 
-## Safe use
+## Research question
 
-{{features}}
+<!-- Writing brief: Document research question for this scientific research with concrete configuration, decisions, examples, compatibility constraints, and operational detail. -->
+{{research_question}}
 
-## Capabilities
+## Hypothesis and variables
 
-{{architecture}}
+<!-- Writing brief: Document hypothesis and variables for this scientific research with concrete configuration, decisions, examples, compatibility constraints, and operational detail. -->
+{{hypothesis_and_variables}}
 
-## Install
+## Dataset provenance
 
-{{installation}}
+<!-- Writing brief: Document dataset provenance for this scientific research with concrete configuration, decisions, examples, compatibility constraints, and operational detail. -->
+{{dataset_provenance}}
 
-## Quick start
+## Experimental protocol
 
-{{usage_example}}
+<!-- Writing brief: Document experimental protocol for this scientific research with concrete configuration, decisions, examples, compatibility constraints, and operational detail. -->
+{{experimental_protocol}}
 
-## Inputs and outputs
+## Environment and dependencies
 
-{{configuration}}
+<!-- Writing brief: Document environment and dependencies for this scientific research with concrete configuration, decisions, examples, compatibility constraints, and operational detail. -->
+{{environment_and_dependencies}}
 
-## Interpret results
+## Statistical analysis
 
-{{development}}
+<!-- Writing brief: Document statistical analysis for this scientific research with concrete configuration, decisions, examples, compatibility constraints, and operational detail. -->
+{{statistical_analysis}}
 
-## Limitations
+## Reproduction steps
 
-{{tests}}
+<!-- Writing brief: Document reproduction steps for this scientific research with concrete configuration, decisions, examples, compatibility constraints, and operational detail. -->
+{{reproduction_steps}}
 
-## Responsible disclosure
+## Limitations and citations
 
-{{support}}
+<!-- Writing brief: Document limitations and citations for this scientific research with concrete configuration, decisions, examples, compatibility constraints, and operational detail. -->
+{{limitations_and_citations}}
 
-## Support
+## Maintainer checklist
 
-{{license}}
+- What category-specific constraint would surprise a first-time adopter?
+- Which example proves the primary workflow actually works?
+- What should an operator, integrator, or contributor know before relying on this project?
 
 ---
-<sub>Scientific Research edition · repository-39-scientific-research · Verify every detail before publishing.</sub>
+<sub>Scientific Research blueprint · repository-39-scientific-research · Verify all claims before publishing.</sub>

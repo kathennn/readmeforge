@@ -2,51 +2,57 @@
 
 > {{description}}
 
-<!-- ReadmeForge template: repository-08-static-website | A purpose-built README layout for static website projects. -->
+<!-- ReadmeForge template: repository-08-static-website -->
 
-## Architecture
+> **Documentation focus:** content model, build pipeline, assets, routing, SEO, hosting/CDN, previews, and cache invalidation.
 
-{{overview}}
+Replace each writing brief with verified project details; remove anything that does not apply.
 
-## Infrastructure
+## Content architecture
 
-{{features}}
+<!-- Writing brief: Document content architecture for this static website with concrete configuration, decisions, examples, compatibility constraints, and operational detail. -->
+{{content_architecture}}
 
-## Provisioning
+## Rendering and routing
 
-{{architecture}}
+<!-- Writing brief: Document rendering and routing for this static website with concrete configuration, decisions, examples, compatibility constraints, and operational detail. -->
+{{rendering_and_routing}}
 
-## Secrets and credentials
+## Asset optimization
 
-{{installation}}
+<!-- Writing brief: Document asset optimization for this static website with concrete configuration, decisions, examples, compatibility constraints, and operational detail. -->
+{{asset_optimization}}
 
-## Plan changes
+## SEO and metadata
 
-{{usage_example}}
+<!-- Writing brief: Document seo and metadata for this static website with concrete configuration, decisions, examples, compatibility constraints, and operational detail. -->
+{{seo_and_metadata}}
 
-## Apply safely
+## Local preview
 
-{{configuration}}
+<!-- Writing brief: Document local preview for this static website with concrete configuration, decisions, examples, compatibility constraints, and operational detail. -->
+{{local_preview}}
 
-## Environments
+## Hosting and CDN
 
-{{development}}
+<!-- Writing brief: Document hosting and cdn for this static website with concrete configuration, decisions, examples, compatibility constraints, and operational detail. -->
+{{hosting_and_cdn}}
 
-## State and backups
+## Cache strategy
 
-{{tests}}
+<!-- Writing brief: Document cache strategy for this static website with concrete configuration, decisions, examples, compatibility constraints, and operational detail. -->
+{{cache_strategy}}
 
-## Monitoring
+## Editorial workflow
 
-{{support}}
+<!-- Writing brief: Document editorial workflow for this static website with concrete configuration, decisions, examples, compatibility constraints, and operational detail. -->
+{{editorial_workflow}}
 
-## Recovery
+## Maintainer checklist
 
-{{license}}
-
-## Security
-
-{{overview}}
+- What category-specific constraint would surprise a first-time adopter?
+- Which example proves the primary workflow actually works?
+- What should an operator, integrator, or contributor know before relying on this project?
 
 ---
-<sub>Static Website edition · repository-08-static-website · Verify every detail before publishing.</sub>
+<sub>Static Website blueprint · repository-08-static-website · Verify all claims before publishing.</sub>

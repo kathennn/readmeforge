@@ -2,35 +2,52 @@
 
 > {{tagline}}
 
-<!-- ReadmeForge template: profile-37-platform-engineer | A tailored GitHub profile layout for platform engineers. -->
+<!-- ReadmeForge template: profile-37-platform-engineer -->
 
-## Research interests
+> **Profile angle:** internal platforms, paved roads, self-service, developer productivity, governance, and reliability.
 
-{{about}}
+Keep this profile evidence-led. Prefer links, shipped work, measurable outcomes, and specific interests over unsupported skill lists.
 
-## Methods and tools
+## Platform mission
 
-{{strengths}}
+<!-- Writing brief: Present platform mission for a platform engineer with your specific role, evidence, links, and outcomes. Avoid generic skill claims. -->
+{{platform_mission}}
 
-## Selected work
+## Internal developer products
 
-{{technologies}}
+<!-- Writing brief: Present internal developer products for a platform engineer with your specific role, evidence, links, and outcomes. Avoid generic skill claims. -->
+{{internal_developer_products}}
 
-## Publications and writing
+## Paved roads and self-service
 
-{{featured_work}}
+<!-- Writing brief: Present paved roads and self-service for a platform engineer with your specific role, evidence, links, and outcomes. Avoid generic skill claims. -->
+{{paved_roads_and_self_service}}
 
-## Open datasets
+## Platform architecture
 
-{{approach}}
+<!-- Writing brief: Present platform architecture for a platform engineer with your specific role, evidence, links, and outcomes. Avoid generic skill claims. -->
+{{platform_architecture}}
 
-## Collaborations
+## Adoption and productivity outcomes
 
-{{current_focus}}
+<!-- Writing brief: Present adoption and productivity outcomes for a platform engineer with your specific role, evidence, links, and outcomes. Avoid generic skill claims. -->
+{{adoption_and_productivity_outcomes}}
 
-## Contact
+## Governance and guardrails
 
-{{learning}}
+<!-- Writing brief: Present governance and guardrails for a platform engineer with your specific role, evidence, links, and outcomes. Avoid generic skill claims. -->
+{{governance_and_guardrails}}
+
+## Current platform roadmap
+
+<!-- Writing brief: Present current platform roadmap for a platform engineer with your specific role, evidence, links, and outcomes. Avoid generic skill claims. -->
+{{current_platform_roadmap}}
+
+## Proof of work
+
+- Link to one representative artifact.
+- Explain your personal contribution and the decisions you owned.
+- State the outcome or what you learned, with evidence where possible.
 
 ---
-<sub>Platform Engineer edition · profile-37-platform-engineer · Verify every detail before publishing.</sub>
+<sub>Platform Engineer blueprint · profile-37-platform-engineer · Verify all claims before publishing.</sub>

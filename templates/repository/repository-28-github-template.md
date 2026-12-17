@@ -2,51 +2,57 @@
 
 > {{description}}
 
-<!-- ReadmeForge template: repository-28-github-template | A purpose-built README layout for github template projects. -->
+<!-- ReadmeForge template: repository-28-github-template -->
 
-## Architecture
+> **Documentation focus:** scaffolded files, repository setup, placeholder replacement, branch protections, issue/PR defaults, and first contribution.
 
-{{overview}}
+Replace each writing brief with verified project details; remove anything that does not apply.
 
-## Infrastructure
+## What the template creates
 
-{{features}}
+<!-- Writing brief: Document what the template creates for this github template with concrete configuration, decisions, examples, compatibility constraints, and operational detail. -->
+{{what_the_template_creates}}
 
-## Provisioning
+## Before first push
 
-{{architecture}}
+<!-- Writing brief: Document before first push for this github template with concrete configuration, decisions, examples, compatibility constraints, and operational detail. -->
+{{before_first_push}}
 
-## Secrets and credentials
+## Replaceable project identity
 
-{{installation}}
+<!-- Writing brief: Document replaceable project identity for this github template with concrete configuration, decisions, examples, compatibility constraints, and operational detail. -->
+{{replaceable_project_identity}}
 
-## Plan changes
+## Repository settings
 
-{{usage_example}}
+<!-- Writing brief: Document repository settings for this github template with concrete configuration, decisions, examples, compatibility constraints, and operational detail. -->
+{{repository_settings}}
 
-## Apply safely
+## Issue and PR conventions
 
-{{configuration}}
+<!-- Writing brief: Document issue and pr conventions for this github template with concrete configuration, decisions, examples, compatibility constraints, and operational detail. -->
+{{issue_and_pr_conventions}}
 
-## Environments
+## First local run
 
-{{development}}
+<!-- Writing brief: Document first local run for this github template with concrete configuration, decisions, examples, compatibility constraints, and operational detail. -->
+{{first_local_run}}
 
-## State and backups
+## Customization boundaries
 
-{{tests}}
+<!-- Writing brief: Document customization boundaries for this github template with concrete configuration, decisions, examples, compatibility constraints, and operational detail. -->
+{{customization_boundaries}}
 
-## Monitoring
+## Keep the template current
 
-{{support}}
+<!-- Writing brief: Document keep the template current for this github template with concrete configuration, decisions, examples, compatibility constraints, and operational detail. -->
+{{keep_the_template_current}}
 
-## Recovery
+## Maintainer checklist
 
-{{license}}
-
-## Security
-
-{{overview}}
+- What category-specific constraint would surprise a first-time adopter?
+- Which example proves the primary workflow actually works?
+- What should an operator, integrator, or contributor know before relying on this project?
 
 ---
-<sub>GitHub Template edition · repository-28-github-template · Verify every detail before publishing.</sub>
+<sub>GitHub Template blueprint · repository-28-github-template · Verify all claims before publishing.</sub>

@@ -2,59 +2,57 @@
 
 > {{description}}
 
-<!-- ReadmeForge template: repository-12-machine-learning | A purpose-built README layout for machine learning projects. -->
+<!-- ReadmeForge template: repository-12-machine-learning -->
 
-## Project goals
+> **Documentation focus:** dataset provenance, preprocessing, features, training configuration, metrics, baselines, artifacts, and reproducibility.
 
-{{overview}}
+Replace each writing brief with verified project details; remove anything that does not apply.
 
-## Features
+## Learning objective
 
-{{features}}
+<!-- Writing brief: Document learning objective for this machine learning with concrete configuration, decisions, examples, compatibility constraints, and operational detail. -->
+{{learning_objective}}
 
-## Supported platforms
+## Dataset card
 
-{{architecture}}
+<!-- Writing brief: Document dataset card for this machine learning with concrete configuration, decisions, examples, compatibility constraints, and operational detail. -->
+{{dataset_card}}
 
-## Prerequisites
+## Feature engineering
 
-{{installation}}
+<!-- Writing brief: Document feature engineering for this machine learning with concrete configuration, decisions, examples, compatibility constraints, and operational detail. -->
+{{feature_engineering}}
 
-## Install
+## Training recipe
 
-{{usage_example}}
+<!-- Writing brief: Document training recipe for this machine learning with concrete configuration, decisions, examples, compatibility constraints, and operational detail. -->
+{{training_recipe}}
 
-## First run
+## Evaluation protocol
 
-{{configuration}}
+<!-- Writing brief: Document evaluation protocol for this machine learning with concrete configuration, decisions, examples, compatibility constraints, and operational detail. -->
+{{evaluation_protocol}}
 
-## Usage examples
+## Model artifacts
 
-{{development}}
+<!-- Writing brief: Document model artifacts for this machine learning with concrete configuration, decisions, examples, compatibility constraints, and operational detail. -->
+{{model_artifacts}}
 
-## API reference
+## Inference interface
 
-{{tests}}
+<!-- Writing brief: Document inference interface for this machine learning with concrete configuration, decisions, examples, compatibility constraints, and operational detail. -->
+{{inference_interface}}
 
-## Environment variables
+## Monitoring and drift
 
-{{support}}
+<!-- Writing brief: Document monitoring and drift for this machine learning with concrete configuration, decisions, examples, compatibility constraints, and operational detail. -->
+{{monitoring_and_drift}}
 
-## Build
+## Maintainer checklist
 
-{{license}}
-
-## Release process
-
-{{overview}}
-
-## Known limitations
-
-{{features}}
-
-## Support
-
-{{architecture}}
+- What category-specific constraint would surprise a first-time adopter?
+- Which example proves the primary workflow actually works?
+- What should an operator, integrator, or contributor know before relying on this project?
 
 ---
-<sub>Machine Learning edition · repository-12-machine-learning · Verify every detail before publishing.</sub>
+<sub>Machine Learning blueprint · repository-12-machine-learning · Verify all claims before publishing.</sub>

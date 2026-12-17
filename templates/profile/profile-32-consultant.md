@@ -2,35 +2,52 @@
 
 > {{tagline}}
 
-<!-- ReadmeForge template: profile-32-consultant | A tailored GitHub profile layout for consultants. -->
+<!-- ReadmeForge template: profile-32-consultant -->
 
-## Introduction
+> **Profile angle:** expertise, diagnostic approach, architecture outcomes, communication, and engagement model.
 
-{{about}}
+Keep this profile evidence-led. Prefer links, shipped work, measurable outcomes, and specific interests over unsupported skill lists.
 
-## Core skills
+## Consulting focus
 
-{{strengths}}
+<!-- Writing brief: Present consulting focus for a consultant with your specific role, evidence, links, and outcomes. Avoid generic skill claims. -->
+{{consulting_focus}}
 
-## Tools and technologies
+## Domains and expertise
 
-{{technologies}}
+<!-- Writing brief: Present domains and expertise for a consultant with your specific role, evidence, links, and outcomes. Avoid generic skill claims. -->
+{{domains_and_expertise}}
 
-## Featured repositories
+## Discovery and assessment method
 
-{{featured_work}}
+<!-- Writing brief: Present discovery and assessment method for a consultant with your specific role, evidence, links, and outcomes. Avoid generic skill claims. -->
+{{discovery_and_assessment_method}}
 
-## Engineering interests
+## Architecture and delivery work
 
-{{approach}}
+<!-- Writing brief: Present architecture and delivery work for a consultant with your specific role, evidence, links, and outcomes. Avoid generic skill claims. -->
+{{architecture_and_delivery_work}}
 
-## Community
+## Client outcomes
 
-{{current_focus}}
+<!-- Writing brief: Present client outcomes for a consultant with your specific role, evidence, links, and outcomes. Avoid generic skill claims. -->
+{{client_outcomes}}
 
-## Contact
+## Engagement principles
 
-{{learning}}
+<!-- Writing brief: Present engagement principles for a consultant with your specific role, evidence, links, and outcomes. Avoid generic skill claims. -->
+{{engagement_principles}}
+
+## Contact and availability
+
+<!-- Writing brief: Present contact and availability for a consultant with your specific role, evidence, links, and outcomes. Avoid generic skill claims. -->
+{{contact_and_availability}}
+
+## Proof of work
+
+- Link to one representative artifact.
+- Explain your personal contribution and the decisions you owned.
+- State the outcome or what you learned, with evidence where possible.
 
 ---
-<sub>Consultant edition · profile-32-consultant · Verify every detail before publishing.</sub>
+<sub>Consultant blueprint · profile-32-consultant · Verify all claims before publishing.</sub>

@@ -2,51 +2,57 @@
 
 > {{description}}
 
-<!-- ReadmeForge template: repository-16-game-project | A purpose-built README layout for game project projects. -->
+<!-- ReadmeForge template: repository-16-game-project -->
 
-## Package overview
+> **Documentation focus:** gameplay loop, controls, platforms, engine version, asset pipeline, save data, performance, and build targets.
 
-{{overview}}
+Replace each writing brief with verified project details; remove anything that does not apply.
 
-## Compatibility
+## Game concept and loop
 
-{{features}}
+<!-- Writing brief: Document game concept and loop for this game project with concrete configuration, decisions, examples, compatibility constraints, and operational detail. -->
+{{game_concept_and_loop}}
 
-## Installation
+## Controls and input map
 
-{{architecture}}
+<!-- Writing brief: Document controls and input map for this game project with concrete configuration, decisions, examples, compatibility constraints, and operational detail. -->
+{{controls_and_input_map}}
 
-## Quick example
+## Engine and platform targets
 
-{{installation}}
+<!-- Writing brief: Document engine and platform targets for this game project with concrete configuration, decisions, examples, compatibility constraints, and operational detail. -->
+{{engine_and_platform_targets}}
 
-## Core concepts
+## Scenes and systems
 
-{{usage_example}}
+<!-- Writing brief: Document scenes and systems for this game project with concrete configuration, decisions, examples, compatibility constraints, and operational detail. -->
+{{scenes_and_systems}}
 
-## API surface
+## Assets and content pipeline
 
-{{configuration}}
+<!-- Writing brief: Document assets and content pipeline for this game project with concrete configuration, decisions, examples, compatibility constraints, and operational detail. -->
+{{assets_and_content_pipeline}}
 
-## Examples
+## Save data and progression
 
-{{development}}
+<!-- Writing brief: Document save data and progression for this game project with concrete configuration, decisions, examples, compatibility constraints, and operational detail. -->
+{{save_data_and_progression}}
 
-## Error handling
+## Performance budgets
 
-{{tests}}
+<!-- Writing brief: Document performance budgets for this game project with concrete configuration, decisions, examples, compatibility constraints, and operational detail. -->
+{{performance_budgets}}
 
-## Performance
+## Build and playtest
 
-{{support}}
+<!-- Writing brief: Document build and playtest for this game project with concrete configuration, decisions, examples, compatibility constraints, and operational detail. -->
+{{build_and_playtest}}
 
-## Versioning
+## Maintainer checklist
 
-{{license}}
-
-## Contributing
-
-{{overview}}
+- What category-specific constraint would surprise a first-time adopter?
+- Which example proves the primary workflow actually works?
+- What should an operator, integrator, or contributor know before relying on this project?
 
 ---
-<sub>Game Project edition · repository-16-game-project · Verify every detail before publishing.</sub>
+<sub>Game Project blueprint · repository-16-game-project · Verify all claims before publishing.</sub>

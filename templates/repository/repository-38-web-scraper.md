@@ -2,51 +2,57 @@
 
 > {{description}}
 
-<!-- ReadmeForge template: repository-38-web-scraper | A purpose-built README layout for web scraper projects. -->
+<!-- ReadmeForge template: repository-38-web-scraper -->
 
-## Architecture
+> **Documentation focus:** permitted targets, robots/terms compliance, pacing, selectors, extraction schema, deduplication, retries, and provenance.
 
-{{overview}}
+Replace each writing brief with verified project details; remove anything that does not apply.
 
-## Infrastructure
+## Permitted collection scope
 
-{{features}}
+<!-- Writing brief: Document permitted collection scope for this web scraper with concrete configuration, decisions, examples, compatibility constraints, and operational detail. -->
+{{permitted_collection_scope}}
 
-## Provisioning
+## Request etiquette
 
-{{architecture}}
+<!-- Writing brief: Document request etiquette for this web scraper with concrete configuration, decisions, examples, compatibility constraints, and operational detail. -->
+{{request_etiquette}}
 
-## Secrets and credentials
+## Page selection and selectors
 
-{{installation}}
+<!-- Writing brief: Document page selection and selectors for this web scraper with concrete configuration, decisions, examples, compatibility constraints, and operational detail. -->
+{{page_selection_and_selectors}}
 
-## Plan changes
+## Extraction schema
 
-{{usage_example}}
+<!-- Writing brief: Document extraction schema for this web scraper with concrete configuration, decisions, examples, compatibility constraints, and operational detail. -->
+{{extraction_schema}}
 
-## Apply safely
+## Normalization and deduplication
 
-{{configuration}}
+<!-- Writing brief: Document normalization and deduplication for this web scraper with concrete configuration, decisions, examples, compatibility constraints, and operational detail. -->
+{{normalization_and_deduplication}}
 
-## Environments
+## Retries and checkpoints
 
-{{development}}
+<!-- Writing brief: Document retries and checkpoints for this web scraper with concrete configuration, decisions, examples, compatibility constraints, and operational detail. -->
+{{retries_and_checkpoints}}
 
-## State and backups
+## Data provenance
 
-{{tests}}
+<!-- Writing brief: Document data provenance for this web scraper with concrete configuration, decisions, examples, compatibility constraints, and operational detail. -->
+{{data_provenance}}
 
-## Monitoring
+## Legal and operational limits
 
-{{support}}
+<!-- Writing brief: Document legal and operational limits for this web scraper with concrete configuration, decisions, examples, compatibility constraints, and operational detail. -->
+{{legal_and_operational_limits}}
 
-## Recovery
+## Maintainer checklist
 
-{{license}}
-
-## Security
-
-{{overview}}
+- What category-specific constraint would surprise a first-time adopter?
+- Which example proves the primary workflow actually works?
+- What should an operator, integrator, or contributor know before relying on this project?
 
 ---
-<sub>Web Scraper edition · repository-38-web-scraper · Verify every detail before publishing.</sub>
+<sub>Web Scraper blueprint · repository-38-web-scraper · Verify all claims before publishing.</sub>

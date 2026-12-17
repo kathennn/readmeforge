@@ -2,35 +2,52 @@
 
 > {{tagline}}
 
-<!-- ReadmeForge template: profile-40-embedded-engineer | A tailored GitHub profile layout for embedded engineers. -->
+<!-- ReadmeForge template: profile-40-embedded-engineer -->
 
-## Creative toolkit
+> **Profile angle:** hardware/software boundaries, resource constraints, real-time behavior, interfaces, and debugging.
 
-{{about}}
+Keep this profile evidence-led. Prefer links, shipped work, measurable outcomes, and specific interests over unsupported skill lists.
 
-## Experiments and sketches
+## Embedded systems profile
 
-{{strengths}}
+<!-- Writing brief: Present embedded systems profile for a embedded engineer with your specific role, evidence, links, and outcomes. Avoid generic skill claims. -->
+{{embedded_systems_profile}}
 
-## Selected projects
+## MCUs and toolchains
 
-{{technologies}}
+<!-- Writing brief: Present mcus and toolchains for a embedded engineer with your specific role, evidence, links, and outcomes. Avoid generic skill claims. -->
+{{mcus_and_toolchains}}
 
-## Inspiration
+## Hardware interfaces
 
-{{featured_work}}
+<!-- Writing brief: Present hardware interfaces for a embedded engineer with your specific role, evidence, links, and outcomes. Avoid generic skill claims. -->
+{{hardware_interfaces}}
 
-## Current explorations
+## Real-time and resource constraints
 
-{{approach}}
+<!-- Writing brief: Present real-time and resource constraints for a embedded engineer with your specific role, evidence, links, and outcomes. Avoid generic skill claims. -->
+{{real_time_and_resource_constraints}}
 
-## Community
+## Firmware projects
 
-{{current_focus}}
+<!-- Writing brief: Present firmware projects for a embedded engineer with your specific role, evidence, links, and outcomes. Avoid generic skill claims. -->
+{{firmware_projects}}
 
-## Elsewhere
+## Debugging and validation
 
-{{learning}}
+<!-- Writing brief: Present debugging and validation for a embedded engineer with your specific role, evidence, links, and outcomes. Avoid generic skill claims. -->
+{{debugging_and_validation}}
+
+## Current hardware work
+
+<!-- Writing brief: Present current hardware work for a embedded engineer with your specific role, evidence, links, and outcomes. Avoid generic skill claims. -->
+{{current_hardware_work}}
+
+## Proof of work
+
+- Link to one representative artifact.
+- Explain your personal contribution and the decisions you owned.
+- State the outcome or what you learned, with evidence where possible.
 
 ---
-<sub>Embedded Engineer edition · profile-40-embedded-engineer · Verify every detail before publishing.</sub>
+<sub>Embedded Engineer blueprint · profile-40-embedded-engineer · Verify all claims before publishing.</sub>

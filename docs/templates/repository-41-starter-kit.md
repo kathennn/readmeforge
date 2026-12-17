@@ -2,67 +2,57 @@
 
 > {{description}}
 
-<!-- ReadmeForge template: repository-41-starter-kit | A purpose-built README layout for starter kit projects. -->
+<!-- ReadmeForge template: repository-41-starter-kit -->
 
-## Overview
+> **Documentation focus:** included decisions, supported stack, setup, environment, replaceable modules, deployment, and what to remove.
 
-{{overview}}
+Replace each writing brief with verified project details; remove anything that does not apply.
 
-## Why it exists
+## What is included
 
-{{features}}
+<!-- Writing brief: Document what is included for this starter kit with concrete configuration, decisions, examples, compatibility constraints, and operational detail. -->
+{{what_is_included}}
 
-## Key capabilities
+## Opinionated defaults
 
-{{architecture}}
+<!-- Writing brief: Document opinionated defaults for this starter kit with concrete configuration, decisions, examples, compatibility constraints, and operational detail. -->
+{{opinionated_defaults}}
 
-## Architecture
+## First-run checklist
 
-{{installation}}
+<!-- Writing brief: Document first-run checklist for this starter kit with concrete configuration, decisions, examples, compatibility constraints, and operational detail. -->
+{{first_run_checklist}}
 
-## Requirements
+## Environment and secrets
 
-{{usage_example}}
+<!-- Writing brief: Document environment and secrets for this starter kit with concrete configuration, decisions, examples, compatibility constraints, and operational detail. -->
+{{environment_and_secrets}}
 
-## Installation
+## Replace the sample modules
 
-{{configuration}}
+<!-- Writing brief: Document replace the sample modules for this starter kit with concrete configuration, decisions, examples, compatibility constraints, and operational detail. -->
+{{replace_the_sample_modules}}
 
-## Quick start
+## Development and test commands
 
-{{development}}
+<!-- Writing brief: Document development and test commands for this starter kit with concrete configuration, decisions, examples, compatibility constraints, and operational detail. -->
+{{development_and_test_commands}}
 
-## Configuration
+## Deployment path
 
-{{tests}}
+<!-- Writing brief: Document deployment path for this starter kit with concrete configuration, decisions, examples, compatibility constraints, and operational detail. -->
+{{deployment_path}}
 
-## Development
+## Production readiness
 
-{{support}}
+<!-- Writing brief: Document production readiness for this starter kit with concrete configuration, decisions, examples, compatibility constraints, and operational detail. -->
+{{production_readiness}}
 
-## Testing
+## Maintainer checklist
 
-{{license}}
-
-## Deployment
-
-{{overview}}
-
-## Troubleshooting
-
-{{features}}
-
-## Roadmap
-
-{{architecture}}
-
-## Contributing
-
-{{installation}}
-
-## License
-
-{{usage_example}}
+- What category-specific constraint would surprise a first-time adopter?
+- Which example proves the primary workflow actually works?
+- What should an operator, integrator, or contributor know before relying on this project?
 
 ---
-<sub>Starter Kit edition · repository-41-starter-kit · Verify every detail before publishing.</sub>
+<sub>Starter Kit blueprint · repository-41-starter-kit · Verify all claims before publishing.</sub>

@@ -2,47 +2,57 @@
 
 > {{description}}
 
-<!-- ReadmeForge template: repository-25-docker-image | A purpose-built README layout for docker image projects. -->
+<!-- ReadmeForge template: repository-25-docker-image -->
 
-## What it does
+> **Documentation focus:** image purpose, tags, base image, ports, volumes, environment, healthcheck, non-root behavior, and run examples.
 
-{{overview}}
+Replace each writing brief with verified project details; remove anything that does not apply.
 
-## Command reference
+## Image purpose and tags
 
-{{features}}
+<!-- Writing brief: Document image purpose and tags for this docker image with concrete configuration, decisions, examples, compatibility constraints, and operational detail. -->
+{{image_purpose_and_tags}}
 
-## Install
+## Base image and build stages
 
-{{architecture}}
+<!-- Writing brief: Document base image and build stages for this docker image with concrete configuration, decisions, examples, compatibility constraints, and operational detail. -->
+{{base_image_and_build_stages}}
 
-## Interactive walkthrough
+## Entrypoint and command
 
-{{installation}}
+<!-- Writing brief: Document entrypoint and command for this docker image with concrete configuration, decisions, examples, compatibility constraints, and operational detail. -->
+{{entrypoint_and_command}}
 
-## Options and flags
+## Ports and persistent paths
 
-{{usage_example}}
+<!-- Writing brief: Document ports and persistent paths for this docker image with concrete configuration, decisions, examples, compatibility constraints, and operational detail. -->
+{{ports_and_persistent_paths}}
 
-## Recipes
+## Runtime configuration
 
-{{configuration}}
+<!-- Writing brief: Document runtime configuration for this docker image with concrete configuration, decisions, examples, compatibility constraints, and operational detail. -->
+{{runtime_configuration}}
 
-## Shell integration
+## Health and security posture
 
-{{development}}
+<!-- Writing brief: Document health and security posture for this docker image with concrete configuration, decisions, examples, compatibility constraints, and operational detail. -->
+{{health_and_security_posture}}
 
-## Exit codes
+## Architectures and platforms
 
-{{tests}}
+<!-- Writing brief: Document architectures and platforms for this docker image with concrete configuration, decisions, examples, compatibility constraints, and operational detail. -->
+{{architectures_and_platforms}}
 
-## Troubleshooting
+## Run and compose examples
 
-{{support}}
+<!-- Writing brief: Document run and compose examples for this docker image with concrete configuration, decisions, examples, compatibility constraints, and operational detail. -->
+{{run_and_compose_examples}}
 
-## Development
+## Maintainer checklist
 
-{{license}}
+- What category-specific constraint would surprise a first-time adopter?
+- Which example proves the primary workflow actually works?
+- What should an operator, integrator, or contributor know before relying on this project?
 
 ---
-<sub>Docker Image edition · repository-25-docker-image · Verify every detail before publishing.</sub>
+<sub>Docker Image blueprint · repository-25-docker-image · Verify all claims before publishing.</sub>

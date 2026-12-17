@@ -2,51 +2,57 @@
 
 > {{description}}
 
-<!-- ReadmeForge template: repository-27-github-action | A purpose-built README layout for github action projects. -->
+<!-- ReadmeForge template: repository-27-github-action -->
 
-## Product tour
+> **Documentation focus:** inputs, outputs, permissions, events, runners, secrets, version pinning, and workflow examples.
 
-{{overview}}
+Replace each writing brief with verified project details; remove anything that does not apply.
 
-## Use cases
+## Action purpose
 
-{{features}}
+<!-- Writing brief: Document action purpose for this github action with concrete configuration, decisions, examples, compatibility constraints, and operational detail. -->
+{{action_purpose}}
 
-## Screenshots
+## Inputs and defaults
 
-{{architecture}}
+<!-- Writing brief: Document inputs and defaults for this github action with concrete configuration, decisions, examples, compatibility constraints, and operational detail. -->
+{{inputs_and_defaults}}
 
-## Requirements
+## Outputs and artifacts
 
-{{installation}}
+<!-- Writing brief: Document outputs and artifacts for this github action with concrete configuration, decisions, examples, compatibility constraints, and operational detail. -->
+{{outputs_and_artifacts}}
 
-## Setup
+## Permissions and secrets
 
-{{usage_example}}
+<!-- Writing brief: Document permissions and secrets for this github action with concrete configuration, decisions, examples, compatibility constraints, and operational detail. -->
+{{permissions_and_secrets}}
 
-## User guide
+## Supported events and runners
 
-{{configuration}}
+<!-- Writing brief: Document supported events and runners for this github action with concrete configuration, decisions, examples, compatibility constraints, and operational detail. -->
+{{supported_events_and_runners}}
 
-## Settings
+## Workflow examples
 
-{{development}}
+<!-- Writing brief: Document workflow examples for this github action with concrete configuration, decisions, examples, compatibility constraints, and operational detail. -->
+{{workflow_examples}}
 
-## Accessibility
+## Compatibility and pinning
 
-{{tests}}
+<!-- Writing brief: Document compatibility and pinning for this github action with concrete configuration, decisions, examples, compatibility constraints, and operational detail. -->
+{{compatibility_and_pinning}}
 
-## Build and release
+## Testing and release
 
-{{support}}
+<!-- Writing brief: Document testing and release for this github action with concrete configuration, decisions, examples, compatibility constraints, and operational detail. -->
+{{testing_and_release}}
 
-## Privacy
+## Maintainer checklist
 
-{{license}}
-
-## FAQ
-
-{{overview}}
+- What category-specific constraint would surprise a first-time adopter?
+- Which example proves the primary workflow actually works?
+- What should an operator, integrator, or contributor know before relying on this project?
 
 ---
-<sub>GitHub Action edition · repository-27-github-action · Verify every detail before publishing.</sub>
+<sub>GitHub Action blueprint · repository-27-github-action · Verify all claims before publishing.</sub>

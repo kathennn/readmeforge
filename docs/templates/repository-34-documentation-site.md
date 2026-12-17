@@ -2,51 +2,57 @@
 
 > {{description}}
 
-<!-- ReadmeForge template: repository-34-documentation-site | A purpose-built README layout for documentation site projects. -->
+<!-- ReadmeForge template: repository-34-documentation-site -->
 
-## Problem statement
+> **Documentation focus:** information architecture, docs tooling, navigation, versioned docs, preview, link checking, accessibility, and contribution.
 
-{{overview}}
+Replace each writing brief with verified project details; remove anything that does not apply.
 
-## Approach
+## Audience and information architecture
 
-{{features}}
+<!-- Writing brief: Document audience and information architecture for this documentation site with concrete configuration, decisions, examples, compatibility constraints, and operational detail. -->
+{{audience_and_information_architecture}}
 
-## Data sources
+## Navigation and taxonomy
 
-{{architecture}}
+<!-- Writing brief: Document navigation and taxonomy for this documentation site with concrete configuration, decisions, examples, compatibility constraints, and operational detail. -->
+{{navigation_and_taxonomy}}
 
-## Reproducibility
+## Authoring toolchain
 
-{{installation}}
+<!-- Writing brief: Document authoring toolchain for this documentation site with concrete configuration, decisions, examples, compatibility constraints, and operational detail. -->
+{{authoring_toolchain}}
 
-## Environment setup
+## Versioned documentation
 
-{{usage_example}}
+<!-- Writing brief: Document versioned documentation for this documentation site with concrete configuration, decisions, examples, compatibility constraints, and operational detail. -->
+{{versioned_documentation}}
 
-## Run the workflow
+## Local preview and checks
 
-{{configuration}}
+<!-- Writing brief: Document local preview and checks for this documentation site with concrete configuration, decisions, examples, compatibility constraints, and operational detail. -->
+{{local_preview_and_checks}}
 
-## Evaluation
+## Search and discoverability
 
-{{development}}
+<!-- Writing brief: Document search and discoverability for this documentation site with concrete configuration, decisions, examples, compatibility constraints, and operational detail. -->
+{{search_and_discoverability}}
 
-## Results
+## Accessibility and localization
 
-{{tests}}
+<!-- Writing brief: Document accessibility and localization for this documentation site with concrete configuration, decisions, examples, compatibility constraints, and operational detail. -->
+{{accessibility_and_localization}}
 
-## Limitations
+## Contribution review
 
-{{support}}
+<!-- Writing brief: Document contribution review for this documentation site with concrete configuration, decisions, examples, compatibility constraints, and operational detail. -->
+{{contribution_review}}
 
-## Citation
+## Maintainer checklist
 
-{{license}}
-
-## Further work
-
-{{overview}}
+- What category-specific constraint would surprise a first-time adopter?
+- Which example proves the primary workflow actually works?
+- What should an operator, integrator, or contributor know before relying on this project?
 
 ---
-<sub>Documentation Site edition · repository-34-documentation-site · Verify every detail before publishing.</sub>
+<sub>Documentation Site blueprint · repository-34-documentation-site · Verify all claims before publishing.</sub>

@@ -34,11 +34,11 @@ function help(): void {
 Usage:
   readmeforge                         Start the interactive menu
   readmeforge --directory <path>      Scan a repository directory
-  readmeforge --list-templates        List all 100 templates
+  readmeforge --list-templates        List all available templates
   readmeforge --version               Print version
   readmeforge --help                  Show this help
 
-Targets: repository README (50 templates), GitHub profile README (50 templates).
+Targets: repository README and GitHub profile README.
 AI handoff: exports a prompt; no AI provider is called by ReadmeForge.`);
 }
 async function main(): Promise<void> {
@@ -57,7 +57,7 @@ async function main(): Promise<void> {
   console.log("\n╔══════════════════════════════════════════════════════════╗");
   console.log("║  READMEFORGE                                             ║");
   console.log("║  Forge a README that tells the right story.              ║");
-  console.log("║  100 curated layouts · Repository + GitHub profile      ║");
+  console.log("║  Curated README blueprints · Repository + Profile       ║");
   console.log("╚══════════════════════════════════════════════════════════╝");
   const target = await choose<Target>("01 / Choose your README", [
     { label: "Repository README", value: "repository", description: "Document a codebase, library, API, or application" },

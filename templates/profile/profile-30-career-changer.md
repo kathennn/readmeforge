@@ -2,35 +2,52 @@
 
 > {{tagline}}
 
-<!-- ReadmeForge template: profile-30-career-changer | A tailored GitHub profile layout for career changers. -->
+<!-- ReadmeForge template: profile-30-career-changer -->
 
-## Creative toolkit
+> **Profile angle:** transferable strengths, focused learning path, and credible practical projects.
 
-{{about}}
+Keep this profile evidence-led. Prefer links, shipped work, measurable outcomes, and specific interests over unsupported skill lists.
 
-## Experiments and sketches
+## Transition story
 
-{{strengths}}
+<!-- Writing brief: Present transition story for a career changer with your specific role, evidence, links, and outcomes. Avoid generic skill claims. -->
+{{transition_story}}
 
-## Selected projects
+## Transferable strengths
 
-{{technologies}}
+<!-- Writing brief: Present transferable strengths for a career changer with your specific role, evidence, links, and outcomes. Avoid generic skill claims. -->
+{{transferable_strengths}}
 
-## Inspiration
+## Technical learning path
 
-{{featured_work}}
+<!-- Writing brief: Present technical learning path for a career changer with your specific role, evidence, links, and outcomes. Avoid generic skill claims. -->
+{{technical_learning_path}}
 
-## Current explorations
+## Portfolio projects
 
-{{approach}}
+<!-- Writing brief: Present portfolio projects for a career changer with your specific role, evidence, links, and outcomes. Avoid generic skill claims. -->
+{{portfolio_projects}}
 
-## Community
+## Evidence of practical skills
 
-{{current_focus}}
+<!-- Writing brief: Present evidence of practical skills for a career changer with your specific role, evidence, links, and outcomes. Avoid generic skill claims. -->
+{{evidence_of_practical_skills}}
 
-## Elsewhere
+## Community and mentorship
 
-{{learning}}
+<!-- Writing brief: Present community and mentorship for a career changer with your specific role, evidence, links, and outcomes. Avoid generic skill claims. -->
+{{community_and_mentorship}}
+
+## Next career milestone
+
+<!-- Writing brief: Present next career milestone for a career changer with your specific role, evidence, links, and outcomes. Avoid generic skill claims. -->
+{{next_career_milestone}}
+
+## Proof of work
+
+- Link to one representative artifact.
+- Explain your personal contribution and the decisions you owned.
+- State the outcome or what you learned, with evidence where possible.
 
 ---
-<sub>Career Changer edition · profile-30-career-changer · Verify every detail before publishing.</sub>
+<sub>Career Changer blueprint · profile-30-career-changer · Verify all claims before publishing.</sub>

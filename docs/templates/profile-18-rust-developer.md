@@ -2,35 +2,52 @@
 
 > {{tagline}}
 
-<!-- ReadmeForge template: profile-18-rust-developer | A tailored GitHub profile layout for rust developers. -->
+<!-- ReadmeForge template: profile-18-rust-developer -->
 
-## Design and engineering
+> **Profile angle:** systems work, ownership-conscious APIs, performance, safe concurrency, and production use cases.
 
-{{about}}
+Keep this profile evidence-led. Prefer links, shipped work, measurable outcomes, and specific interests over unsupported skill lists.
 
-## Interfaces I have built
+## Rust systems profile
 
-{{strengths}}
+<!-- Writing brief: Present rust systems profile for a rust developer with your specific role, evidence, links, and outcomes. Avoid generic skill claims. -->
+{{rust_systems_profile}}
 
-## Component toolkit
+## Ownership and API design
 
-{{technologies}}
+<!-- Writing brief: Present ownership and api design for a rust developer with your specific role, evidence, links, and outcomes. Avoid generic skill claims. -->
+{{ownership_and_api_design}}
 
-## Accessibility
+## Crates and tooling
 
-{{featured_work}}
+<!-- Writing brief: Present crates and tooling for a rust developer with your specific role, evidence, links, and outcomes. Avoid generic skill claims. -->
+{{crates_and_tooling}}
 
-## Selected projects
+## Concurrency and performance
 
-{{approach}}
+<!-- Writing brief: Present concurrency and performance for a rust developer with your specific role, evidence, links, and outcomes. Avoid generic skill claims. -->
+{{concurrency_and_performance}}
 
-## Current explorations
+## Systems projects
 
-{{current_focus}}
+<!-- Writing brief: Present systems projects for a rust developer with your specific role, evidence, links, and outcomes. Avoid generic skill claims. -->
+{{systems_projects}}
 
-## Connect
+## Safety and testing practices
 
-{{learning}}
+<!-- Writing brief: Present safety and testing practices for a rust developer with your specific role, evidence, links, and outcomes. Avoid generic skill claims. -->
+{{safety_and_testing_practices}}
+
+## Current Rust focus
+
+<!-- Writing brief: Present current rust focus for a rust developer with your specific role, evidence, links, and outcomes. Avoid generic skill claims. -->
+{{current_rust_focus}}
+
+## Proof of work
+
+- Link to one representative artifact.
+- Explain your personal contribution and the decisions you owned.
+- State the outcome or what you learned, with evidence where possible.
 
 ---
-<sub>Rust Developer edition · profile-18-rust-developer · Verify every detail before publishing.</sub>
+<sub>Rust Developer blueprint · profile-18-rust-developer · Verify all claims before publishing.</sub>

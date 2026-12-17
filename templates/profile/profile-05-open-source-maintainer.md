@@ -2,35 +2,52 @@
 
 > {{tagline}}
 
-<!-- ReadmeForge template: profile-05-open-source-maintainer | A tailored GitHub profile layout for open source maintainers. -->
+<!-- ReadmeForge template: profile-05-open-source-maintainer -->
 
-## What I make
+> **Profile angle:** project health, releases, contribution pathways, community support, and governance.
 
-{{about}}
+Keep this profile evidence-led. Prefer links, shipped work, measurable outcomes, and specific interests over unsupported skill lists.
 
-## Products and experiments
+## Projects under stewardship
 
-{{strengths}}
+<!-- Writing brief: Present projects under stewardship for a open source maintainer with your specific role, evidence, links, and outcomes. Avoid generic skill claims. -->
+{{projects_under_stewardship}}
 
-## My toolkit
+## Maintainer responsibilities
 
-{{technologies}}
+<!-- Writing brief: Present maintainer responsibilities for a open source maintainer with your specific role, evidence, links, and outcomes. Avoid generic skill claims. -->
+{{maintainer_responsibilities}}
 
-## Selected work
+## Release and support model
 
-{{featured_work}}
+<!-- Writing brief: Present release and support model for a open source maintainer with your specific role, evidence, links, and outcomes. Avoid generic skill claims. -->
+{{release_and_support_model}}
 
-## Build notes
+## Contributor pathways
 
-{{approach}}
+<!-- Writing brief: Present contributor pathways for a open source maintainer with your specific role, evidence, links, and outcomes. Avoid generic skill claims. -->
+{{contributor_pathways}}
 
-## Now
+## Community health
 
-{{current_focus}}
+<!-- Writing brief: Present community health for a open source maintainer with your specific role, evidence, links, and outcomes. Avoid generic skill claims. -->
+{{community_health}}
 
-## Links
+## Governance and decisions
 
-{{learning}}
+<!-- Writing brief: Present governance and decisions for a open source maintainer with your specific role, evidence, links, and outcomes. Avoid generic skill claims. -->
+{{governance_and_decisions}}
+
+## Ways to help
+
+<!-- Writing brief: Present ways to help for a open source maintainer with your specific role, evidence, links, and outcomes. Avoid generic skill claims. -->
+{{ways_to_help}}
+
+## Proof of work
+
+- Link to one representative artifact.
+- Explain your personal contribution and the decisions you owned.
+- State the outcome or what you learned, with evidence where possible.
 
 ---
-<sub>Open Source Maintainer edition · profile-05-open-source-maintainer · Verify every detail before publishing.</sub>
+<sub>Open Source Maintainer blueprint · profile-05-open-source-maintainer · Verify all claims before publishing.</sub>

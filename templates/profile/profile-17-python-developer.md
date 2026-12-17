@@ -2,35 +2,52 @@
 
 > {{tagline}}
 
-<!-- ReadmeForge template: profile-17-python-developer | A tailored GitHub profile layout for python developers. -->
+<!-- ReadmeForge template: profile-17-python-developer -->
 
-## Research interests
+> **Profile angle:** Python applications, packaging, automation, data/AI, typing, testing, and workflows.
 
-{{about}}
+Keep this profile evidence-led. Prefer links, shipped work, measurable outcomes, and specific interests over unsupported skill lists.
 
-## Methods and tools
+## Python engineering profile
 
-{{strengths}}
+<!-- Writing brief: Present python engineering profile for a python developer with your specific role, evidence, links, and outcomes. Avoid generic skill claims. -->
+{{python_engineering_profile}}
 
-## Selected work
+## Python ecosystem
 
-{{technologies}}
+<!-- Writing brief: Present python ecosystem for a python developer with your specific role, evidence, links, and outcomes. Avoid generic skill claims. -->
+{{python_ecosystem}}
 
-## Publications and writing
+## Packages and automation
 
-{{featured_work}}
+<!-- Writing brief: Present packages and automation for a python developer with your specific role, evidence, links, and outcomes. Avoid generic skill claims. -->
+{{packages_and_automation}}
 
-## Open datasets
+## Data and service projects
 
-{{approach}}
+<!-- Writing brief: Present data and service projects for a python developer with your specific role, evidence, links, and outcomes. Avoid generic skill claims. -->
+{{data_and_service_projects}}
 
-## Collaborations
+## Typing and test practices
 
-{{current_focus}}
+<!-- Writing brief: Present typing and test practices for a python developer with your specific role, evidence, links, and outcomes. Avoid generic skill claims. -->
+{{typing_and_test_practices}}
 
-## Contact
+## Selected code
 
-{{learning}}
+<!-- Writing brief: Present selected code for a python developer with your specific role, evidence, links, and outcomes. Avoid generic skill claims. -->
+{{selected_code}}
+
+## Current Python focus
+
+<!-- Writing brief: Present current python focus for a python developer with your specific role, evidence, links, and outcomes. Avoid generic skill claims. -->
+{{current_python_focus}}
+
+## Proof of work
+
+- Link to one representative artifact.
+- Explain your personal contribution and the decisions you owned.
+- State the outcome or what you learned, with evidence where possible.
 
 ---
-<sub>Python Developer edition · profile-17-python-developer · Verify every detail before publishing.</sub>
+<sub>Python Developer blueprint · profile-17-python-developer · Verify all claims before publishing.</sub>

@@ -2,47 +2,57 @@
 
 > {{description}}
 
-<!-- ReadmeForge template: repository-50-workflow-engine | A purpose-built README layout for workflow engine projects. -->
+<!-- ReadmeForge template: repository-50-workflow-engine -->
 
-## Repository map
+> **Documentation focus:** workflow definitions, state transitions, scheduling, retries, compensation, persistence, observability, and versioning.
 
-{{overview}}
+Replace each writing brief with verified project details; remove anything that does not apply.
 
-## Workspace setup
+## Workflow definition format
 
-{{features}}
+<!-- Writing brief: Document workflow definition format for this workflow engine with concrete configuration, decisions, examples, compatibility constraints, and operational detail. -->
+{{workflow_definition_format}}
 
-## Available commands
+## State machine semantics
 
-{{architecture}}
+<!-- Writing brief: Document state machine semantics for this workflow engine with concrete configuration, decisions, examples, compatibility constraints, and operational detail. -->
+{{state_machine_semantics}}
 
-## Package boundaries
+## Scheduling and triggers
 
-{{installation}}
+<!-- Writing brief: Document scheduling and triggers for this workflow engine with concrete configuration, decisions, examples, compatibility constraints, and operational detail. -->
+{{scheduling_and_triggers}}
 
-## Testing strategy
+## Retry and compensation
 
-{{usage_example}}
+<!-- Writing brief: Document retry and compensation for this workflow engine with concrete configuration, decisions, examples, compatibility constraints, and operational detail. -->
+{{retry_and_compensation}}
 
-## Build artifacts
+## Persistence and recovery
 
-{{configuration}}
+<!-- Writing brief: Document persistence and recovery for this workflow engine with concrete configuration, decisions, examples, compatibility constraints, and operational detail. -->
+{{persistence_and_recovery}}
 
-## Release workflow
+## Concurrency and idempotency
 
-{{development}}
+<!-- Writing brief: Document concurrency and idempotency for this workflow engine with concrete configuration, decisions, examples, compatibility constraints, and operational detail. -->
+{{concurrency_and_idempotency}}
 
-## Contribution guide
+## Execution observability
 
-{{tests}}
+<!-- Writing brief: Document execution observability for this workflow engine with concrete configuration, decisions, examples, compatibility constraints, and operational detail. -->
+{{execution_observability}}
 
-## Governance
+## Workflow version migration
 
-{{support}}
+<!-- Writing brief: Document workflow version migration for this workflow engine with concrete configuration, decisions, examples, compatibility constraints, and operational detail. -->
+{{workflow_version_migration}}
 
-## License
+## Maintainer checklist
 
-{{license}}
+- What category-specific constraint would surprise a first-time adopter?
+- Which example proves the primary workflow actually works?
+- What should an operator, integrator, or contributor know before relying on this project?
 
 ---
-<sub>Workflow Engine edition · repository-50-workflow-engine · Verify every detail before publishing.</sub>
+<sub>Workflow Engine blueprint · repository-50-workflow-engine · Verify all claims before publishing.</sub>

@@ -2,35 +2,52 @@
 
 > {{tagline}}
 
-<!-- ReadmeForge template: profile-06-devops-engineer | A tailored GitHub profile layout for devops engineers. -->
+<!-- ReadmeForge template: profile-06-devops-engineer -->
 
-## Open source work
+> **Profile angle:** delivery automation, CI/CD, infrastructure reliability, observability, and developer experience.
 
-{{about}}
+Keep this profile evidence-led. Prefer links, shipped work, measurable outcomes, and specific interests over unsupported skill lists.
 
-## Projects I maintain
+## Delivery engineering profile
 
-{{strengths}}
+<!-- Writing brief: Present delivery engineering profile for a devops engineer with your specific role, evidence, links, and outcomes. Avoid generic skill claims. -->
+{{delivery_engineering_profile}}
 
-## Contributions
+## CI/CD systems
 
-{{technologies}}
+<!-- Writing brief: Present ci/cd systems for a devops engineer with your specific role, evidence, links, and outcomes. Avoid generic skill claims. -->
+{{ci_cd_systems}}
 
-## Community
+## Infrastructure toolkit
 
-{{featured_work}}
+<!-- Writing brief: Present infrastructure toolkit for a devops engineer with your specific role, evidence, links, and outcomes. Avoid generic skill claims. -->
+{{infrastructure_toolkit}}
 
-## Ways to collaborate
+## Observability and incident work
 
-{{approach}}
+<!-- Writing brief: Present observability and incident work for a devops engineer with your specific role, evidence, links, and outcomes. Avoid generic skill claims. -->
+{{observability_and_incident_work}}
 
-## Current focus
+## Automation case studies
 
-{{current_focus}}
+<!-- Writing brief: Present automation case studies for a devops engineer with your specific role, evidence, links, and outcomes. Avoid generic skill claims. -->
+{{automation_case_studies}}
 
-## Contact
+## Developer enablement
 
-{{learning}}
+<!-- Writing brief: Present developer enablement for a devops engineer with your specific role, evidence, links, and outcomes. Avoid generic skill claims. -->
+{{developer_enablement}}
+
+## Reliability goals
+
+<!-- Writing brief: Present reliability goals for a devops engineer with your specific role, evidence, links, and outcomes. Avoid generic skill claims. -->
+{{reliability_goals}}
+
+## Proof of work
+
+- Link to one representative artifact.
+- Explain your personal contribution and the decisions you owned.
+- State the outcome or what you learned, with evidence where possible.
 
 ---
-<sub>DevOps Engineer edition · profile-06-devops-engineer · Verify every detail before publishing.</sub>
+<sub>DevOps Engineer blueprint · profile-06-devops-engineer · Verify all claims before publishing.</sub>

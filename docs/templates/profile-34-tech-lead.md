@@ -2,35 +2,52 @@
 
 > {{tagline}}
 
-<!-- ReadmeForge template: profile-34-tech-lead | A tailored GitHub profile layout for tech leads. -->
+<!-- ReadmeForge template: profile-34-tech-lead -->
 
-## Professional summary
+> **Profile angle:** technical direction, mentoring, delivery leadership, architecture decisions, and team outcomes.
 
-{{about}}
+Keep this profile evidence-led. Prefer links, shipped work, measurable outcomes, and specific interests over unsupported skill lists.
 
-## Experience highlights
+## Technical leadership profile
 
-{{strengths}}
+<!-- Writing brief: Present technical leadership profile for a tech lead with your specific role, evidence, links, and outcomes. Avoid generic skill claims. -->
+{{technical_leadership_profile}}
 
-## Technical strengths
+## Teams and systems led
 
-{{technologies}}
+<!-- Writing brief: Present teams and systems led for a tech lead with your specific role, evidence, links, and outcomes. Avoid generic skill claims. -->
+{{teams_and_systems_led}}
 
-## Portfolio
+## Architecture decisions
 
-{{featured_work}}
+<!-- Writing brief: Present architecture decisions for a tech lead with your specific role, evidence, links, and outcomes. Avoid generic skill claims. -->
+{{architecture_decisions}}
 
-## Principles
+## Mentoring and enablement
 
-{{approach}}
+<!-- Writing brief: Present mentoring and enablement for a tech lead with your specific role, evidence, links, and outcomes. Avoid generic skill claims. -->
+{{mentoring_and_enablement}}
 
-## Learning and development
+## Delivery outcomes
 
-{{current_focus}}
+<!-- Writing brief: Present delivery outcomes for a tech lead with your specific role, evidence, links, and outcomes. Avoid generic skill claims. -->
+{{delivery_outcomes}}
 
-## Contact
+## Leadership principles
 
-{{learning}}
+<!-- Writing brief: Present leadership principles for a tech lead with your specific role, evidence, links, and outcomes. Avoid generic skill claims. -->
+{{leadership_principles}}
+
+## Current challenges
+
+<!-- Writing brief: Present current challenges for a tech lead with your specific role, evidence, links, and outcomes. Avoid generic skill claims. -->
+{{current_challenges}}
+
+## Proof of work
+
+- Link to one representative artifact.
+- Explain your personal contribution and the decisions you owned.
+- State the outcome or what you learned, with evidence where possible.
 
 ---
-<sub>Tech Lead edition · profile-34-tech-lead · Verify every detail before publishing.</sub>
+<sub>Tech Lead blueprint · profile-34-tech-lead · Verify all claims before publishing.</sub>

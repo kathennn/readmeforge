@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="description" content="ReadmeForge — 100 curated README templates for GitHub repositories and developer profiles. Explore the catalogue and generate AI-ready README prompts.">
+<meta name="description" content="ReadmeForge — specialized README blueprints for GitHub repositories and developer profiles. Explore the catalogue and generate AI-ready README prompts.">
 <meta name="theme-color" content="#080808">
 <title>ReadmeForge — README, reforged.</title>
 <style>
@@ -19,17 +19,17 @@
 </header>
 <main>
 <section class="wrap hero">
-<div class="eyebrow">A README toolkit · Version 0.1.0 · 100 templates</div>
+<div class="eyebrow">A README toolkit · Version 0.1.0 · Curated template library</div>
 <h1>README<span>RE:FORGED.</span></h1>
-<div class="hero-copy"><p>Make your repository impossible to misunderstand. Pick a layout, hand verified context to your AI, and publish a README that feels considered.</p><div class="actions"><a class="btn" href="#templates">Explore 100 templates ↘</a><a class="btn secondary" href="#install">Get started</a></div></div>
+<div class="hero-copy"><p>Make your repository impossible to misunderstand. Pick a layout, hand verified context to your AI, and publish a README that feels considered.</p><div class="actions"><a class="btn" href="#templates">Explore the catalogue ↘</a><a class="btn secondary" href="#install">Get started</a></div></div>
 </section>
 <section class="wrap stats" aria-label="Catalogue statistics">
-<div class="stat"><strong>100</strong><span>Curated templates</span></div><div class="stat"><strong>50</strong><span>Repository layouts</span></div><div class="stat"><strong>50</strong><span>Profile layouts</span></div><div class="stat"><strong>0</strong><span>AI API keys required</span></div>
+<div class="stat"><strong id="totalTemplates">—</strong><span>Curated templates</span></div><div class="stat"><strong id="repositoryTemplates">—</strong><span>Repository layouts</span></div><div class="stat"><strong id="profileTemplates">—</strong><span>Profile layouts</span></div><div class="stat"><strong>0</strong><span>AI API keys required</span></div>
 </section>
 <section class="wrap section" id="templates">
 <div class="section-head"><div><div class="kicker">01 / The catalogue</div><h2>Find your format.</h2></div><p class="section-intro">A focused library for products, packages, APIs, tools, portfolios, and developer profiles. Search the collection, filter by target, and preview the original Markdown.</p></div>
 <div class="toolbar"><input id="search" class="field" type="search" placeholder="Search templates, categories, or use cases…" aria-label="Search templates"><select id="target" class="field" aria-label="Filter by target"><option value="all">All targets</option><option value="repository">Repository README</option><option value="profile">GitHub profile</option></select><select id="sort" class="field" aria-label="Sort templates"><option value="featured">Featured order</option><option value="az">Name A–Z</option></select></div>
-<div class="count" id="count">Loading the catalogue…</div><div class="grid" id="grid"><div class="empty">Loading 100 templates…</div></div>
+<div class="count" id="count">Loading the catalogue…</div><div class="grid" id="grid"><div class="empty">Loading the template library…</div></div>
 </section>
 <section class="wrap section" id="how">
 <div class="section-head"><div><div class="kicker">02 / The workflow</div><h2>Four steps.<br>One better README.</h2></div><p class="section-intro">ReadmeForge prepares the structure and context. Your preferred AI assistant can do the writing, while you stay in control of the final result.</p></div>
@@ -47,7 +47,7 @@
 <section class="wrap section" id="docs">
 <div class="section-head"><div><div class="kicker">04 / User guide</div><h2>Know the flow.</h2></div><p class="section-intro">Everything the CLI asks, what it creates, and how to pass the result to your AI assistant or coding agent.</p></div>
 <div class="docs-grid">
-<article class="doc-card"><h3>Menu walkthrough</h3><p>The interactive CLI follows four decisions:</p><ul><li><strong>Choose your README:</strong> Repository or GitHub Profile.</li><li><strong>Choose a category:</strong> Narrow the 50 templates for that target.</li><li><strong>Choose your template:</strong> Pick the exact layout.</li><li><strong>Choose your workflow:</strong> AI handoff or local starter.</li></ul></article>
+<article class="doc-card"><h3>Menu walkthrough</h3><p>The interactive CLI follows four decisions:</p><ul><li><strong>Choose your README:</strong> Repository or GitHub Profile.</li><li><strong>Choose a category:</strong> Narrow the catalogue for that target.</li><li><strong>Choose your template:</strong> Pick the exact layout.</li><li><strong>Choose your workflow:</strong> AI handoff or local starter.</li></ul></article>
 <article class="doc-card"><h3>AI handoff files</h3><p>Generated in the target directory under <code>.readmeforge/</code>:</p><ul><li><code>context.json</code> — facts detected locally.</li><li><code>template.md</code> — selected Markdown structure.</li><li><code>template-info.json</code> — template metadata.</li><li><code>README-PROMPT.md</code> — complete AI prompt.</li><li><code>AGENT-INSTRUCTIONS.md</code> — coding-agent handoff.</li></ul></article>
 <article class="doc-card"><h3>Using a chat AI</h3><p>Open <code>README-PROMPT.md</code>, copy its full contents, and paste them into your preferred AI chat. Attach your repository files or provide a repository URL if the assistant can access it.</p></article>
 <article class="doc-card"><h3>Using a terminal agent</h3><p>Start your coding agent in the project root and ask it to read <code>.readmeforge/AGENT-INSTRUCTIONS.md</code>. Review its proposed diff before accepting any changes.</p></article>

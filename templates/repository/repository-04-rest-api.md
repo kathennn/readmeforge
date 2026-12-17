@@ -2,51 +2,57 @@
 
 > {{description}}
 
-<!-- ReadmeForge template: repository-04-rest-api | A purpose-built README layout for rest api projects. -->
+<!-- ReadmeForge template: repository-04-rest-api -->
 
-## Problem statement
+> **Documentation focus:** resources, HTTP methods, authentication, schemas, pagination, rate limits, status codes, and idempotency.
 
-{{overview}}
+Replace each writing brief with verified project details; remove anything that does not apply.
 
-## Approach
+## API base and versioning
 
-{{features}}
+<!-- Writing brief: Document api base and versioning for this rest api with concrete configuration, decisions, examples, compatibility constraints, and operational detail. -->
+{{api_base_and_versioning}}
 
-## Data sources
+## Authentication scopes
 
-{{architecture}}
+<!-- Writing brief: Document authentication scopes for this rest api with concrete configuration, decisions, examples, compatibility constraints, and operational detail. -->
+{{authentication_scopes}}
 
-## Reproducibility
+## Resource model
 
-{{installation}}
+<!-- Writing brief: Document resource model for this rest api with concrete configuration, decisions, examples, compatibility constraints, and operational detail. -->
+{{resource_model}}
 
-## Environment setup
+## Request and response shapes
 
-{{usage_example}}
+<!-- Writing brief: Document request and response shapes for this rest api with concrete configuration, decisions, examples, compatibility constraints, and operational detail. -->
+{{request_and_response_shapes}}
 
-## Run the workflow
+## Pagination and filtering
 
-{{configuration}}
+<!-- Writing brief: Document pagination and filtering for this rest api with concrete configuration, decisions, examples, compatibility constraints, and operational detail. -->
+{{pagination_and_filtering}}
 
-## Evaluation
+## Errors and rate limits
 
-{{development}}
+<!-- Writing brief: Document errors and rate limits for this rest api with concrete configuration, decisions, examples, compatibility constraints, and operational detail. -->
+{{errors_and_rate_limits}}
 
-## Results
+## Idempotency and retries
 
-{{tests}}
+<!-- Writing brief: Document idempotency and retries for this rest api with concrete configuration, decisions, examples, compatibility constraints, and operational detail. -->
+{{idempotency_and_retries}}
 
-## Limitations
+## Client examples
 
-{{support}}
+<!-- Writing brief: Document client examples for this rest api with concrete configuration, decisions, examples, compatibility constraints, and operational detail. -->
+{{client_examples}}
 
-## Citation
+## Maintainer checklist
 
-{{license}}
-
-## Further work
-
-{{overview}}
+- What category-specific constraint would surprise a first-time adopter?
+- Which example proves the primary workflow actually works?
+- What should an operator, integrator, or contributor know before relying on this project?
 
 ---
-<sub>REST API edition · repository-04-rest-api · Verify every detail before publishing.</sub>
+<sub>REST API blueprint · repository-04-rest-api · Verify all claims before publishing.</sub>

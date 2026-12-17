@@ -2,35 +2,52 @@
 
 > {{tagline}}
 
-<!-- ReadmeForge template: profile-49-minimal-professional | A tailored GitHub profile layout for minimal professionals. -->
+<!-- ReadmeForge template: profile-49-minimal-professional -->
 
-## Cloud and infrastructure
+> **Profile angle:** clear role, strongest skills, a few high-signal projects, and contact links.
 
-{{about}}
+Keep this profile evidence-led. Prefer links, shipped work, measurable outcomes, and specific interests over unsupported skill lists.
 
-## Platforms and tools
+## Professional snapshot
 
-{{strengths}}
+<!-- Writing brief: Present professional snapshot for a minimal professional with your specific role, evidence, links, and outcomes. Avoid generic skill claims. -->
+{{professional_snapshot}}
 
-## Systems I have built
+## Core capabilities
 
-{{technologies}}
+<!-- Writing brief: Present core capabilities for a minimal professional with your specific role, evidence, links, and outcomes. Avoid generic skill claims. -->
+{{core_capabilities}}
 
-## Reliability principles
+## Selected proof of work
 
-{{featured_work}}
+<!-- Writing brief: Present selected proof of work for a minimal professional with your specific role, evidence, links, and outcomes. Avoid generic skill claims. -->
+{{selected_proof_of_work}}
 
-## Current learning
+## Technical interests
 
-{{approach}}
+<!-- Writing brief: Present technical interests for a minimal professional with your specific role, evidence, links, and outcomes. Avoid generic skill claims. -->
+{{technical_interests}}
 
-## Selected work
+## Working principles
 
+<!-- Writing brief: Present working principles for a minimal professional with your specific role, evidence, links, and outcomes. Avoid generic skill claims. -->
+{{working_principles}}
+
+## Current focus
+
+<!-- Writing brief: Present current focus for a minimal professional with your specific role, evidence, links, and outcomes. Avoid generic skill claims. -->
 {{current_focus}}
 
 ## Contact
 
-{{learning}}
+<!-- Writing brief: Present contact for a minimal professional with your specific role, evidence, links, and outcomes. Avoid generic skill claims. -->
+{{contact}}
+
+## Proof of work
+
+- Link to one representative artifact.
+- Explain your personal contribution and the decisions you owned.
+- State the outcome or what you learned, with evidence where possible.
 
 ---
-<sub>Minimal Professional edition · profile-49-minimal-professional · Verify every detail before publishing.</sub>
+<sub>Minimal Professional blueprint · profile-49-minimal-professional · Verify all claims before publishing.</sub>

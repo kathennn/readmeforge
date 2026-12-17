@@ -2,51 +2,57 @@
 
 > {{description}}
 
-<!-- ReadmeForge template: repository-47-localization-project | A purpose-built README layout for localization project projects. -->
+<!-- ReadmeForge template: repository-47-localization-project -->
 
-## Product tour
+> **Documentation focus:** locales, catalogs, pluralization, fallback, translation workflow, pseudo-localization, RTL, and release checks.
 
-{{overview}}
+Replace each writing brief with verified project details; remove anything that does not apply.
 
-## Use cases
+## Locale support matrix
 
-{{features}}
+<!-- Writing brief: Document locale support matrix for this localization project with concrete configuration, decisions, examples, compatibility constraints, and operational detail. -->
+{{locale_support_matrix}}
 
-## Screenshots
+## Message key conventions
 
-{{architecture}}
+<!-- Writing brief: Document message key conventions for this localization project with concrete configuration, decisions, examples, compatibility constraints, and operational detail. -->
+{{message_key_conventions}}
 
-## Requirements
+## Plural and interpolation rules
 
-{{installation}}
+<!-- Writing brief: Document plural and interpolation rules for this localization project with concrete configuration, decisions, examples, compatibility constraints, and operational detail. -->
+{{plural_and_interpolation_rules}}
 
-## Setup
+## Fallback and negotiation
 
-{{usage_example}}
+<!-- Writing brief: Document fallback and negotiation for this localization project with concrete configuration, decisions, examples, compatibility constraints, and operational detail. -->
+{{fallback_and_negotiation}}
 
-## User guide
+## Translation contribution flow
 
-{{configuration}}
+<!-- Writing brief: Document translation contribution flow for this localization project with concrete configuration, decisions, examples, compatibility constraints, and operational detail. -->
+{{translation_contribution_flow}}
 
-## Settings
+## RTL and layout testing
 
-{{development}}
+<!-- Writing brief: Document rtl and layout testing for this localization project with concrete configuration, decisions, examples, compatibility constraints, and operational detail. -->
+{{rtl_and_layout_testing}}
 
-## Accessibility
+## Pseudo-localization
 
-{{tests}}
+<!-- Writing brief: Document pseudo-localization for this localization project with concrete configuration, decisions, examples, compatibility constraints, and operational detail. -->
+{{pseudo_localization}}
 
-## Build and release
+## Release completeness checks
 
-{{support}}
+<!-- Writing brief: Document release completeness checks for this localization project with concrete configuration, decisions, examples, compatibility constraints, and operational detail. -->
+{{release_completeness_checks}}
 
-## Privacy
+## Maintainer checklist
 
-{{license}}
-
-## FAQ
-
-{{overview}}
+- What category-specific constraint would surprise a first-time adopter?
+- Which example proves the primary workflow actually works?
+- What should an operator, integrator, or contributor know before relying on this project?
 
 ---
-<sub>Localization Project edition · repository-47-localization-project · Verify every detail before publishing.</sub>
+<sub>Localization Project blueprint · repository-47-localization-project · Verify all claims before publishing.</sub>

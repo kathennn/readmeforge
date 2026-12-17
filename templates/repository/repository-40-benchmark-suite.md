@@ -2,47 +2,57 @@
 
 > {{description}}
 
-<!-- ReadmeForge template: repository-40-benchmark-suite | A purpose-built README layout for benchmark suite projects. -->
+<!-- ReadmeForge template: repository-40-benchmark-suite -->
 
-## Repository map
+> **Documentation focus:** workloads, hardware/software environment, warm-up, repetitions, metrics, baselines, and interpretation caveats.
 
-{{overview}}
+Replace each writing brief with verified project details; remove anything that does not apply.
 
-## Workspace setup
+## What is measured
 
-{{features}}
+<!-- Writing brief: Document what is measured for this benchmark suite with concrete configuration, decisions, examples, compatibility constraints, and operational detail. -->
+{{what_is_measured}}
 
-## Available commands
+## Workload definitions
 
-{{architecture}}
+<!-- Writing brief: Document workload definitions for this benchmark suite with concrete configuration, decisions, examples, compatibility constraints, and operational detail. -->
+{{workload_definitions}}
 
-## Package boundaries
+## Machine and software profile
 
-{{installation}}
+<!-- Writing brief: Document machine and software profile for this benchmark suite with concrete configuration, decisions, examples, compatibility constraints, and operational detail. -->
+{{machine_and_software_profile}}
 
-## Testing strategy
+## Warm-up and repetition
 
-{{usage_example}}
+<!-- Writing brief: Document warm-up and repetition for this benchmark suite with concrete configuration, decisions, examples, compatibility constraints, and operational detail. -->
+{{warm_up_and_repetition}}
 
-## Build artifacts
+## Metrics and aggregation
 
-{{configuration}}
+<!-- Writing brief: Document metrics and aggregation for this benchmark suite with concrete configuration, decisions, examples, compatibility constraints, and operational detail. -->
+{{metrics_and_aggregation}}
 
-## Release workflow
+## Baseline comparisons
 
-{{development}}
+<!-- Writing brief: Document baseline comparisons for this benchmark suite with concrete configuration, decisions, examples, compatibility constraints, and operational detail. -->
+{{baseline_comparisons}}
 
-## Contribution guide
+## Result interpretation
 
-{{tests}}
+<!-- Writing brief: Document result interpretation for this benchmark suite with concrete configuration, decisions, examples, compatibility constraints, and operational detail. -->
+{{result_interpretation}}
 
-## Governance
+## Reproduce a run
 
-{{support}}
+<!-- Writing brief: Document reproduce a run for this benchmark suite with concrete configuration, decisions, examples, compatibility constraints, and operational detail. -->
+{{reproduce_a_run}}
 
-## License
+## Maintainer checklist
 
-{{license}}
+- What category-specific constraint would surprise a first-time adopter?
+- Which example proves the primary workflow actually works?
+- What should an operator, integrator, or contributor know before relying on this project?
 
 ---
-<sub>Benchmark Suite edition · repository-40-benchmark-suite · Verify every detail before publishing.</sub>
+<sub>Benchmark Suite blueprint · repository-40-benchmark-suite · Verify all claims before publishing.</sub>

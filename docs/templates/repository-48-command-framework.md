@@ -2,51 +2,57 @@
 
 > {{description}}
 
-<!-- ReadmeForge template: repository-48-command-framework | A purpose-built README layout for command framework projects. -->
+<!-- ReadmeForge template: repository-48-command-framework -->
 
-## Architecture
+> **Documentation focus:** command registration, argument parsing, middleware, context, help generation, errors, and plugin lifecycle.
 
-{{overview}}
+Replace each writing brief with verified project details; remove anything that does not apply.
 
-## Infrastructure
+## Command registration
 
-{{features}}
+<!-- Writing brief: Document command registration for this command framework with concrete configuration, decisions, examples, compatibility constraints, and operational detail. -->
+{{command_registration}}
 
-## Provisioning
+## Argument and option parser
 
-{{architecture}}
+<!-- Writing brief: Document argument and option parser for this command framework with concrete configuration, decisions, examples, compatibility constraints, and operational detail. -->
+{{argument_and_option_parser}}
 
-## Secrets and credentials
+## Middleware lifecycle
 
-{{installation}}
+<!-- Writing brief: Document middleware lifecycle for this command framework with concrete configuration, decisions, examples, compatibility constraints, and operational detail. -->
+{{middleware_lifecycle}}
 
-## Plan changes
+## Context and dependency injection
 
-{{usage_example}}
+<!-- Writing brief: Document context and dependency injection for this command framework with concrete configuration, decisions, examples, compatibility constraints, and operational detail. -->
+{{context_and_dependency_injection}}
 
-## Apply safely
+## Help and completion generation
 
-{{configuration}}
+<!-- Writing brief: Document help and completion generation for this command framework with concrete configuration, decisions, examples, compatibility constraints, and operational detail. -->
+{{help_and_completion_generation}}
 
-## Environments
+## Error and exit contract
 
-{{development}}
+<!-- Writing brief: Document error and exit contract for this command framework with concrete configuration, decisions, examples, compatibility constraints, and operational detail. -->
+{{error_and_exit_contract}}
 
-## State and backups
+## Plugin extension points
 
-{{tests}}
+<!-- Writing brief: Document plugin extension points for this command framework with concrete configuration, decisions, examples, compatibility constraints, and operational detail. -->
+{{plugin_extension_points}}
 
-## Monitoring
+## Testing custom commands
 
-{{support}}
+<!-- Writing brief: Document testing custom commands for this command framework with concrete configuration, decisions, examples, compatibility constraints, and operational detail. -->
+{{testing_custom_commands}}
 
-## Recovery
+## Maintainer checklist
 
-{{license}}
-
-## Security
-
-{{overview}}
+- What category-specific constraint would surprise a first-time adopter?
+- Which example proves the primary workflow actually works?
+- What should an operator, integrator, or contributor know before relying on this project?
 
 ---
-<sub>Command Framework edition · repository-48-command-framework · Verify every detail before publishing.</sub>
+<sub>Command Framework blueprint · repository-48-command-framework · Verify all claims before publishing.</sub>

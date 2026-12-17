@@ -2,35 +2,52 @@
 
 > {{tagline}}
 
-<!-- ReadmeForge template: profile-46-no-code-builder | A tailored GitHub profile layout for no-code builders. -->
+<!-- ReadmeForge template: profile-46-no-code-builder -->
 
-## Open source work
+> **Profile angle:** delivered workflows, platform choices, data/integration design, maintainability, and outcomes.
 
-{{about}}
+Keep this profile evidence-led. Prefer links, shipped work, measurable outcomes, and specific interests over unsupported skill lists.
 
-## Projects I maintain
+## No-code building profile
 
-{{strengths}}
+<!-- Writing brief: Present no-code building profile for a no-code builder with your specific role, evidence, links, and outcomes. Avoid generic skill claims. -->
+{{no_code_building_profile}}
 
-## Contributions
+## Platforms and connectors
 
-{{technologies}}
+<!-- Writing brief: Present platforms and connectors for a no-code builder with your specific role, evidence, links, and outcomes. Avoid generic skill claims. -->
+{{platforms_and_connectors}}
 
-## Community
+## Workflows delivered
 
-{{featured_work}}
+<!-- Writing brief: Present workflows delivered for a no-code builder with your specific role, evidence, links, and outcomes. Avoid generic skill claims. -->
+{{workflows_delivered}}
 
-## Ways to collaborate
+## Data and integration design
 
-{{approach}}
+<!-- Writing brief: Present data and integration design for a no-code builder with your specific role, evidence, links, and outcomes. Avoid generic skill claims. -->
+{{data_and_integration_design}}
 
-## Current focus
+## Maintainability practices
 
-{{current_focus}}
+<!-- Writing brief: Present maintainability practices for a no-code builder with your specific role, evidence, links, and outcomes. Avoid generic skill claims. -->
+{{maintainability_practices}}
 
-## Contact
+## Business outcomes
 
-{{learning}}
+<!-- Writing brief: Present business outcomes for a no-code builder with your specific role, evidence, links, and outcomes. Avoid generic skill claims. -->
+{{business_outcomes}}
+
+## Current builds
+
+<!-- Writing brief: Present current builds for a no-code builder with your specific role, evidence, links, and outcomes. Avoid generic skill claims. -->
+{{current_builds}}
+
+## Proof of work
+
+- Link to one representative artifact.
+- Explain your personal contribution and the decisions you owned.
+- State the outcome or what you learned, with evidence where possible.
 
 ---
-<sub>No-Code Builder edition · profile-46-no-code-builder · Verify every detail before publishing.</sub>
+<sub>No-Code Builder blueprint · profile-46-no-code-builder · Verify all claims before publishing.</sub>

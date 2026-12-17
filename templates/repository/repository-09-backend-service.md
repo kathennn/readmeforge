@@ -2,47 +2,57 @@
 
 > {{description}}
 
-<!-- ReadmeForge template: repository-09-backend-service | A purpose-built README layout for backend service projects. -->
+<!-- ReadmeForge template: repository-09-backend-service -->
 
-## Purpose and scope
+> **Documentation focus:** service boundaries, request lifecycle, persistence, background jobs, health checks, observability, scaling, and recovery.
 
-{{overview}}
+Replace each writing brief with verified project details; remove anything that does not apply.
 
-## Safe use
+## Service responsibilities
 
-{{features}}
+<!-- Writing brief: Document service responsibilities for this backend service with concrete configuration, decisions, examples, compatibility constraints, and operational detail. -->
+{{service_responsibilities}}
 
-## Capabilities
+## Request lifecycle
 
-{{architecture}}
+<!-- Writing brief: Document request lifecycle for this backend service with concrete configuration, decisions, examples, compatibility constraints, and operational detail. -->
+{{request_lifecycle}}
 
-## Install
+## Persistence and transactions
 
-{{installation}}
+<!-- Writing brief: Document persistence and transactions for this backend service with concrete configuration, decisions, examples, compatibility constraints, and operational detail. -->
+{{persistence_and_transactions}}
 
-## Quick start
+## Background processing
 
-{{usage_example}}
+<!-- Writing brief: Document background processing for this backend service with concrete configuration, decisions, examples, compatibility constraints, and operational detail. -->
+{{background_processing}}
 
-## Inputs and outputs
+## Configuration and secrets
 
-{{configuration}}
+<!-- Writing brief: Document configuration and secrets for this backend service with concrete configuration, decisions, examples, compatibility constraints, and operational detail. -->
+{{configuration_and_secrets}}
 
-## Interpret results
+## Health and observability
 
-{{development}}
+<!-- Writing brief: Document health and observability for this backend service with concrete configuration, decisions, examples, compatibility constraints, and operational detail. -->
+{{health_and_observability}}
 
-## Limitations
+## Scaling and capacity
 
-{{tests}}
+<!-- Writing brief: Document scaling and capacity for this backend service with concrete configuration, decisions, examples, compatibility constraints, and operational detail. -->
+{{scaling_and_capacity}}
 
-## Responsible disclosure
+## Incident recovery
 
-{{support}}
+<!-- Writing brief: Document incident recovery for this backend service with concrete configuration, decisions, examples, compatibility constraints, and operational detail. -->
+{{incident_recovery}}
 
-## Support
+## Maintainer checklist
 
-{{license}}
+- What category-specific constraint would surprise a first-time adopter?
+- Which example proves the primary workflow actually works?
+- What should an operator, integrator, or contributor know before relying on this project?
 
 ---
-<sub>Backend Service edition · repository-09-backend-service · Verify every detail before publishing.</sub>
+<sub>Backend Service blueprint · repository-09-backend-service · Verify all claims before publishing.</sub>

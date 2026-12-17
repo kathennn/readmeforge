@@ -2,55 +2,57 @@
 
 > {{description}}
 
-<!-- ReadmeForge template: repository-43-database-project | A purpose-built README layout for database project projects. -->
+<!-- ReadmeForge template: repository-43-database-project -->
 
-## Service overview
+> **Documentation focus:** schema, migrations, indexes, query patterns, seed data, backup/restore, replication, access control, and retention.
 
-{{overview}}
+Replace each writing brief with verified project details; remove anything that does not apply.
 
-## System design
+## Data model and relationships
 
-{{features}}
+<!-- Writing brief: Document data model and relationships for this database project with concrete configuration, decisions, examples, compatibility constraints, and operational detail. -->
+{{data_model_and_relationships}}
 
-## Dependencies
+## Schema migration policy
 
-{{architecture}}
+<!-- Writing brief: Document schema migration policy for this database project with concrete configuration, decisions, examples, compatibility constraints, and operational detail. -->
+{{schema_migration_policy}}
 
-## Local setup
+## Indexes and query plans
 
-{{installation}}
+<!-- Writing brief: Document indexes and query plans for this database project with concrete configuration, decisions, examples, compatibility constraints, and operational detail. -->
+{{indexes_and_query_plans}}
 
-## Configuration
+## Seed and fixture data
 
-{{usage_example}}
+<!-- Writing brief: Document seed and fixture data for this database project with concrete configuration, decisions, examples, compatibility constraints, and operational detail. -->
+{{seed_and_fixture_data}}
 
-## Run the service
+## Connection and pooling
 
-{{configuration}}
+<!-- Writing brief: Document connection and pooling for this database project with concrete configuration, decisions, examples, compatibility constraints, and operational detail. -->
+{{connection_and_pooling}}
 
-## Endpoints and workflows
+## Backup and restore
 
-{{development}}
+<!-- Writing brief: Document backup and restore for this database project with concrete configuration, decisions, examples, compatibility constraints, and operational detail. -->
+{{backup_and_restore}}
 
-## Observability
+## Access control and audit
 
-{{tests}}
+<!-- Writing brief: Document access control and audit for this database project with concrete configuration, decisions, examples, compatibility constraints, and operational detail. -->
+{{access_control_and_audit}}
 
-## Operations runbook
+## Retention and archival
 
-{{support}}
+<!-- Writing brief: Document retention and archival for this database project with concrete configuration, decisions, examples, compatibility constraints, and operational detail. -->
+{{retention_and_archival}}
 
-## Failure recovery
+## Maintainer checklist
 
-{{license}}
-
-## Security
-
-{{overview}}
-
-## Maintenance
-
-{{features}}
+- What category-specific constraint would surprise a first-time adopter?
+- Which example proves the primary workflow actually works?
+- What should an operator, integrator, or contributor know before relying on this project?
 
 ---
-<sub>Database Project edition · repository-43-database-project · Verify every detail before publishing.</sub>
+<sub>Database Project blueprint · repository-43-database-project · Verify all claims before publishing.</sub>

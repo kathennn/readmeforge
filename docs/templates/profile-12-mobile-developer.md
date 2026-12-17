@@ -2,35 +2,52 @@
 
 > {{tagline}}
 
-<!-- ReadmeForge template: profile-12-mobile-developer | A tailored GitHub profile layout for mobile developers. -->
+<!-- ReadmeForge template: profile-12-mobile-developer -->
 
-## Introduction
+> **Profile angle:** mobile delivery, platform knowledge, lifecycle, offline support, accessibility, and store releases.
 
-{{about}}
+Keep this profile evidence-led. Prefer links, shipped work, measurable outcomes, and specific interests over unsupported skill lists.
 
-## Core skills
+## Mobile product profile
 
-{{strengths}}
+<!-- Writing brief: Present mobile product profile for a mobile developer with your specific role, evidence, links, and outcomes. Avoid generic skill claims. -->
+{{mobile_product_profile}}
 
-## Tools and technologies
+## Platforms and languages
 
-{{technologies}}
+<!-- Writing brief: Present platforms and languages for a mobile developer with your specific role, evidence, links, and outcomes. Avoid generic skill claims. -->
+{{platforms_and_languages}}
 
-## Featured repositories
+## Navigation and app architecture
 
-{{featured_work}}
+<!-- Writing brief: Present navigation and app architecture for a mobile developer with your specific role, evidence, links, and outcomes. Avoid generic skill claims. -->
+{{navigation_and_app_architecture}}
 
-## Engineering interests
+## Device integrations
 
-{{approach}}
+<!-- Writing brief: Present device integrations for a mobile developer with your specific role, evidence, links, and outcomes. Avoid generic skill claims. -->
+{{device_integrations}}
 
-## Community
+## Quality and accessibility
 
-{{current_focus}}
+<!-- Writing brief: Present quality and accessibility for a mobile developer with your specific role, evidence, links, and outcomes. Avoid generic skill claims. -->
+{{quality_and_accessibility}}
 
-## Contact
+## Published applications
 
-{{learning}}
+<!-- Writing brief: Present published applications for a mobile developer with your specific role, evidence, links, and outcomes. Avoid generic skill claims. -->
+{{published_applications}}
+
+## Mobile roadmap
+
+<!-- Writing brief: Present mobile roadmap for a mobile developer with your specific role, evidence, links, and outcomes. Avoid generic skill claims. -->
+{{mobile_roadmap}}
+
+## Proof of work
+
+- Link to one representative artifact.
+- Explain your personal contribution and the decisions you owned.
+- State the outcome or what you learned, with evidence where possible.
 
 ---
-<sub>Mobile Developer edition · profile-12-mobile-developer · Verify every detail before publishing.</sub>
+<sub>Mobile Developer blueprint · profile-12-mobile-developer · Verify all claims before publishing.</sub>

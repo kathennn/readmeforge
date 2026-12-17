@@ -2,51 +2,57 @@
 
 > {{description}}
 
-<!-- ReadmeForge template: repository-36-plugin | A purpose-built README layout for plugin projects. -->
+<!-- ReadmeForge template: repository-36-plugin -->
 
-## Package overview
+> **Documentation focus:** host compatibility, lifecycle hooks, extension points, configuration schema, permissions, testing, and distribution.
 
-{{overview}}
+Replace each writing brief with verified project details; remove anything that does not apply.
 
-## Compatibility
+## Host application support
 
-{{features}}
+<!-- Writing brief: Document host application support for this plugin with concrete configuration, decisions, examples, compatibility constraints, and operational detail. -->
+{{host_application_support}}
 
-## Installation
+## Plugin lifecycle
 
-{{architecture}}
+<!-- Writing brief: Document plugin lifecycle for this plugin with concrete configuration, decisions, examples, compatibility constraints, and operational detail. -->
+{{plugin_lifecycle}}
 
-## Quick example
+## Extension hooks
 
-{{installation}}
+<!-- Writing brief: Document extension hooks for this plugin with concrete configuration, decisions, examples, compatibility constraints, and operational detail. -->
+{{extension_hooks}}
 
-## Core concepts
+## Configuration schema
 
-{{usage_example}}
+<!-- Writing brief: Document configuration schema for this plugin with concrete configuration, decisions, examples, compatibility constraints, and operational detail. -->
+{{configuration_schema}}
 
-## API surface
+## Permissions and isolation
 
-{{configuration}}
+<!-- Writing brief: Document permissions and isolation for this plugin with concrete configuration, decisions, examples, compatibility constraints, and operational detail. -->
+{{permissions_and_isolation}}
 
-## Examples
+## Compatibility tests
 
-{{development}}
+<!-- Writing brief: Document compatibility tests for this plugin with concrete configuration, decisions, examples, compatibility constraints, and operational detail. -->
+{{compatibility_tests}}
 
-## Error handling
+## Distribution and updates
 
-{{tests}}
+<!-- Writing brief: Document distribution and updates for this plugin with concrete configuration, decisions, examples, compatibility constraints, and operational detail. -->
+{{distribution_and_updates}}
 
-## Performance
+## Failure diagnostics
 
-{{support}}
+<!-- Writing brief: Document failure diagnostics for this plugin with concrete configuration, decisions, examples, compatibility constraints, and operational detail. -->
+{{failure_diagnostics}}
 
-## Versioning
+## Maintainer checklist
 
-{{license}}
-
-## Contributing
-
-{{overview}}
+- What category-specific constraint would surprise a first-time adopter?
+- Which example proves the primary workflow actually works?
+- What should an operator, integrator, or contributor know before relying on this project?
 
 ---
-<sub>Plugin edition · repository-36-plugin · Verify every detail before publishing.</sub>
+<sub>Plugin blueprint · repository-36-plugin · Verify all claims before publishing.</sub>

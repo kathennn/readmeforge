@@ -2,51 +2,57 @@
 
 > {{description}}
 
-<!-- ReadmeForge template: repository-18-python-package | A purpose-built README layout for python package projects. -->
+<!-- ReadmeForge template: repository-18-python-package -->
 
-## Architecture
+> **Documentation focus:** Python versions, installation extras, imports, typed interfaces, dependency constraints, CLI entry points, and builds.
 
-{{overview}}
+Replace each writing brief with verified project details; remove anything that does not apply.
 
-## Infrastructure
+## Python compatibility
 
-{{features}}
+<!-- Writing brief: Document python compatibility for this python package with concrete configuration, decisions, examples, compatibility constraints, and operational detail. -->
+{{python_compatibility}}
 
-## Provisioning
+## Install and optional extras
 
-{{architecture}}
+<!-- Writing brief: Document install and optional extras for this python package with concrete configuration, decisions, examples, compatibility constraints, and operational detail. -->
+{{install_and_optional_extras}}
 
-## Secrets and credentials
+## Import and module map
 
-{{installation}}
+<!-- Writing brief: Document import and module map for this python package with concrete configuration, decisions, examples, compatibility constraints, and operational detail. -->
+{{import_and_module_map}}
 
-## Plan changes
+## Public functions and types
 
-{{usage_example}}
+<!-- Writing brief: Document public functions and types for this python package with concrete configuration, decisions, examples, compatibility constraints, and operational detail. -->
+{{public_functions_and_types}}
 
-## Apply safely
+## Configuration and plugins
 
-{{configuration}}
+<!-- Writing brief: Document configuration and plugins for this python package with concrete configuration, decisions, examples, compatibility constraints, and operational detail. -->
+{{configuration_and_plugins}}
 
-## Environments
+## CLI entry points
 
-{{development}}
+<!-- Writing brief: Document cli entry points for this python package with concrete configuration, decisions, examples, compatibility constraints, and operational detail. -->
+{{cli_entry_points}}
 
-## State and backups
+## Testing and packaging
 
-{{tests}}
+<!-- Writing brief: Document testing and packaging for this python package with concrete configuration, decisions, examples, compatibility constraints, and operational detail. -->
+{{testing_and_packaging}}
 
-## Monitoring
+## Dependency policy
 
-{{support}}
+<!-- Writing brief: Document dependency policy for this python package with concrete configuration, decisions, examples, compatibility constraints, and operational detail. -->
+{{dependency_policy}}
 
-## Recovery
+## Maintainer checklist
 
-{{license}}
-
-## Security
-
-{{overview}}
+- What category-specific constraint would surprise a first-time adopter?
+- Which example proves the primary workflow actually works?
+- What should an operator, integrator, or contributor know before relying on this project?
 
 ---
-<sub>Python Package edition · repository-18-python-package · Verify every detail before publishing.</sub>
+<sub>Python Package blueprint · repository-18-python-package · Verify all claims before publishing.</sub>

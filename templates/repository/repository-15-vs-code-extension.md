@@ -2,47 +2,57 @@
 
 > {{description}}
 
-<!-- ReadmeForge template: repository-15-vs-code-extension | A purpose-built README layout for vs code extension projects. -->
+<!-- ReadmeForge template: repository-15-vs-code-extension -->
 
-## What it does
+> **Documentation focus:** activation events, contributed commands, settings, language features, workspace trust, host compatibility, and Marketplace publishing.
 
-{{overview}}
+Replace each writing brief with verified project details; remove anything that does not apply.
 
-## Command reference
+## Editor experience
 
-{{features}}
+<!-- Writing brief: Document editor experience for this vs code extension with concrete configuration, decisions, examples, compatibility constraints, and operational detail. -->
+{{editor_experience}}
 
-## Install
+## Activation strategy
 
-{{architecture}}
+<!-- Writing brief: Document activation strategy for this vs code extension with concrete configuration, decisions, examples, compatibility constraints, and operational detail. -->
+{{activation_strategy}}
 
-## Interactive walkthrough
+## Commands and contributions
 
-{{installation}}
+<!-- Writing brief: Document commands and contributions for this vs code extension with concrete configuration, decisions, examples, compatibility constraints, and operational detail. -->
+{{commands_and_contributions}}
 
-## Options and flags
+## Language features
 
-{{usage_example}}
+<!-- Writing brief: Document language features for this vs code extension with concrete configuration, decisions, examples, compatibility constraints, and operational detail. -->
+{{language_features}}
 
-## Recipes
+## Settings and keybindings
 
-{{configuration}}
+<!-- Writing brief: Document settings and keybindings for this vs code extension with concrete configuration, decisions, examples, compatibility constraints, and operational detail. -->
+{{settings_and_keybindings}}
 
-## Shell integration
+## Workspace trust
 
-{{development}}
+<!-- Writing brief: Document workspace trust for this vs code extension with concrete configuration, decisions, examples, compatibility constraints, and operational detail. -->
+{{workspace_trust}}
 
-## Exit codes
+## Extension host tests
 
-{{tests}}
+<!-- Writing brief: Document extension host tests for this vs code extension with concrete configuration, decisions, examples, compatibility constraints, and operational detail. -->
+{{extension_host_tests}}
 
-## Troubleshooting
+## Marketplace release
 
-{{support}}
+<!-- Writing brief: Document marketplace release for this vs code extension with concrete configuration, decisions, examples, compatibility constraints, and operational detail. -->
+{{marketplace_release}}
 
-## Development
+## Maintainer checklist
 
-{{license}}
+- What category-specific constraint would surprise a first-time adopter?
+- Which example proves the primary workflow actually works?
+- What should an operator, integrator, or contributor know before relying on this project?
 
 ---
-<sub>VS Code Extension edition · repository-15-vs-code-extension · Verify every detail before publishing.</sub>
+<sub>VS Code Extension blueprint · repository-15-vs-code-extension · Verify all claims before publishing.</sub>

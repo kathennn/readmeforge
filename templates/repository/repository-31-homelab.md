@@ -2,67 +2,57 @@
 
 > {{description}}
 
-<!-- ReadmeForge template: repository-31-homelab | A purpose-built README layout for homelab projects. -->
+<!-- ReadmeForge template: repository-31-homelab -->
 
-## Overview
+> **Documentation focus:** hosts, network segments, storage, DNS, services, backups, monitoring, power, and disaster recovery.
 
-{{overview}}
+Replace each writing brief with verified project details; remove anything that does not apply.
 
-## Why it exists
+## Lab topology
 
-{{features}}
+<!-- Writing brief: Document lab topology for this homelab with concrete configuration, decisions, examples, compatibility constraints, and operational detail. -->
+{{lab_topology}}
 
-## Key capabilities
+## Hosts and virtualization
 
-{{architecture}}
+<!-- Writing brief: Document hosts and virtualization for this homelab with concrete configuration, decisions, examples, compatibility constraints, and operational detail. -->
+{{hosts_and_virtualization}}
 
-## Architecture
+## Network and DNS
 
-{{installation}}
+<!-- Writing brief: Document network and dns for this homelab with concrete configuration, decisions, examples, compatibility constraints, and operational detail. -->
+{{network_and_dns}}
 
-## Requirements
+## Storage and services
 
-{{usage_example}}
+<!-- Writing brief: Document storage and services for this homelab with concrete configuration, decisions, examples, compatibility constraints, and operational detail. -->
+{{storage_and_services}}
 
-## Installation
+## Identity and remote access
 
-{{configuration}}
+<!-- Writing brief: Document identity and remote access for this homelab with concrete configuration, decisions, examples, compatibility constraints, and operational detail. -->
+{{identity_and_remote_access}}
 
-## Quick start
+## Backups and restore drills
 
-{{development}}
+<!-- Writing brief: Document backups and restore drills for this homelab with concrete configuration, decisions, examples, compatibility constraints, and operational detail. -->
+{{backups_and_restore_drills}}
 
-## Configuration
+## Monitoring and power
 
-{{tests}}
+<!-- Writing brief: Document monitoring and power for this homelab with concrete configuration, decisions, examples, compatibility constraints, and operational detail. -->
+{{monitoring_and_power}}
 
-## Development
+## Recovery runbook
 
-{{support}}
+<!-- Writing brief: Document recovery runbook for this homelab with concrete configuration, decisions, examples, compatibility constraints, and operational detail. -->
+{{recovery_runbook}}
 
-## Testing
+## Maintainer checklist
 
-{{license}}
-
-## Deployment
-
-{{overview}}
-
-## Troubleshooting
-
-{{features}}
-
-## Roadmap
-
-{{architecture}}
-
-## Contributing
-
-{{installation}}
-
-## License
-
-{{usage_example}}
+- What category-specific constraint would surprise a first-time adopter?
+- Which example proves the primary workflow actually works?
+- What should an operator, integrator, or contributor know before relying on this project?
 
 ---
-<sub>Homelab edition · repository-31-homelab · Verify every detail before publishing.</sub>
+<sub>Homelab blueprint · repository-31-homelab · Verify all claims before publishing.</sub>

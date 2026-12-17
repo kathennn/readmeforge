@@ -2,47 +2,57 @@
 
 > {{description}}
 
-<!-- ReadmeForge template: repository-19-go-module | A purpose-built README layout for go module projects. -->
+<!-- ReadmeForge template: repository-19-go-module -->
 
-## Purpose and scope
+> **Documentation focus:** module path, Go versions, package layout, context handling, concurrency guarantees, errors, and compatibility.
 
-{{overview}}
+Replace each writing brief with verified project details; remove anything that does not apply.
 
-## Safe use
+## Module contract
 
-{{features}}
+<!-- Writing brief: Document module contract for this go module with concrete configuration, decisions, examples, compatibility constraints, and operational detail. -->
+{{module_contract}}
 
-## Capabilities
+## Go version support
 
-{{architecture}}
+<!-- Writing brief: Document go version support for this go module with concrete configuration, decisions, examples, compatibility constraints, and operational detail. -->
+{{go_version_support}}
 
-## Install
+## Package boundaries
 
-{{installation}}
+<!-- Writing brief: Document package boundaries for this go module with concrete configuration, decisions, examples, compatibility constraints, and operational detail. -->
+{{package_boundaries}}
 
-## Quick start
+## Context and cancellation
 
-{{usage_example}}
+<!-- Writing brief: Document context and cancellation for this go module with concrete configuration, decisions, examples, compatibility constraints, and operational detail. -->
+{{context_and_cancellation}}
 
-## Inputs and outputs
+## Concurrency guarantees
 
-{{configuration}}
+<!-- Writing brief: Document concurrency guarantees for this go module with concrete configuration, decisions, examples, compatibility constraints, and operational detail. -->
+{{concurrency_guarantees}}
 
-## Interpret results
+## Errors and observability
 
-{{development}}
+<!-- Writing brief: Document errors and observability for this go module with concrete configuration, decisions, examples, compatibility constraints, and operational detail. -->
+{{errors_and_observability}}
 
-## Limitations
+## Examples and benchmarks
 
-{{tests}}
+<!-- Writing brief: Document examples and benchmarks for this go module with concrete configuration, decisions, examples, compatibility constraints, and operational detail. -->
+{{examples_and_benchmarks}}
 
-## Responsible disclosure
+## Compatibility promise
 
-{{support}}
+<!-- Writing brief: Document compatibility promise for this go module with concrete configuration, decisions, examples, compatibility constraints, and operational detail. -->
+{{compatibility_promise}}
 
-## Support
+## Maintainer checklist
 
-{{license}}
+- What category-specific constraint would surprise a first-time adopter?
+- Which example proves the primary workflow actually works?
+- What should an operator, integrator, or contributor know before relying on this project?
 
 ---
-<sub>Go Module edition · repository-19-go-module · Verify every detail before publishing.</sub>
+<sub>Go Module blueprint · repository-19-go-module · Verify all claims before publishing.</sub>

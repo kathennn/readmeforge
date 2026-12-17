@@ -2,47 +2,57 @@
 
 > {{description}}
 
-<!-- ReadmeForge template: repository-05-developer-sdk | A purpose-built README layout for developer sdk projects. -->
+<!-- ReadmeForge template: repository-05-developer-sdk -->
 
-## What it does
+> **Documentation focus:** runtime support, client initialization, authentication, typed methods, retries, pagination, errors, and migrations.
 
-{{overview}}
+Replace each writing brief with verified project details; remove anything that does not apply.
 
-## Command reference
+## Supported runtimes
 
-{{features}}
+<!-- Writing brief: Document supported runtimes for this developer sdk with concrete configuration, decisions, examples, compatibility constraints, and operational detail. -->
+{{supported_runtimes}}
 
-## Install
+## Create a client
 
-{{architecture}}
+<!-- Writing brief: Document create a client for this developer sdk with concrete configuration, decisions, examples, compatibility constraints, and operational detail. -->
+{{create_a_client}}
 
-## Interactive walkthrough
+## Credentials and sessions
 
-{{installation}}
+<!-- Writing brief: Document credentials and sessions for this developer sdk with concrete configuration, decisions, examples, compatibility constraints, and operational detail. -->
+{{credentials_and_sessions}}
 
-## Options and flags
+## Typed resource methods
 
-{{usage_example}}
+<!-- Writing brief: Document typed resource methods for this developer sdk with concrete configuration, decisions, examples, compatibility constraints, and operational detail. -->
+{{typed_resource_methods}}
 
-## Recipes
+## Pagination and retries
 
-{{configuration}}
+<!-- Writing brief: Document pagination and retries for this developer sdk with concrete configuration, decisions, examples, compatibility constraints, and operational detail. -->
+{{pagination_and_retries}}
 
-## Shell integration
+## Error model
 
-{{development}}
+<!-- Writing brief: Document error model for this developer sdk with concrete configuration, decisions, examples, compatibility constraints, and operational detail. -->
+{{error_model}}
 
-## Exit codes
+## Async and streaming usage
 
-{{tests}}
+<!-- Writing brief: Document async and streaming usage for this developer sdk with concrete configuration, decisions, examples, compatibility constraints, and operational detail. -->
+{{async_and_streaming_usage}}
 
-## Troubleshooting
+## Upgrade guide
 
-{{support}}
+<!-- Writing brief: Document upgrade guide for this developer sdk with concrete configuration, decisions, examples, compatibility constraints, and operational detail. -->
+{{upgrade_guide}}
 
-## Development
+## Maintainer checklist
 
-{{license}}
+- What category-specific constraint would surprise a first-time adopter?
+- Which example proves the primary workflow actually works?
+- What should an operator, integrator, or contributor know before relying on this project?
 
 ---
-<sub>Developer SDK edition · repository-05-developer-sdk · Verify every detail before publishing.</sub>
+<sub>Developer SDK blueprint · repository-05-developer-sdk · Verify all claims before publishing.</sub>

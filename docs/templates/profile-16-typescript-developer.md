@@ -2,35 +2,52 @@
 
 > {{tagline}}
 
-<!-- ReadmeForge template: profile-16-typescript-developer | A tailored GitHub profile layout for typescript developers. -->
+<!-- ReadmeForge template: profile-16-typescript-developer -->
 
-## Open source work
+> **Profile angle:** type modeling, API contracts, tooling, runtime validation, library design, and maintainable code.
 
-{{about}}
+Keep this profile evidence-led. Prefer links, shipped work, measurable outcomes, and specific interests over unsupported skill lists.
 
-## Projects I maintain
+## TypeScript profile
 
-{{strengths}}
+<!-- Writing brief: Present typescript profile for a typescript developer with your specific role, evidence, links, and outcomes. Avoid generic skill claims. -->
+{{typescript_profile}}
 
-## Contributions
+## Type modeling approach
 
-{{technologies}}
+<!-- Writing brief: Present type modeling approach for a typescript developer with your specific role, evidence, links, and outcomes. Avoid generic skill claims. -->
+{{type_modeling_approach}}
 
-## Community
+## Runtime and build tooling
 
-{{featured_work}}
+<!-- Writing brief: Present runtime and build tooling for a typescript developer with your specific role, evidence, links, and outcomes. Avoid generic skill claims. -->
+{{runtime_and_build_tooling}}
 
-## Ways to collaborate
+## API contract design
 
-{{approach}}
+<!-- Writing brief: Present api contract design for a typescript developer with your specific role, evidence, links, and outcomes. Avoid generic skill claims. -->
+{{api_contract_design}}
 
-## Current focus
+## Libraries and applications
 
-{{current_focus}}
+<!-- Writing brief: Present libraries and applications for a typescript developer with your specific role, evidence, links, and outcomes. Avoid generic skill claims. -->
+{{libraries_and_applications}}
 
-## Contact
+## Type safety case studies
 
-{{learning}}
+<!-- Writing brief: Present type safety case studies for a typescript developer with your specific role, evidence, links, and outcomes. Avoid generic skill claims. -->
+{{type_safety_case_studies}}
+
+## Current language interests
+
+<!-- Writing brief: Present current language interests for a typescript developer with your specific role, evidence, links, and outcomes. Avoid generic skill claims. -->
+{{current_language_interests}}
+
+## Proof of work
+
+- Link to one representative artifact.
+- Explain your personal contribution and the decisions you owned.
+- State the outcome or what you learned, with evidence where possible.
 
 ---
-<sub>TypeScript Developer edition · profile-16-typescript-developer · Verify every detail before publishing.</sub>
+<sub>TypeScript Developer blueprint · profile-16-typescript-developer · Verify all claims before publishing.</sub>

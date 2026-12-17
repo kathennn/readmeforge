@@ -2,67 +2,57 @@
 
 > {{description}}
 
-<!-- ReadmeForge template: repository-01-saas-product | A purpose-built README layout for saas product projects. -->
+<!-- ReadmeForge template: repository-01-saas-product -->
 
-## Overview
+> **Documentation focus:** customer problem, subscription model, tenant boundaries, onboarding, integrations, billing, and service levels.
 
-{{overview}}
+Replace each writing brief with verified project details; remove anything that does not apply.
 
-## Why it exists
+## Product promise
 
-{{features}}
+<!-- Writing brief: Document product promise for this saas product with concrete configuration, decisions, examples, compatibility constraints, and operational detail. -->
+{{product_promise}}
 
-## Key capabilities
+## Customer journey
 
-{{architecture}}
+<!-- Writing brief: Document customer journey for this saas product with concrete configuration, decisions, examples, compatibility constraints, and operational detail. -->
+{{customer_journey}}
 
-## Architecture
+## Plans and entitlements
 
-{{installation}}
+<!-- Writing brief: Document plans and entitlements for this saas product with concrete configuration, decisions, examples, compatibility constraints, and operational detail. -->
+{{plans_and_entitlements}}
 
-## Requirements
+## Tenant model
 
-{{usage_example}}
+<!-- Writing brief: Document tenant model for this saas product with concrete configuration, decisions, examples, compatibility constraints, and operational detail. -->
+{{tenant_model}}
 
-## Installation
+## Integrations
 
-{{configuration}}
+<!-- Writing brief: Document integrations for this saas product with concrete configuration, decisions, examples, compatibility constraints, and operational detail. -->
+{{integrations}}
 
-## Quick start
+## Deployment topology
 
-{{development}}
+<!-- Writing brief: Document deployment topology for this saas product with concrete configuration, decisions, examples, compatibility constraints, and operational detail. -->
+{{deployment_topology}}
 
-## Configuration
+## Operations and support
 
-{{tests}}
+<!-- Writing brief: Document operations and support for this saas product with concrete configuration, decisions, examples, compatibility constraints, and operational detail. -->
+{{operations_and_support}}
 
-## Development
+## Security and data handling
 
-{{support}}
+<!-- Writing brief: Document security and data handling for this saas product with concrete configuration, decisions, examples, compatibility constraints, and operational detail. -->
+{{security_and_data_handling}}
 
-## Testing
+## Maintainer checklist
 
-{{license}}
-
-## Deployment
-
-{{overview}}
-
-## Troubleshooting
-
-{{features}}
-
-## Roadmap
-
-{{architecture}}
-
-## Contributing
-
-{{installation}}
-
-## License
-
-{{usage_example}}
+- What category-specific constraint would surprise a first-time adopter?
+- Which example proves the primary workflow actually works?
+- What should an operator, integrator, or contributor know before relying on this project?
 
 ---
-<sub>SaaS Product edition · repository-01-saas-product · Verify every detail before publishing.</sub>
+<sub>SaaS Product blueprint · repository-01-saas-product · Verify all claims before publishing.</sub>

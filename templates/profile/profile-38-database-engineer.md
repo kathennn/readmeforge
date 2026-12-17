@@ -2,35 +2,52 @@
 
 > {{tagline}}
 
-<!-- ReadmeForge template: profile-38-database-engineer | A tailored GitHub profile layout for database engineers. -->
+<!-- ReadmeForge template: profile-38-database-engineer -->
 
-## Design and engineering
+> **Profile angle:** data modeling, query tuning, migrations, availability, backup/recovery, and safety.
 
-{{about}}
+Keep this profile evidence-led. Prefer links, shipped work, measurable outcomes, and specific interests over unsupported skill lists.
 
-## Interfaces I have built
+## Database engineering profile
 
-{{strengths}}
+<!-- Writing brief: Present database engineering profile for a database engineer with your specific role, evidence, links, and outcomes. Avoid generic skill claims. -->
+{{database_engineering_profile}}
 
-## Component toolkit
+## Data platforms and engines
 
-{{technologies}}
+<!-- Writing brief: Present data platforms and engines for a database engineer with your specific role, evidence, links, and outcomes. Avoid generic skill claims. -->
+{{data_platforms_and_engines}}
 
-## Accessibility
+## Schema and query design
 
-{{featured_work}}
+<!-- Writing brief: Present schema and query design for a database engineer with your specific role, evidence, links, and outcomes. Avoid generic skill claims. -->
+{{schema_and_query_design}}
 
-## Selected projects
+## Performance investigations
 
-{{approach}}
+<!-- Writing brief: Present performance investigations for a database engineer with your specific role, evidence, links, and outcomes. Avoid generic skill claims. -->
+{{performance_investigations}}
 
-## Current explorations
+## Availability and recovery
 
-{{current_focus}}
+<!-- Writing brief: Present availability and recovery for a database engineer with your specific role, evidence, links, and outcomes. Avoid generic skill claims. -->
+{{availability_and_recovery}}
 
-## Connect
+## Selected database work
 
-{{learning}}
+<!-- Writing brief: Present selected database work for a database engineer with your specific role, evidence, links, and outcomes. Avoid generic skill claims. -->
+{{selected_database_work}}
+
+## Current data reliability focus
+
+<!-- Writing brief: Present current data reliability focus for a database engineer with your specific role, evidence, links, and outcomes. Avoid generic skill claims. -->
+{{current_data_reliability_focus}}
+
+## Proof of work
+
+- Link to one representative artifact.
+- Explain your personal contribution and the decisions you owned.
+- State the outcome or what you learned, with evidence where possible.
 
 ---
-<sub>Database Engineer edition · profile-38-database-engineer · Verify every detail before publishing.</sub>
+<sub>Database Engineer blueprint · profile-38-database-engineer · Verify all claims before publishing.</sub>

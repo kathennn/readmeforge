@@ -2,67 +2,57 @@
 
 > {{description}}
 
-<!-- ReadmeForge template: repository-21-react-component | A purpose-built README layout for react component projects. -->
+<!-- ReadmeForge template: repository-21-react-component -->
 
-## Overview
+> **Documentation focus:** component anatomy, props, controlled behavior, events, slots, theming, accessibility, and examples.
 
-{{overview}}
+Replace each writing brief with verified project details; remove anything that does not apply.
 
-## Why it exists
+## Component anatomy
 
-{{features}}
+<!-- Writing brief: Document component anatomy for this react component with concrete configuration, decisions, examples, compatibility constraints, and operational detail. -->
+{{component_anatomy}}
 
-## Key capabilities
+## Install and peer versions
 
-{{architecture}}
+<!-- Writing brief: Document install and peer versions for this react component with concrete configuration, decisions, examples, compatibility constraints, and operational detail. -->
+{{install_and_peer_versions}}
 
-## Architecture
+## Props and event contract
 
-{{installation}}
+<!-- Writing brief: Document props and event contract for this react component with concrete configuration, decisions, examples, compatibility constraints, and operational detail. -->
+{{props_and_event_contract}}
 
-## Requirements
+## Controlled state patterns
 
-{{usage_example}}
+<!-- Writing brief: Document controlled state patterns for this react component with concrete configuration, decisions, examples, compatibility constraints, and operational detail. -->
+{{controlled_state_patterns}}
 
-## Installation
+## Composition and slots
 
-{{configuration}}
+<!-- Writing brief: Document composition and slots for this react component with concrete configuration, decisions, examples, compatibility constraints, and operational detail. -->
+{{composition_and_slots}}
 
-## Quick start
+## Theming and tokens
 
-{{development}}
+<!-- Writing brief: Document theming and tokens for this react component with concrete configuration, decisions, examples, compatibility constraints, and operational detail. -->
+{{theming_and_tokens}}
 
-## Configuration
+## Accessibility behavior
 
-{{tests}}
+<!-- Writing brief: Document accessibility behavior for this react component with concrete configuration, decisions, examples, compatibility constraints, and operational detail. -->
+{{accessibility_behavior}}
 
-## Development
+## Visual regression tests
 
-{{support}}
+<!-- Writing brief: Document visual regression tests for this react component with concrete configuration, decisions, examples, compatibility constraints, and operational detail. -->
+{{visual_regression_tests}}
 
-## Testing
+## Maintainer checklist
 
-{{license}}
-
-## Deployment
-
-{{overview}}
-
-## Troubleshooting
-
-{{features}}
-
-## Roadmap
-
-{{architecture}}
-
-## Contributing
-
-{{installation}}
-
-## License
-
-{{usage_example}}
+- What category-specific constraint would surprise a first-time adopter?
+- Which example proves the primary workflow actually works?
+- What should an operator, integrator, or contributor know before relying on this project?
 
 ---
-<sub>React Component edition · repository-21-react-component · Verify every detail before publishing.</sub>
+<sub>React Component blueprint · repository-21-react-component · Verify all claims before publishing.</sub>

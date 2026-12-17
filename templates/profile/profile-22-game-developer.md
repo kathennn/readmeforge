@@ -2,35 +2,52 @@
 
 > {{tagline}}
 
-<!-- ReadmeForge template: profile-22-game-developer | A tailored GitHub profile layout for game developers. -->
+<!-- ReadmeForge template: profile-22-game-developer -->
 
-## Introduction
+> **Profile angle:** playable work, gameplay systems, engine expertise, tools, optimization, and shipped builds.
 
-{{about}}
+Keep this profile evidence-led. Prefer links, shipped work, measurable outcomes, and specific interests over unsupported skill lists.
 
-## Core skills
+## Game development profile
 
-{{strengths}}
+<!-- Writing brief: Present game development profile for a game developer with your specific role, evidence, links, and outcomes. Avoid generic skill claims. -->
+{{game_development_profile}}
 
-## Tools and technologies
+## Engines and tools
 
-{{technologies}}
+<!-- Writing brief: Present engines and tools for a game developer with your specific role, evidence, links, and outcomes. Avoid generic skill claims. -->
+{{engines_and_tools}}
 
-## Featured repositories
+## Gameplay systems
 
-{{featured_work}}
+<!-- Writing brief: Present gameplay systems for a game developer with your specific role, evidence, links, and outcomes. Avoid generic skill claims. -->
+{{gameplay_systems}}
 
-## Engineering interests
+## Playable projects
 
-{{approach}}
+<!-- Writing brief: Present playable projects for a game developer with your specific role, evidence, links, and outcomes. Avoid generic skill claims. -->
+{{playable_projects}}
 
-## Community
+## Optimization and profiling
 
-{{current_focus}}
+<!-- Writing brief: Present optimization and profiling for a game developer with your specific role, evidence, links, and outcomes. Avoid generic skill claims. -->
+{{optimization_and_profiling}}
 
-## Contact
+## Art and design collaboration
 
-{{learning}}
+<!-- Writing brief: Present art and design collaboration for a game developer with your specific role, evidence, links, and outcomes. Avoid generic skill claims. -->
+{{art_and_design_collaboration}}
+
+## Current game prototype
+
+<!-- Writing brief: Present current game prototype for a game developer with your specific role, evidence, links, and outcomes. Avoid generic skill claims. -->
+{{current_game_prototype}}
+
+## Proof of work
+
+- Link to one representative artifact.
+- Explain your personal contribution and the decisions you owned.
+- State the outcome or what you learned, with evidence where possible.
 
 ---
-<sub>Game Developer edition · profile-22-game-developer · Verify every detail before publishing.</sub>
+<sub>Game Developer blueprint · profile-22-game-developer · Verify all claims before publishing.</sub>

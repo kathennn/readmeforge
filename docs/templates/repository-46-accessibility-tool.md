@@ -2,51 +2,57 @@
 
 > {{description}}
 
-<!-- ReadmeForge template: repository-46-accessibility-tool | A purpose-built README layout for accessibility tool projects. -->
+<!-- ReadmeForge template: repository-46-accessibility-tool -->
 
-## Package overview
+> **Documentation focus:** standards, supported inputs, rule coverage, severity, assistive-tech testing, remediation, and limitations.
 
-{{overview}}
+Replace each writing brief with verified project details; remove anything that does not apply.
 
-## Compatibility
+## Standards and conformance target
 
-{{features}}
+<!-- Writing brief: Document standards and conformance target for this accessibility tool with concrete configuration, decisions, examples, compatibility constraints, and operational detail. -->
+{{standards_and_conformance_target}}
 
-## Installation
+## Supported content and formats
 
-{{architecture}}
+<!-- Writing brief: Document supported content and formats for this accessibility tool with concrete configuration, decisions, examples, compatibility constraints, and operational detail. -->
+{{supported_content_and_formats}}
 
-## Quick example
+## Rule catalog
 
-{{installation}}
+<!-- Writing brief: Document rule catalog for this accessibility tool with concrete configuration, decisions, examples, compatibility constraints, and operational detail. -->
+{{rule_catalog}}
 
-## Core concepts
+## Severity and scoring
 
-{{usage_example}}
+<!-- Writing brief: Document severity and scoring for this accessibility tool with concrete configuration, decisions, examples, compatibility constraints, and operational detail. -->
+{{severity_and_scoring}}
 
-## API surface
+## Assistive technology validation
 
-{{configuration}}
+<!-- Writing brief: Document assistive technology validation for this accessibility tool with concrete configuration, decisions, examples, compatibility constraints, and operational detail. -->
+{{assistive_technology_validation}}
 
-## Examples
+## Remediation workflow
 
-{{development}}
+<!-- Writing brief: Document remediation workflow for this accessibility tool with concrete configuration, decisions, examples, compatibility constraints, and operational detail. -->
+{{remediation_workflow}}
 
-## Error handling
+## False positives and gaps
 
-{{tests}}
+<!-- Writing brief: Document false positives and gaps for this accessibility tool with concrete configuration, decisions, examples, compatibility constraints, and operational detail. -->
+{{false_positives_and_gaps}}
 
-## Performance
+## CI integration
 
-{{support}}
+<!-- Writing brief: Document ci integration for this accessibility tool with concrete configuration, decisions, examples, compatibility constraints, and operational detail. -->
+{{ci_integration}}
 
-## Versioning
+## Maintainer checklist
 
-{{license}}
-
-## Contributing
-
-{{overview}}
+- What category-specific constraint would surprise a first-time adopter?
+- Which example proves the primary workflow actually works?
+- What should an operator, integrator, or contributor know before relying on this project?
 
 ---
-<sub>Accessibility Tool edition · repository-46-accessibility-tool · Verify every detail before publishing.</sub>
+<sub>Accessibility Tool blueprint · repository-46-accessibility-tool · Verify all claims before publishing.</sub>

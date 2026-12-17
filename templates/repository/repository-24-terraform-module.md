@@ -2,51 +2,57 @@
 
 > {{description}}
 
-<!-- ReadmeForge template: repository-24-terraform-module | A purpose-built README layout for terraform module projects. -->
+<!-- ReadmeForge template: repository-24-terraform-module -->
 
-## Problem statement
+> **Documentation focus:** inputs/outputs, provider constraints, resource naming, state implications, examples, validation, and destructive changes.
 
-{{overview}}
+Replace each writing brief with verified project details; remove anything that does not apply.
 
-## Approach
+## Module contract
 
-{{features}}
+<!-- Writing brief: Document module contract for this terraform module with concrete configuration, decisions, examples, compatibility constraints, and operational detail. -->
+{{module_contract}}
 
-## Data sources
+## Provider constraints
 
-{{architecture}}
+<!-- Writing brief: Document provider constraints for this terraform module with concrete configuration, decisions, examples, compatibility constraints, and operational detail. -->
+{{provider_constraints}}
 
-## Reproducibility
+## Required and optional inputs
 
-{{installation}}
+<!-- Writing brief: Document required and optional inputs for this terraform module with concrete configuration, decisions, examples, compatibility constraints, and operational detail. -->
+{{required_and_optional_inputs}}
 
-## Environment setup
+## Outputs and integration
 
-{{usage_example}}
+<!-- Writing brief: Document outputs and integration for this terraform module with concrete configuration, decisions, examples, compatibility constraints, and operational detail. -->
+{{outputs_and_integration}}
 
-## Run the workflow
+## Resource naming
 
-{{configuration}}
+<!-- Writing brief: Document resource naming for this terraform module with concrete configuration, decisions, examples, compatibility constraints, and operational detail. -->
+{{resource_naming}}
 
-## Evaluation
+## Example compositions
 
-{{development}}
+<!-- Writing brief: Document example compositions for this terraform module with concrete configuration, decisions, examples, compatibility constraints, and operational detail. -->
+{{example_compositions}}
 
-## Results
+## Validation and tests
 
-{{tests}}
+<!-- Writing brief: Document validation and tests for this terraform module with concrete configuration, decisions, examples, compatibility constraints, and operational detail. -->
+{{validation_and_tests}}
 
-## Limitations
+## Upgrade and destroy notes
 
-{{support}}
+<!-- Writing brief: Document upgrade and destroy notes for this terraform module with concrete configuration, decisions, examples, compatibility constraints, and operational detail. -->
+{{upgrade_and_destroy_notes}}
 
-## Citation
+## Maintainer checklist
 
-{{license}}
-
-## Further work
-
-{{overview}}
+- What category-specific constraint would surprise a first-time adopter?
+- Which example proves the primary workflow actually works?
+- What should an operator, integrator, or contributor know before relying on this project?
 
 ---
-<sub>Terraform Module edition · repository-24-terraform-module · Verify every detail before publishing.</sub>
+<sub>Terraform Module blueprint · repository-24-terraform-module · Verify all claims before publishing.</sub>

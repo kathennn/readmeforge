@@ -2,51 +2,57 @@
 
 > {{description}}
 
-<!-- ReadmeForge template: repository-06-web-application | A purpose-built README layout for web application projects. -->
+<!-- ReadmeForge template: repository-06-web-application -->
 
-## Package overview
+> **Documentation focus:** user journeys, frontend/backend boundaries, routes, state, accessibility, browser support, and deployment.
 
-{{overview}}
+Replace each writing brief with verified project details; remove anything that does not apply.
 
-## Compatibility
+## User journey
 
-{{features}}
+<!-- Writing brief: Document user journey for this web application with concrete configuration, decisions, examples, compatibility constraints, and operational detail. -->
+{{user_journey}}
 
-## Installation
+## Route and page map
 
-{{architecture}}
+<!-- Writing brief: Document route and page map for this web application with concrete configuration, decisions, examples, compatibility constraints, and operational detail. -->
+{{route_and_page_map}}
 
-## Quick example
+## Application architecture
 
-{{installation}}
+<!-- Writing brief: Document application architecture for this web application with concrete configuration, decisions, examples, compatibility constraints, and operational detail. -->
+{{application_architecture}}
 
-## Core concepts
+## State and data fetching
 
-{{usage_example}}
+<!-- Writing brief: Document state and data fetching for this web application with concrete configuration, decisions, examples, compatibility constraints, and operational detail. -->
+{{state_and_data_fetching}}
 
-## API surface
+## Environment configuration
 
-{{configuration}}
+<!-- Writing brief: Document environment configuration for this web application with concrete configuration, decisions, examples, compatibility constraints, and operational detail. -->
+{{environment_configuration}}
 
-## Examples
+## Accessibility and browser support
 
-{{development}}
+<!-- Writing brief: Document accessibility and browser support for this web application with concrete configuration, decisions, examples, compatibility constraints, and operational detail. -->
+{{accessibility_and_browser_support}}
 
-## Error handling
+## Build and deployment
 
-{{tests}}
+<!-- Writing brief: Document build and deployment for this web application with concrete configuration, decisions, examples, compatibility constraints, and operational detail. -->
+{{build_and_deployment}}
 
-## Performance
+## Operational signals
 
-{{support}}
+<!-- Writing brief: Document operational signals for this web application with concrete configuration, decisions, examples, compatibility constraints, and operational detail. -->
+{{operational_signals}}
 
-## Versioning
+## Maintainer checklist
 
-{{license}}
-
-## Contributing
-
-{{overview}}
+- What category-specific constraint would surprise a first-time adopter?
+- Which example proves the primary workflow actually works?
+- What should an operator, integrator, or contributor know before relying on this project?
 
 ---
-<sub>Web Application edition · repository-06-web-application · Verify every detail before publishing.</sub>
+<sub>Web Application blueprint · repository-06-web-application · Verify all claims before publishing.</sub>

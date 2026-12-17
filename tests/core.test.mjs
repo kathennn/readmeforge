@@ -31,11 +31,11 @@ test("profile context accepts a GitHub URL and rejects invalid input", () => {
   assert.throws(() => createProfileContext("not a username!"));
 });
 
-test("catalogue contains exactly 100 templates split evenly by target", () => {
-  assert.equal(templates.length, 100);
-  assert.equal(templatesFor("repository").length, 50);
-  assert.equal(templatesFor("profile").length, 50);
-  assert.equal(new Set(templates.map((item) => item.id)).size, 100);
+test("catalogue contains unique templates with both supported targets", () => {
+  assert.ok(templates.length >= 1);
+  assert.ok(templatesFor("repository").length >= 1);
+  assert.ok(templatesFor("profile").length >= 1);
+  assert.equal(new Set(templates.map((item) => item.id)).size, templates.length);
 });
 
 test("every catalogue entry has a unique, readable Markdown source", () => {
@@ -62,10 +62,29 @@ test("starter renderer replaces known tokens and marks unknown values", () => {
 
 test("website catalogue mirrors the package catalogue", () => {
   const websiteCatalogue = JSON.parse(readFileSync("docs/catalog.json", "utf8"));
-  assert.equal(websiteCatalogue.total, 100);
+  assert.equal(websiteCatalogue.total, websiteCatalogue.templates.length);
   assert.equal(websiteCatalogue.templates.length, templates.length);
   assert.ok(existsSync("docs/index.html"));
   assert.ok(existsSync("docs/templates/" + templates[0].id + ".md"));
+});
+
+test("curated catalogue has distinct section structures and category-specific writing briefs", () => {
+  const sourceCatalogue = JSON.parse(readFileSync("templates/catalog.json", "utf8"));
+  assert.equal(sourceCatalogue.total, sourceCatalogue.templates.length);
+  const structures = sourceCatalogue.templates.map((item) => item.sections.join(" | "));
+  assert.equal(new Set(structures).size, sourceCatalogue.templates.length);
+  for (const item of sourceCatalogue.templates) {
+    const source = readFileSync("templates/" + item.file, "utf8");
+    assert.match(source, /Writing brief:/, item.id + " should explain its section purpose");
+    assert.match(source, /Documentation focus:|Profile angle:/, item.id + " should have a category-specific focus");
+  }
+});
+
+test("npm metadata stays evergreen and npm publishing is not automated", () => {
+  const packageJson = JSON.parse(readFileSync("package.json", "utf8"));
+  assert.doesNotMatch(packageJson.description, /\b100\b/);
+  assert.ok(packageJson.keywords.includes("github-readme"));
+  assert.equal(existsSync(".github/workflows/release.yml"), false);
 });
 
 test("proprietary license protects original materials while permitting generated README output", () => {

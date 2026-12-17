@@ -2,55 +2,57 @@
 
 > {{description}}
 
-<!-- ReadmeForge template: repository-13-ai-agent | A purpose-built README layout for ai agent projects. -->
+<!-- ReadmeForge template: repository-13-ai-agent -->
 
-## Service overview
+> **Documentation focus:** agent objective, tools and permissions, instructions, memory boundaries, retrieval, guardrails, evaluation, and human handoff.
 
-{{overview}}
+Replace each writing brief with verified project details; remove anything that does not apply.
 
-## System design
+## Agent mission
 
-{{features}}
+<!-- Writing brief: Document agent mission for this ai agent with concrete configuration, decisions, examples, compatibility constraints, and operational detail. -->
+{{agent_mission}}
 
-## Dependencies
+## Conversation and state model
 
-{{architecture}}
+<!-- Writing brief: Document conversation and state model for this ai agent with concrete configuration, decisions, examples, compatibility constraints, and operational detail. -->
+{{conversation_and_state_model}}
 
-## Local setup
+## Tool registry and permissions
 
-{{installation}}
+<!-- Writing brief: Document tool registry and permissions for this ai agent with concrete configuration, decisions, examples, compatibility constraints, and operational detail. -->
+{{tool_registry_and_permissions}}
 
-## Configuration
+## Knowledge and retrieval
 
-{{usage_example}}
+<!-- Writing brief: Document knowledge and retrieval for this ai agent with concrete configuration, decisions, examples, compatibility constraints, and operational detail. -->
+{{knowledge_and_retrieval}}
 
-## Run the service
+## Guardrails and refusal behavior
 
-{{configuration}}
+<!-- Writing brief: Document guardrails and refusal behavior for this ai agent with concrete configuration, decisions, examples, compatibility constraints, and operational detail. -->
+{{guardrails_and_refusal_behavior}}
 
-## Endpoints and workflows
+## Evaluation scenarios
 
-{{development}}
+<!-- Writing brief: Document evaluation scenarios for this ai agent with concrete configuration, decisions, examples, compatibility constraints, and operational detail. -->
+{{evaluation_scenarios}}
 
-## Observability
+## Human escalation
 
-{{tests}}
+<!-- Writing brief: Document human escalation for this ai agent with concrete configuration, decisions, examples, compatibility constraints, and operational detail. -->
+{{human_escalation}}
 
-## Operations runbook
+## Latency and cost controls
 
-{{support}}
+<!-- Writing brief: Document latency and cost controls for this ai agent with concrete configuration, decisions, examples, compatibility constraints, and operational detail. -->
+{{latency_and_cost_controls}}
 
-## Failure recovery
+## Maintainer checklist
 
-{{license}}
-
-## Security
-
-{{overview}}
-
-## Maintenance
-
-{{features}}
+- What category-specific constraint would surprise a first-time adopter?
+- Which example proves the primary workflow actually works?
+- What should an operator, integrator, or contributor know before relying on this project?
 
 ---
-<sub>AI Agent edition · repository-13-ai-agent · Verify every detail before publishing.</sub>
+<sub>AI Agent blueprint · repository-13-ai-agent · Verify all claims before publishing.</sub>

@@ -2,51 +2,57 @@
 
 > {{description}}
 
-<!-- ReadmeForge template: repository-14-browser-extension | A purpose-built README layout for browser extension projects. -->
+<!-- ReadmeForge template: repository-14-browser-extension -->
 
-## Problem statement
+> **Documentation focus:** manifest permissions, content/background scripts, host access, storage, messaging, compatibility, privacy, and packaging.
 
-{{overview}}
+Replace each writing brief with verified project details; remove anything that does not apply.
 
-## Approach
+## Extension capabilities
 
-{{features}}
+<!-- Writing brief: Document extension capabilities for this browser extension with concrete configuration, decisions, examples, compatibility constraints, and operational detail. -->
+{{extension_capabilities}}
 
-## Data sources
+## Manifest and permissions
 
-{{architecture}}
+<!-- Writing brief: Document manifest and permissions for this browser extension with concrete configuration, decisions, examples, compatibility constraints, and operational detail. -->
+{{manifest_and_permissions}}
 
-## Reproducibility
+## Background lifecycle
 
-{{installation}}
+<!-- Writing brief: Document background lifecycle for this browser extension with concrete configuration, decisions, examples, compatibility constraints, and operational detail. -->
+{{background_lifecycle}}
 
-## Environment setup
+## Content script boundaries
 
-{{usage_example}}
+<!-- Writing brief: Document content script boundaries for this browser extension with concrete configuration, decisions, examples, compatibility constraints, and operational detail. -->
+{{content_script_boundaries}}
 
-## Run the workflow
+## Messaging and storage
 
-{{configuration}}
+<!-- Writing brief: Document messaging and storage for this browser extension with concrete configuration, decisions, examples, compatibility constraints, and operational detail. -->
+{{messaging_and_storage}}
 
-## Evaluation
+## Browser compatibility
 
-{{development}}
+<!-- Writing brief: Document browser compatibility for this browser extension with concrete configuration, decisions, examples, compatibility constraints, and operational detail. -->
+{{browser_compatibility}}
 
-## Results
+## Privacy and host access
 
-{{tests}}
+<!-- Writing brief: Document privacy and host access for this browser extension with concrete configuration, decisions, examples, compatibility constraints, and operational detail. -->
+{{privacy_and_host_access}}
 
-## Limitations
+## Store submission
 
-{{support}}
+<!-- Writing brief: Document store submission for this browser extension with concrete configuration, decisions, examples, compatibility constraints, and operational detail. -->
+{{store_submission}}
 
-## Citation
+## Maintainer checklist
 
-{{license}}
-
-## Further work
-
-{{overview}}
+- What category-specific constraint would surprise a first-time adopter?
+- Which example proves the primary workflow actually works?
+- What should an operator, integrator, or contributor know before relying on this project?
 
 ---
-<sub>Browser Extension edition · repository-14-browser-extension · Verify every detail before publishing.</sub>
+<sub>Browser Extension blueprint · repository-14-browser-extension · Verify all claims before publishing.</sub>

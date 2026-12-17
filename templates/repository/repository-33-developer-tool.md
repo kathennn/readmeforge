@@ -2,55 +2,57 @@
 
 > {{description}}
 
-<!-- ReadmeForge template: repository-33-developer-tool | A purpose-built README layout for developer tool projects. -->
+<!-- ReadmeForge template: repository-33-developer-tool -->
 
-## Service overview
+> **Documentation focus:** developer workflow, integrations, configuration, extension points, performance, and troubleshooting.
 
-{{overview}}
+Replace each writing brief with verified project details; remove anything that does not apply.
 
-## System design
+## Developer pain point
 
-{{features}}
+<!-- Writing brief: Document developer pain point for this developer tool with concrete configuration, decisions, examples, compatibility constraints, and operational detail. -->
+{{developer_pain_point}}
 
-## Dependencies
+## Workflow before and after
 
-{{architecture}}
+<!-- Writing brief: Document workflow before and after for this developer tool with concrete configuration, decisions, examples, compatibility constraints, and operational detail. -->
+{{workflow_before_and_after}}
 
-## Local setup
+## Integration points
 
-{{installation}}
+<!-- Writing brief: Document integration points for this developer tool with concrete configuration, decisions, examples, compatibility constraints, and operational detail. -->
+{{integration_points}}
 
-## Configuration
+## Configuration surface
 
-{{usage_example}}
+<!-- Writing brief: Document configuration surface for this developer tool with concrete configuration, decisions, examples, compatibility constraints, and operational detail. -->
+{{configuration_surface}}
 
-## Run the service
+## Extension model
 
-{{configuration}}
+<!-- Writing brief: Document extension model for this developer tool with concrete configuration, decisions, examples, compatibility constraints, and operational detail. -->
+{{extension_model}}
 
-## Endpoints and workflows
+## Performance and telemetry
 
-{{development}}
+<!-- Writing brief: Document performance and telemetry for this developer tool with concrete configuration, decisions, examples, compatibility constraints, and operational detail. -->
+{{performance_and_telemetry}}
 
-## Observability
+## Failure modes
 
-{{tests}}
+<!-- Writing brief: Document failure modes for this developer tool with concrete configuration, decisions, examples, compatibility constraints, and operational detail. -->
+{{failure_modes}}
 
-## Operations runbook
+## Adoption guide
 
-{{support}}
+<!-- Writing brief: Document adoption guide for this developer tool with concrete configuration, decisions, examples, compatibility constraints, and operational detail. -->
+{{adoption_guide}}
 
-## Failure recovery
+## Maintainer checklist
 
-{{license}}
-
-## Security
-
-{{overview}}
-
-## Maintenance
-
-{{features}}
+- What category-specific constraint would surprise a first-time adopter?
+- Which example proves the primary workflow actually works?
+- What should an operator, integrator, or contributor know before relying on this project?
 
 ---
-<sub>Developer Tool edition · repository-33-developer-tool · Verify every detail before publishing.</sub>
+<sub>Developer Tool blueprint · repository-33-developer-tool · Verify all claims before publishing.</sub>

@@ -2,35 +2,52 @@
 
 > {{tagline}}
 
-<!-- ReadmeForge template: profile-48-open-source-advocate | A tailored GitHub profile layout for open source advocates. -->
+<!-- ReadmeForge template: profile-48-open-source-advocate -->
 
-## Design and engineering
+> **Profile angle:** community enablement, education, ecosystem contributions, events, and participation.
 
-{{about}}
+Keep this profile evidence-led. Prefer links, shipped work, measurable outcomes, and specific interests over unsupported skill lists.
 
-## Interfaces I have built
+## Open source mission
 
-{{strengths}}
+<!-- Writing brief: Present open source mission for a open source advocate with your specific role, evidence, links, and outcomes. Avoid generic skill claims. -->
+{{open_source_mission}}
 
-## Component toolkit
+## Communities and ecosystems
 
-{{technologies}}
+<!-- Writing brief: Present communities and ecosystems for a open source advocate with your specific role, evidence, links, and outcomes. Avoid generic skill claims. -->
+{{communities_and_ecosystems}}
 
-## Accessibility
+## Education and advocacy
 
-{{featured_work}}
+<!-- Writing brief: Present education and advocacy for a open source advocate with your specific role, evidence, links, and outcomes. Avoid generic skill claims. -->
+{{education_and_advocacy}}
 
-## Selected projects
+## Events and initiatives
 
-{{approach}}
+<!-- Writing brief: Present events and initiatives for a open source advocate with your specific role, evidence, links, and outcomes. Avoid generic skill claims. -->
+{{events_and_initiatives}}
 
-## Current explorations
+## Contribution pathways
 
-{{current_focus}}
+<!-- Writing brief: Present contribution pathways for a open source advocate with your specific role, evidence, links, and outcomes. Avoid generic skill claims. -->
+{{contribution_pathways}}
 
-## Connect
+## Impact and collaborations
 
-{{learning}}
+<!-- Writing brief: Present impact and collaborations for a open source advocate with your specific role, evidence, links, and outcomes. Avoid generic skill claims. -->
+{{impact_and_collaborations}}
+
+## How to participate
+
+<!-- Writing brief: Present how to participate for a open source advocate with your specific role, evidence, links, and outcomes. Avoid generic skill claims. -->
+{{how_to_participate}}
+
+## Proof of work
+
+- Link to one representative artifact.
+- Explain your personal contribution and the decisions you owned.
+- State the outcome or what you learned, with evidence where possible.
 
 ---
-<sub>Open Source Advocate edition · profile-48-open-source-advocate · Verify every detail before publishing.</sub>
+<sub>Open Source Advocate blueprint · profile-48-open-source-advocate · Verify all claims before publishing.</sub>

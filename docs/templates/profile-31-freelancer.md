@@ -2,35 +2,52 @@
 
 > {{tagline}}
 
-<!-- ReadmeForge template: profile-31-freelancer | A tailored GitHub profile layout for freelancers. -->
+<!-- ReadmeForge template: profile-31-freelancer -->
 
-## About
+> **Profile angle:** services, delivery process, client-safe case studies, collaboration, and availability.
 
-{{about}}
+Keep this profile evidence-led. Prefer links, shipped work, measurable outcomes, and specific interests over unsupported skill lists.
 
-## What I build
+## Independent engineering profile
 
-{{strengths}}
+<!-- Writing brief: Present independent engineering profile for a freelancer with your specific role, evidence, links, and outcomes. Avoid generic skill claims. -->
+{{independent_engineering_profile}}
 
-## Technical toolkit
+## Services and specialties
 
-{{technologies}}
+<!-- Writing brief: Present services and specialties for a freelancer with your specific role, evidence, links, and outcomes. Avoid generic skill claims. -->
+{{services_and_specialties}}
 
-## Selected projects
+## Selected client-safe case studies
 
-{{featured_work}}
+<!-- Writing brief: Present selected client-safe case studies for a freelancer with your specific role, evidence, links, and outcomes. Avoid generic skill claims. -->
+{{selected_client_safe_case_studies}}
 
-## Current focus
+## Delivery process
 
-{{approach}}
+<!-- Writing brief: Present delivery process for a freelancer with your specific role, evidence, links, and outcomes. Avoid generic skill claims. -->
+{{delivery_process}}
 
-## Learning
+## Collaboration and communication
 
-{{current_focus}}
+<!-- Writing brief: Present collaboration and communication for a freelancer with your specific role, evidence, links, and outcomes. Avoid generic skill claims. -->
+{{collaboration_and_communication}}
 
-## Let's connect
+## Tools and availability
 
-{{learning}}
+<!-- Writing brief: Present tools and availability for a freelancer with your specific role, evidence, links, and outcomes. Avoid generic skill claims. -->
+{{tools_and_availability}}
+
+## Start a conversation
+
+<!-- Writing brief: Present start a conversation for a freelancer with your specific role, evidence, links, and outcomes. Avoid generic skill claims. -->
+{{start_a_conversation}}
+
+## Proof of work
+
+- Link to one representative artifact.
+- Explain your personal contribution and the decisions you owned.
+- State the outcome or what you learned, with evidence where possible.
 
 ---
-<sub>Freelancer edition · profile-31-freelancer · Verify every detail before publishing.</sub>
+<sub>Freelancer blueprint · profile-31-freelancer · Verify all claims before publishing.</sub>

@@ -2,35 +2,52 @@
 
 > {{tagline}}
 
-<!-- ReadmeForge template: profile-28-researcher | A tailored GitHub profile layout for researchers. -->
+<!-- ReadmeForge template: profile-28-researcher -->
 
-## Design and engineering
+> **Profile angle:** research questions, methods, reproducible artifacts, publications, datasets, and collaboration.
 
-{{about}}
+Keep this profile evidence-led. Prefer links, shipped work, measurable outcomes, and specific interests over unsupported skill lists.
 
-## Interfaces I have built
+## Research profile
 
-{{strengths}}
+<!-- Writing brief: Present research profile for a researcher with your specific role, evidence, links, and outcomes. Avoid generic skill claims. -->
+{{research_profile}}
 
-## Component toolkit
+## Questions and methods
 
-{{technologies}}
+<!-- Writing brief: Present questions and methods for a researcher with your specific role, evidence, links, and outcomes. Avoid generic skill claims. -->
+{{questions_and_methods}}
 
-## Accessibility
+## Datasets and instruments
 
-{{featured_work}}
+<!-- Writing brief: Present datasets and instruments for a researcher with your specific role, evidence, links, and outcomes. Avoid generic skill claims. -->
+{{datasets_and_instruments}}
 
-## Selected projects
+## Publications and preprints
 
-{{approach}}
+<!-- Writing brief: Present publications and preprints for a researcher with your specific role, evidence, links, and outcomes. Avoid generic skill claims. -->
+{{publications_and_preprints}}
 
-## Current explorations
+## Reproducible code
 
-{{current_focus}}
+<!-- Writing brief: Present reproducible code for a researcher with your specific role, evidence, links, and outcomes. Avoid generic skill claims. -->
+{{reproducible_code}}
 
-## Connect
+## Collaborations
 
-{{learning}}
+<!-- Writing brief: Present collaborations for a researcher with your specific role, evidence, links, and outcomes. Avoid generic skill claims. -->
+{{collaborations}}
+
+## Open research agenda
+
+<!-- Writing brief: Present open research agenda for a researcher with your specific role, evidence, links, and outcomes. Avoid generic skill claims. -->
+{{open_research_agenda}}
+
+## Proof of work
+
+- Link to one representative artifact.
+- Explain your personal contribution and the decisions you owned.
+- State the outcome or what you learned, with evidence where possible.
 
 ---
-<sub>Researcher edition · profile-28-researcher · Verify every detail before publishing.</sub>
+<sub>Researcher blueprint · profile-28-researcher · Verify all claims before publishing.</sub>

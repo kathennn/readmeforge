@@ -2,55 +2,57 @@
 
 > {{description}}
 
-<!-- ReadmeForge template: repository-23-infrastructure-as-code | A purpose-built README layout for infrastructure as code projects. -->
+<!-- ReadmeForge template: repository-23-infrastructure-as-code -->
 
-## Service overview
+> **Documentation focus:** infrastructure boundaries, providers, state, secrets, plan review, drift, environment promotion, and teardown safety.
 
-{{overview}}
+Replace each writing brief with verified project details; remove anything that does not apply.
 
-## System design
+## Infrastructure boundary
 
-{{features}}
+<!-- Writing brief: Document infrastructure boundary for this infrastructure as code with concrete configuration, decisions, examples, compatibility constraints, and operational detail. -->
+{{infrastructure_boundary}}
 
-## Dependencies
+## Provider and backend setup
 
-{{architecture}}
+<!-- Writing brief: Document provider and backend setup for this infrastructure as code with concrete configuration, decisions, examples, compatibility constraints, and operational detail. -->
+{{provider_and_backend_setup}}
 
-## Local setup
+## State and locking
 
-{{installation}}
+<!-- Writing brief: Document state and locking for this infrastructure as code with concrete configuration, decisions, examples, compatibility constraints, and operational detail. -->
+{{state_and_locking}}
 
-## Configuration
+## Secrets and identity
 
-{{usage_example}}
+<!-- Writing brief: Document secrets and identity for this infrastructure as code with concrete configuration, decisions, examples, compatibility constraints, and operational detail. -->
+{{secrets_and_identity}}
 
-## Run the service
+## Plan review policy
 
-{{configuration}}
+<!-- Writing brief: Document plan review policy for this infrastructure as code with concrete configuration, decisions, examples, compatibility constraints, and operational detail. -->
+{{plan_review_policy}}
 
-## Endpoints and workflows
+## Drift detection
 
-{{development}}
+<!-- Writing brief: Document drift detection for this infrastructure as code with concrete configuration, decisions, examples, compatibility constraints, and operational detail. -->
+{{drift_detection}}
 
-## Observability
+## Environment promotion
 
-{{tests}}
+<!-- Writing brief: Document environment promotion for this infrastructure as code with concrete configuration, decisions, examples, compatibility constraints, and operational detail. -->
+{{environment_promotion}}
 
-## Operations runbook
+## Destroy and recovery
 
-{{support}}
+<!-- Writing brief: Document destroy and recovery for this infrastructure as code with concrete configuration, decisions, examples, compatibility constraints, and operational detail. -->
+{{destroy_and_recovery}}
 
-## Failure recovery
+## Maintainer checklist
 
-{{license}}
-
-## Security
-
-{{overview}}
-
-## Maintenance
-
-{{features}}
+- What category-specific constraint would surprise a first-time adopter?
+- Which example proves the primary workflow actually works?
+- What should an operator, integrator, or contributor know before relying on this project?
 
 ---
-<sub>Infrastructure as Code edition · repository-23-infrastructure-as-code · Verify every detail before publishing.</sub>
+<sub>Infrastructure as Code blueprint · repository-23-infrastructure-as-code · Verify all claims before publishing.</sub>

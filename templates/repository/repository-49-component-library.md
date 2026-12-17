@@ -2,47 +2,57 @@
 
 > {{description}}
 
-<!-- ReadmeForge template: repository-49-component-library | A purpose-built README layout for component library projects. -->
+<!-- ReadmeForge template: repository-49-component-library -->
 
-## Purpose and scope
+> **Documentation focus:** inventory, tokens, theming, composability, accessibility, visual regression, versioning, and adoption.
 
-{{overview}}
+Replace each writing brief with verified project details; remove anything that does not apply.
 
-## Safe use
+## Component inventory
 
-{{features}}
+<!-- Writing brief: Document component inventory for this component library with concrete configuration, decisions, examples, compatibility constraints, and operational detail. -->
+{{component_inventory}}
 
-## Capabilities
+## Design token contract
 
-{{architecture}}
+<!-- Writing brief: Document design token contract for this component library with concrete configuration, decisions, examples, compatibility constraints, and operational detail. -->
+{{design_token_contract}}
 
-## Install
+## Composition patterns
 
-{{installation}}
+<!-- Writing brief: Document composition patterns for this component library with concrete configuration, decisions, examples, compatibility constraints, and operational detail. -->
+{{composition_patterns}}
 
-## Quick start
+## Theming and customization
 
-{{usage_example}}
+<!-- Writing brief: Document theming and customization for this component library with concrete configuration, decisions, examples, compatibility constraints, and operational detail. -->
+{{theming_and_customization}}
 
-## Inputs and outputs
+## Accessibility guarantees
 
-{{configuration}}
+<!-- Writing brief: Document accessibility guarantees for this component library with concrete configuration, decisions, examples, compatibility constraints, and operational detail. -->
+{{accessibility_guarantees}}
 
-## Interpret results
+## Browser and framework support
 
-{{development}}
+<!-- Writing brief: Document browser and framework support for this component library with concrete configuration, decisions, examples, compatibility constraints, and operational detail. -->
+{{browser_and_framework_support}}
 
-## Limitations
+## Visual and interaction testing
 
-{{tests}}
+<!-- Writing brief: Document visual and interaction testing for this component library with concrete configuration, decisions, examples, compatibility constraints, and operational detail. -->
+{{visual_and_interaction_testing}}
 
-## Responsible disclosure
+## Release and migration policy
 
-{{support}}
+<!-- Writing brief: Document release and migration policy for this component library with concrete configuration, decisions, examples, compatibility constraints, and operational detail. -->
+{{release_and_migration_policy}}
 
-## Support
+## Maintainer checklist
 
-{{license}}
+- What category-specific constraint would surprise a first-time adopter?
+- Which example proves the primary workflow actually works?
+- What should an operator, integrator, or contributor know before relying on this project?
 
 ---
-<sub>Component Library edition · repository-49-component-library · Verify every detail before publishing.</sub>
+<sub>Component Library blueprint · repository-49-component-library · Verify all claims before publishing.</sub>

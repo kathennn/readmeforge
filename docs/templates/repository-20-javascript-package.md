@@ -2,47 +2,57 @@
 
 > {{description}}
 
-<!-- ReadmeForge template: repository-20-javascript-package | A purpose-built README layout for javascript package projects. -->
+<!-- ReadmeForge template: repository-20-javascript-package -->
 
-## Repository map
+> **Documentation focus:** ESM/CJS, runtime matrix, exports map, tree-shaking, TypeScript declarations, peer dependencies, and publishing.
 
-{{overview}}
+Replace each writing brief with verified project details; remove anything that does not apply.
 
-## Workspace setup
+## Runtime and module support
 
-{{features}}
+<!-- Writing brief: Document runtime and module support for this javascript package with concrete configuration, decisions, examples, compatibility constraints, and operational detail. -->
+{{runtime_and_module_support}}
 
-## Available commands
+## Exports map
 
-{{architecture}}
+<!-- Writing brief: Document exports map for this javascript package with concrete configuration, decisions, examples, compatibility constraints, and operational detail. -->
+{{exports_map}}
 
-## Package boundaries
+## Installation and peer dependencies
 
-{{installation}}
+<!-- Writing brief: Document installation and peer dependencies for this javascript package with concrete configuration, decisions, examples, compatibility constraints, and operational detail. -->
+{{installation_and_peer_dependencies}}
 
-## Testing strategy
+## Typed API surface
 
-{{usage_example}}
+<!-- Writing brief: Document typed api surface for this javascript package with concrete configuration, decisions, examples, compatibility constraints, and operational detail. -->
+{{typed_api_surface}}
 
-## Build artifacts
+## Tree-shaking and bundles
 
-{{configuration}}
+<!-- Writing brief: Document tree-shaking and bundles for this javascript package with concrete configuration, decisions, examples, compatibility constraints, and operational detail. -->
+{{tree_shaking_and_bundles}}
 
-## Release workflow
+## Browser and Node examples
 
-{{development}}
+<!-- Writing brief: Document browser and node examples for this javascript package with concrete configuration, decisions, examples, compatibility constraints, and operational detail. -->
+{{browser_and_node_examples}}
 
-## Contribution guide
+## Test matrix
 
-{{tests}}
+<!-- Writing brief: Document test matrix for this javascript package with concrete configuration, decisions, examples, compatibility constraints, and operational detail. -->
+{{test_matrix}}
 
-## Governance
+## Publishing and provenance
 
-{{support}}
+<!-- Writing brief: Document publishing and provenance for this javascript package with concrete configuration, decisions, examples, compatibility constraints, and operational detail. -->
+{{publishing_and_provenance}}
 
-## License
+## Maintainer checklist
 
-{{license}}
+- What category-specific constraint would surprise a first-time adopter?
+- Which example proves the primary workflow actually works?
+- What should an operator, integrator, or contributor know before relying on this project?
 
 ---
-<sub>JavaScript Package edition · repository-20-javascript-package · Verify every detail before publishing.</sub>
+<sub>JavaScript Package blueprint · repository-20-javascript-package · Verify all claims before publishing.</sub>

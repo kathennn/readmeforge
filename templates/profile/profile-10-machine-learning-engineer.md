@@ -2,35 +2,52 @@
 
 > {{tagline}}
 
-<!-- ReadmeForge template: profile-10-machine-learning-engineer | A tailored GitHub profile layout for machine learning engineers. -->
+<!-- ReadmeForge template: profile-10-machine-learning-engineer -->
 
-## Creative toolkit
+> **Profile angle:** data and experiments through evaluated, deployed, monitored models with reproducible results.
 
-{{about}}
+Keep this profile evidence-led. Prefer links, shipped work, measurable outcomes, and specific interests over unsupported skill lists.
 
-## Experiments and sketches
+## ML engineering profile
 
-{{strengths}}
+<!-- Writing brief: Present ml engineering profile for a machine learning engineer with your specific role, evidence, links, and outcomes. Avoid generic skill claims. -->
+{{ml_engineering_profile}}
 
-## Selected projects
+## Data and feature systems
 
-{{technologies}}
+<!-- Writing brief: Present data and feature systems for a machine learning engineer with your specific role, evidence, links, and outcomes. Avoid generic skill claims. -->
+{{data_and_feature_systems}}
 
-## Inspiration
+## Model development stack
 
-{{featured_work}}
+<!-- Writing brief: Present model development stack for a machine learning engineer with your specific role, evidence, links, and outcomes. Avoid generic skill claims. -->
+{{model_development_stack}}
 
-## Current explorations
+## Evaluation and experiments
 
-{{approach}}
+<!-- Writing brief: Present evaluation and experiments for a machine learning engineer with your specific role, evidence, links, and outcomes. Avoid generic skill claims. -->
+{{evaluation_and_experiments}}
 
-## Community
+## Deployment and monitoring
 
-{{current_focus}}
+<!-- Writing brief: Present deployment and monitoring for a machine learning engineer with your specific role, evidence, links, and outcomes. Avoid generic skill claims. -->
+{{deployment_and_monitoring}}
 
-## Elsewhere
+## Reproducible projects
 
-{{learning}}
+<!-- Writing brief: Present reproducible projects for a machine learning engineer with your specific role, evidence, links, and outcomes. Avoid generic skill claims. -->
+{{reproducible_projects}}
+
+## Research direction
+
+<!-- Writing brief: Present research direction for a machine learning engineer with your specific role, evidence, links, and outcomes. Avoid generic skill claims. -->
+{{research_direction}}
+
+## Proof of work
+
+- Link to one representative artifact.
+- Explain your personal contribution and the decisions you owned.
+- State the outcome or what you learned, with evidence where possible.
 
 ---
-<sub>Machine Learning Engineer edition · profile-10-machine-learning-engineer · Verify every detail before publishing.</sub>
+<sub>Machine Learning Engineer blueprint · profile-10-machine-learning-engineer · Verify all claims before publishing.</sub>

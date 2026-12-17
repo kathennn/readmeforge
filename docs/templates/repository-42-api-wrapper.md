@@ -2,59 +2,57 @@
 
 > {{description}}
 
-<!-- ReadmeForge template: repository-42-api-wrapper | A purpose-built README layout for api wrapper projects. -->
+<!-- ReadmeForge template: repository-42-api-wrapper -->
 
-## Project goals
+> **Documentation focus:** upstream mapping, auth translation, pagination, retries, rate limits, error mapping, and upstream version support.
 
-{{overview}}
+Replace each writing brief with verified project details; remove anything that does not apply.
 
-## Features
+## Upstream service coverage
 
-{{features}}
+<!-- Writing brief: Document upstream service coverage for this api wrapper with concrete configuration, decisions, examples, compatibility constraints, and operational detail. -->
+{{upstream_service_coverage}}
 
-## Supported platforms
+## Authentication translation
 
-{{architecture}}
+<!-- Writing brief: Document authentication translation for this api wrapper with concrete configuration, decisions, examples, compatibility constraints, and operational detail. -->
+{{authentication_translation}}
 
-## Prerequisites
+## Method-to-endpoint map
 
-{{installation}}
+<!-- Writing brief: Document method-to-endpoint map for this api wrapper with concrete configuration, decisions, examples, compatibility constraints, and operational detail. -->
+{{method_to_endpoint_map}}
 
-## Install
+## Pagination and throttling
 
-{{usage_example}}
+<!-- Writing brief: Document pagination and throttling for this api wrapper with concrete configuration, decisions, examples, compatibility constraints, and operational detail. -->
+{{pagination_and_throttling}}
 
-## First run
+## Retry and timeout behavior
 
-{{configuration}}
+<!-- Writing brief: Document retry and timeout behavior for this api wrapper with concrete configuration, decisions, examples, compatibility constraints, and operational detail. -->
+{{retry_and_timeout_behavior}}
 
-## Usage examples
+## Error normalization
 
-{{development}}
+<!-- Writing brief: Document error normalization for this api wrapper with concrete configuration, decisions, examples, compatibility constraints, and operational detail. -->
+{{error_normalization}}
 
-## API reference
+## Upstream compatibility
 
-{{tests}}
+<!-- Writing brief: Document upstream compatibility for this api wrapper with concrete configuration, decisions, examples, compatibility constraints, and operational detail. -->
+{{upstream_compatibility}}
 
-## Environment variables
+## Mocking and integration tests
 
-{{support}}
+<!-- Writing brief: Document mocking and integration tests for this api wrapper with concrete configuration, decisions, examples, compatibility constraints, and operational detail. -->
+{{mocking_and_integration_tests}}
 
-## Build
+## Maintainer checklist
 
-{{license}}
-
-## Release process
-
-{{overview}}
-
-## Known limitations
-
-{{features}}
-
-## Support
-
-{{architecture}}
+- What category-specific constraint would surprise a first-time adopter?
+- Which example proves the primary workflow actually works?
+- What should an operator, integrator, or contributor know before relying on this project?
 
 ---
-<sub>API Wrapper edition · repository-42-api-wrapper · Verify every detail before publishing.</sub>
+<sub>API Wrapper blueprint · repository-42-api-wrapper · Verify all claims before publishing.</sub>

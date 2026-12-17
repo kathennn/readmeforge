@@ -2,59 +2,57 @@
 
 > {{description}}
 
-<!-- ReadmeForge template: repository-32-security-tool | A purpose-built README layout for security tool projects. -->
+<!-- ReadmeForge template: repository-32-security-tool -->
 
-## Project goals
+> **Documentation focus:** authorized scope, defensive use, permissions, detection logic, evidence handling, false positives, and disclosure.
 
-{{overview}}
+Replace each writing brief with verified project details; remove anything that does not apply.
 
-## Features
+## Authorized scope
 
-{{features}}
+<!-- Writing brief: Document authorized scope for this security tool with concrete configuration, decisions, examples, compatibility constraints, and operational detail. -->
+{{authorized_scope}}
 
-## Supported platforms
+## Threat model
 
-{{architecture}}
+<!-- Writing brief: Document threat model for this security tool with concrete configuration, decisions, examples, compatibility constraints, and operational detail. -->
+{{threat_model}}
 
-## Prerequisites
+## Detection coverage
 
-{{installation}}
+<!-- Writing brief: Document detection coverage for this security tool with concrete configuration, decisions, examples, compatibility constraints, and operational detail. -->
+{{detection_coverage}}
 
-## Install
+## Required privileges
 
-{{usage_example}}
+<!-- Writing brief: Document required privileges for this security tool with concrete configuration, decisions, examples, compatibility constraints, and operational detail. -->
+{{required_privileges}}
 
-## First run
+## Evidence and output formats
 
-{{configuration}}
+<!-- Writing brief: Document evidence and output formats for this security tool with concrete configuration, decisions, examples, compatibility constraints, and operational detail. -->
+{{evidence_and_output_formats}}
 
-## Usage examples
+## False-positive handling
 
-{{development}}
+<!-- Writing brief: Document false-positive handling for this security tool with concrete configuration, decisions, examples, compatibility constraints, and operational detail. -->
+{{false_positive_handling}}
 
-## API reference
+## Safe validation lab
 
-{{tests}}
+<!-- Writing brief: Document safe validation lab for this security tool with concrete configuration, decisions, examples, compatibility constraints, and operational detail. -->
+{{safe_validation_lab}}
 
-## Environment variables
+## Disclosure and limitations
 
-{{support}}
+<!-- Writing brief: Document disclosure and limitations for this security tool with concrete configuration, decisions, examples, compatibility constraints, and operational detail. -->
+{{disclosure_and_limitations}}
 
-## Build
+## Maintainer checklist
 
-{{license}}
-
-## Release process
-
-{{overview}}
-
-## Known limitations
-
-{{features}}
-
-## Support
-
-{{architecture}}
+- What category-specific constraint would surprise a first-time adopter?
+- Which example proves the primary workflow actually works?
+- What should an operator, integrator, or contributor know before relying on this project?
 
 ---
-<sub>Security Tool edition · repository-32-security-tool · Verify every detail before publishing.</sub>
+<sub>Security Tool blueprint · repository-32-security-tool · Verify all claims before publishing.</sub>

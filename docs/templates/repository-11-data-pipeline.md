@@ -2,67 +2,57 @@
 
 > {{description}}
 
-<!-- ReadmeForge template: repository-11-data-pipeline | A purpose-built README layout for data pipeline projects. -->
+<!-- ReadmeForge template: repository-11-data-pipeline -->
 
-## Overview
+> **Documentation focus:** source ingestion, schema contracts, transformations, data quality, checkpoints, retries, lineage, scheduling, and backfills.
 
-{{overview}}
+Replace each writing brief with verified project details; remove anything that does not apply.
 
-## Why it exists
+## Pipeline purpose
 
-{{features}}
+<!-- Writing brief: Document pipeline purpose for this data pipeline with concrete configuration, decisions, examples, compatibility constraints, and operational detail. -->
+{{pipeline_purpose}}
 
-## Key capabilities
+## Source connectors
 
-{{architecture}}
+<!-- Writing brief: Document source connectors for this data pipeline with concrete configuration, decisions, examples, compatibility constraints, and operational detail. -->
+{{source_connectors}}
 
-## Architecture
+## Schema contracts
 
-{{installation}}
+<!-- Writing brief: Document schema contracts for this data pipeline with concrete configuration, decisions, examples, compatibility constraints, and operational detail. -->
+{{schema_contracts}}
 
-## Requirements
+## Transformation stages
 
-{{usage_example}}
+<!-- Writing brief: Document transformation stages for this data pipeline with concrete configuration, decisions, examples, compatibility constraints, and operational detail. -->
+{{transformation_stages}}
 
-## Installation
+## Quality assertions
 
-{{configuration}}
+<!-- Writing brief: Document quality assertions for this data pipeline with concrete configuration, decisions, examples, compatibility constraints, and operational detail. -->
+{{quality_assertions}}
 
-## Quick start
+## Scheduling and checkpoints
 
-{{development}}
+<!-- Writing brief: Document scheduling and checkpoints for this data pipeline with concrete configuration, decisions, examples, compatibility constraints, and operational detail. -->
+{{scheduling_and_checkpoints}}
 
-## Configuration
+## Backfills and replay
 
-{{tests}}
+<!-- Writing brief: Document backfills and replay for this data pipeline with concrete configuration, decisions, examples, compatibility constraints, and operational detail. -->
+{{backfills_and_replay}}
 
-## Development
+## Lineage and freshness
 
-{{support}}
+<!-- Writing brief: Document lineage and freshness for this data pipeline with concrete configuration, decisions, examples, compatibility constraints, and operational detail. -->
+{{lineage_and_freshness}}
 
-## Testing
+## Maintainer checklist
 
-{{license}}
-
-## Deployment
-
-{{overview}}
-
-## Troubleshooting
-
-{{features}}
-
-## Roadmap
-
-{{architecture}}
-
-## Contributing
-
-{{installation}}
-
-## License
-
-{{usage_example}}
+- What category-specific constraint would surprise a first-time adopter?
+- Which example proves the primary workflow actually works?
+- What should an operator, integrator, or contributor know before relying on this project?
 
 ---
-<sub>Data Pipeline edition · repository-11-data-pipeline · Verify every detail before publishing.</sub>
+<sub>Data Pipeline blueprint · repository-11-data-pipeline · Verify all claims before publishing.</sub>

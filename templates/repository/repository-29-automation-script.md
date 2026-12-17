@@ -2,47 +2,57 @@
 
 > {{description}}
 
-<!-- ReadmeForge template: repository-29-automation-script | A purpose-built README layout for automation script projects. -->
+<!-- ReadmeForge template: repository-29-automation-script -->
 
-## Purpose and scope
+> **Documentation focus:** trigger conditions, prerequisites, inputs, dry-run, side effects, idempotency, logs, rollback, and scheduling.
 
-{{overview}}
+Replace each writing brief with verified project details; remove anything that does not apply.
 
-## Safe use
+## Trigger and intended outcome
 
-{{features}}
+<!-- Writing brief: Document trigger and intended outcome for this automation script with concrete configuration, decisions, examples, compatibility constraints, and operational detail. -->
+{{trigger_and_intended_outcome}}
 
-## Capabilities
+## Prerequisites and access
 
-{{architecture}}
+<!-- Writing brief: Document prerequisites and access for this automation script with concrete configuration, decisions, examples, compatibility constraints, and operational detail. -->
+{{prerequisites_and_access}}
 
-## Install
+## Input contract
 
-{{installation}}
+<!-- Writing brief: Document input contract for this automation script with concrete configuration, decisions, examples, compatibility constraints, and operational detail. -->
+{{input_contract}}
 
-## Quick start
+## Dry-run preview
 
-{{usage_example}}
+<!-- Writing brief: Document dry-run preview for this automation script with concrete configuration, decisions, examples, compatibility constraints, and operational detail. -->
+{{dry_run_preview}}
 
-## Inputs and outputs
+## Execution side effects
 
-{{configuration}}
+<!-- Writing brief: Document execution side effects for this automation script with concrete configuration, decisions, examples, compatibility constraints, and operational detail. -->
+{{execution_side_effects}}
 
-## Interpret results
+## Idempotency and retries
 
-{{development}}
+<!-- Writing brief: Document idempotency and retries for this automation script with concrete configuration, decisions, examples, compatibility constraints, and operational detail. -->
+{{idempotency_and_retries}}
 
-## Limitations
+## Logs and audit trail
 
-{{tests}}
+<!-- Writing brief: Document logs and audit trail for this automation script with concrete configuration, decisions, examples, compatibility constraints, and operational detail. -->
+{{logs_and_audit_trail}}
 
-## Responsible disclosure
+## Rollback and scheduling
 
-{{support}}
+<!-- Writing brief: Document rollback and scheduling for this automation script with concrete configuration, decisions, examples, compatibility constraints, and operational detail. -->
+{{rollback_and_scheduling}}
 
-## Support
+## Maintainer checklist
 
-{{license}}
+- What category-specific constraint would surprise a first-time adopter?
+- Which example proves the primary workflow actually works?
+- What should an operator, integrator, or contributor know before relying on this project?
 
 ---
-<sub>Automation Script edition · repository-29-automation-script · Verify every detail before publishing.</sub>
+<sub>Automation Script blueprint · repository-29-automation-script · Verify all claims before publishing.</sub>
