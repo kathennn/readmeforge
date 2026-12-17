@@ -344,9 +344,10 @@ GitHub Actions is configured for:
 Release checklist:
 1. Update the package version.
 2. Run `npm run check && npm run build && npm test`.
-3. Commit the release.
-4. Create and push a matching version tag.
-5. Confirm the GitHub Actions release job and npm package page.
+3. Add an npm granular access token with package write access as the repository Actions secret `NPM_TOKEN` (Settings → Secrets and variables → Actions).
+4. Commit the release.
+5. Create and push a matching version tag.
+6. Confirm the GitHub Actions release job and npm package page.
 
 ## Frequently asked questions
 
